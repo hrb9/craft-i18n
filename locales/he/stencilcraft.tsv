@@ -1,0 +1,298 @@
+# עברית (he) catalog for StencilCraft.
+# Columns, separated by a TAB:  context <TAB> English source text <TAB> translation
+#
+# Clean room: every entry was written from the plain meaning of the English text in ordinary
+# computing vocabulary. No other product's localisation, string table or translated UI was
+# consulted or copied; add entries the same way.
+
+	About StencilCraft	אודות StencilCraft
+	Actions	פעולות
+	Actual Size	גודל מקורי
+	After creating a shape	לאחר יצירת צורה
+	After drawing freehand	לאחר ציור ביד חופשית
+	After using the Eraser	לאחר שימוש במחק
+	After using the Knife	לאחר שימוש בסכין
+	After using Zoom	לאחר שימוש בזום
+	Appearance	מראה
+	Apply Last Effect	החלת האפקט האחרון
+	Arc	קשת
+	As-is	כמות שהוא
+	Auto (1000)	אוטומטי (1000)
+	Auto (Match System)	אוטומטי (התאמה למערכת)
+	Average	ממוצע
+	Box Select	בחירת תיבה
+	Break at Point	פיצול בנקודה
+	Bring to Front	הבאה לחזית
+	Bytes sent to the cutter per write; lower it if a machine stops mid-job.	מספר הבתים הנשלחים לחותך בכל כתיבה; ניתן להקטין ערך זה אם המכשיר נעצר באמצע עבודה.
+	Calibration…	כיול…
+	Canvas	קנבס
+	Center Page	מרכוז עמוד
+	Center the mat and board (C)	מרכוז המשטח והלוח (C)
+	Center to Page	מרכוז לעמוד
+	Choose Select	מעבר לכלי הבחירה
+	Clear Guides	ניקוי קווי עזר
+	Clipping Mask	מסכת חיתוך
+	Close Path	סגירת נתיב
+	Close Tab	סגירת לשונית
+	Column of Four	טור של ארבעה
+	Column of Three	טור של שלושה
+	Combine (live)	שילוב (חי)
+	Connect / Rescan Devices	חיבור / סריקה מחדש של התקנים
+	Continue cutting	המשך חיתוך
+	Continue drawing	המשך ציור
+	Continue erasing	המשך מחיקה
+	Continue zooming	המשך שינוי תקריב
+	Contour	קו מתאר
+	Contour…	קו מתאר…
+	Convert Anchor Point	המרת נקודת עוגן
+	Convert Point	המרת נקודה
+	Convert to Path	המרה לנתיב
+	Create Outlines	יצירת קווי מתאר
+	Curve	עקומה
+	Curve Text…	עיקום טקסט…
+	Custom print resolution	רזולוציית הדפסה מותאמת אישית
+	Custom…	מותאם אישית…
+	Cut to edge of page	חיתוך עד שולי העמוד
+	Default fill style	סגנון מילוי ברירת מחדל
+	Defaults: new shapes	ברירות מחדל: צורות חדשות
+	Delete Points	מחיקת נקודות
+	Deselect	ביטול בחירה
+	Deselect All	ביטול בחירת הכול
+	Design Page Settings…	הגדרות עמוד עיצוב…
+	Designs are always stored in millimetres; Units sets what you read and type. Designs are snapshotted every 30 s while unsaved.	העיצובים נשמרים תמיד במילימטרים; הגדרת היחידות קובעת את תצוגת הערכים והקלט. נשמרות נקודות שחזור של העיצובים בכל 30 שניות כל עוד לא נשמרו.
+	Detach Lines	ניתוק קווים
+	Direct Select	בחירה ישירה
+	Direct Select (Nodes)	בחירה ישירה (צמתים)
+	Distort	עיוות
+	Distribute Spacing by Value…	פיזור מרווחים לפי ערך…
+	Document Setup…	הגדרת מסמך…
+	Documentation	תיעוד
+	Dry Run	הרצת ניסיון
+	Duplicate	שכפול
+	Duplicate Above	שכפול מעל
+	Duplicate Below	שכפול מתחת
+	Duplicate Left	שכפול לשמאל
+	Duplicate Right	שכפול לימין
+	DXF files open:	פתיחת קובצי DXF:
+	DXF: Open	DXF: פתיחה
+	Edit	עריכה
+	Edit Selected Text…	עריכת הטקסט הנבחר…
+	Edit Selection…	עריכת בחירה…
+	Effect	אפקט
+	Ellipse	אליפסה
+	Engrave / Score	חריטה / סימון קיפול
+	Erase	מחיקה
+	Erase…	מחיקה…
+	Exclude	הוצאה מן הכלל
+	Export G-code for Laser…	ייצוא G-code ללייזר…
+	Fill Color	צבע מילוי
+	Fill Page	מילוי העמוד
+	Find Font…	חיפוש גופן…
+	Fit the mat and board (F)	התאמת המשטח והלוח למסך (F)
+	Fit to Page	התאמה לעמוד
+	Flatten	השטחה
+	Flexible	גמיש
+	Free Distort	עיוות חופשי
+	Freehand	יד חופשית
+	Glyphs	גליפים
+	Graphic Styles	סגנונות גרפיים
+	Grid Options…	אפשרויות רשת…
+	Guides	קווי עזר
+	Hand	יד
+	Hand (Pan)	יד (הזזה)
+	Hide	הסתרה
+	History	היסטוריה
+	History…	היסטוריה…
+	Image…	תמונה…
+	Import	ייבוא
+	Internal Offset…	היסט פנימי…
+	Intersect	חיתוך (Intersect)
+	Inverse	היפוך בחירה
+	Join	חיבור
+	Join lines into polylines	איחוד קווים לקווים מרובי־מקטעים
+	Kerf Compensation…	פיצוי רוחב חיתוך…
+	Keyboard Shortcuts	קיצורי מקלדת
+	Knife	סכין
+	Lasso Select	בחירה בלאסו
+	Lattice Distort…	עיוות סריג…
+	Layer	שכבה
+	Layers	שכבות
+	Libraries	ספריות
+	Library	ספרייה
+	Library…	ספרייה…
+	Line Style	סגנון קו
+	Load / Unload Media	טעינת / פריקת מדיה
+	Load Type	סוג טעינה
+	Lock	נעילה
+	Lock Guides	נעילת קווי עזר
+	Machine	מכונה
+	Maintenance	תחזוקה
+	Make	יצירה
+	Make Compound Path	יצירת נתיב מורכב
+	Make Guides	יצירת קווי עזר
+	Mat Preview	תצוגה מקדימה של המשטח
+	Mat preview	תצוגה מקדימה של המשטח
+	Material Settings…	הגדרות חומר…
+	Measure	מדידה
+	Merge Points	מיזוג נקודות
+	Merge…	מיזוג…
+	Mirror	שיקוף
+	Mirror Above	שיקוף כלפי מעלה
+	Mirror Below	שיקוף כלפי מטה
+	Mirror Left	שיקוף שמאלה
+	Mirror on Mat	שיקוף על המשטח
+	Mirror Right	שיקוף ימינה
+	Modify	עיבוד צורות
+	Modify Panel…	חלונית עיבוד צורות…
+	Move…	הזזה…
+	Multi-Cutter Jobs…	עבודות מרובות חותכים…
+	Multiple	מרובה
+	New from Template…	חדש מתבנית…
+	Next Object Above	האובייקט הבא מעל
+	Next Object Below	האובייקט הבא מתחת
+	No Recent Documents	אין מסמכים אחרונים
+	Not yet implemented	עדיין לא מיושם
+	Offset	היסט
+	Offset Path…	היסט נתיב…
+	Offset…	היסט…
+	On Mat	על המשטח
+	Open Recent	פתיחת אחרונים
+	Open Recovered…	פתיחת מסמכים משוחזרים…
+	Open…	פתיחה…
+	Operation (Cut / Engrave)	פעולה (חיתוך / חריטה)
+	Outline only	קו מתאר בלבד
+	Outline Stroke	המרת קו מתאר לנתיב
+	Outline View	תצוגת קווי מתאר
+	Outline view	תצוגת קווי מתאר
+	Packet size	גודל חבילה
+	Page Setup	הגדרת עמוד
+	Panel mode	מצב חלוניות
+	Panels	חלוניות
+	Paste in Back	הדבקה מאחור
+	Paste in Front	הדבקה מלפנים
+	Paste in Place	הדבקה במקום
+	Path	נתיב
+	Pen (Draw Path)	עט (שרטוט נתיב)
+	Place Lettering…	הצבת כיתוב…
+	PNG: Autotrace (cut round transparency)	PNG: עקיבה אוטומטית (חיתוך סביב שקיפות)
+	Point Editing	עריכת נקודות
+	Point Editing Panel…	חלונית עריכת נקודות…
+	Polygon	מצולע
+	Polyline	קו שבור
+	Preferences	העדפות
+	Preferences…	העדפות…
+	Preview Kerf Compensation	תצוגה מקדימה של פיצוי רוחב חיתוך
+	Print & Cut	הדפסה וחיתוך
+	Print & Cut SVG…	SVG להדפסה וחיתוך…
+	Print Page Setup…	הגדרת עמוד להדפסה…
+	Print resolution	רזולוציית הדפסה
+	Print…	הדפסה…
+	Quit	יציאה
+	Recolor Artwork	צביעת גרפיקה מחדש
+	Register Print & Cut Marks	כיול סימני הדפסה וחיתוך
+	Registration Marks	סימוני רישום
+	Release	שחרור
+	Release Compound Path	שחרור נתיב מורכב
+	Release Guides	שחרור קווי עזר
+	Replicate	שכפול תבנית
+	Replicate Options…	אפשרויות שכפול תבנית…
+	Reset Panels to Default	איפוס החלוניות לברירת המחדל
+	Restore Factory Defaults…	שחזור ברירות המחדל…
+	Rotate 15° Clockwise	סיבוב ב־15° עם כיוון השעון
+	Rotate 15° Counterclockwise	סיבוב ב־15° נגד כיוון השעון
+	Rotate 180°	סיבוב ב־180°
+	Rotate 90° Clockwise	סיבוב ב־90° עם כיוון השעון
+	Rotate 90° Counterclockwise	סיבוב ב־90° נגד כיוון השעון
+	Rotate Five Copies	סיבוב חמישה עותקים
+	Rotate One Copy	סיבוב עותק אחד
+	Rotate Page	סיבוב עמוד
+	Rotate Three Copies	סיבוב שלושה עותקים
+	Rotate Two Copies	סיבוב שני עותקים
+	Rotate…	סיבוב…
+	Row of Four	שורה של ארבעה
+	Row of Three	שורה של שלושה
+	Rulers	סרגלים
+	Same	זהה
+	Save As…	שמירה בשם…
+	Save Selection As…	שמירת הבחירה בשם…
+	Save Selection…	שמירת בחירה…
+	Scale…	שינוי קנה מידה…
+	Scan…	סריקה…
+	Select by Color	בחירה לפי צבע
+	Select by Color…	בחירה לפי צבע…
+	Selections	בחירות שמורות
+	Send Mode	מצב שליחה
+	Send to Back	העברה לרקע
+	Send to Layer	העברה לשכבה
+	Send to Machine…	שליחה למכונה…
+	Sending	שליחה
+	Send…	שליחה…
+	Shapes fully inside	צורות שבתוך המסגרת במלואן
+	Shapes touching the box	צורות הנוגעות במסגרת
+	Shear…	הטיה (Shear)…
+	Show All	הצגת הכול
+	Show Cut Border	הצגת גבול החיתוך
+	Show cut border	הצגת גבול החיתוך
+	Show Design	הצגת העיצוב
+	Show Dimensions	הצגת מידות
+	Show dimensions	הצגת מידות
+	Show Grid	הצגת רשת
+	Show grid	הצגת רשת
+	Show Guides	הצגת קווי עזר
+	Show guides	הצגת קווי עזר
+	Show Print Border	הצגת גבול ההדפסה
+	Show print border	הצגת גבול ההדפסה
+	Show print preview	הצגת תצוגה מקדימה להדפסה
+	Show Send	הצגת לשונית השליחה
+	Simplify	פישוט
+	Single	יחידה
+	Smart Guides	קווי עזר חכמים
+	Smart guides	קווי עזר חכמים
+	Smart Snapping	הצמדה חכמה
+	Smooth Freehand	ציור חופשי מוחלק
+	Snap to Grid	הצמדה לרשת
+	Snap to Point	הצמדה לנקודה
+	Solid fill	מילוי אחיד
+	Space Horizontally	פיזור אופקי
+	Space Vertically	פיזור אנכי
+	Space+drag or middle-drag to pan · wheel to zoom	מקש רווח וגרירה או גרירה בלחצן האמצעי להזזה · גלגלת לשינוי תקריב
+	Spelling…	בדיקת איות…
+	Starter Mode	מצב מתחילים
+	Status	מצב
+	Stroke Color	צבע קו מתאר
+	Stroke Weight	עובי קו מתאר
+	Subtract	חיסור
+	Swatches	דוגמיות צבע
+	Switch Theme	החלפת ערכת נושא
+	System Fonts…	גופני מערכת…
+	Test Cut	חיתוך ניסיון
+	Text Lettering	כיתוב
+	Text Style	סגנון טקסט
+	Theme	ערכת נושא
+	Tiled SVG Sheets…	גיליונות SVG מפוצלים…
+	To Key Object	לאובייקט מפתח
+	Toggle tool rail columns	החלפת מספר טורי סרגל הכלים
+	Tool Holders…	מחזיקי כלים…
+	Tool: {tool}	כלי: {tool}
+	Tools: action after tool use	כלים: פעולה לאחר שימוש בכלי
+	Trace	עקיבה
+	Trace Image	עקיבת תמונה
+	Trace Image Silhouette	עקיבת צללית תמונה
+	Trace Image…	עקיבת תמונה…
+	Transform Again	שינוי צורה שוב
+	Transform Each…	שינוי צורה לכל אחד…
+	Tutorials	מדריכים
+	Type on a Path	כתיבה על נתיב
+	Uncombine	פירוק שילוב
+	Ungroup to Letters	פירוק קבוצה לאותיות
+	Unite	איחוד
+	Units	יחידות
+	Unlock All	ביטול נעילת הכול
+	Warp	עיוות צורה
+	Weld	ריתוך
+	When drag selecting	בעת בחירה בגרירה
+	Without Mat / Roll	ללא משטח / גליל
+	Zoom in	הגדלה
+	Zoom out	הקטנה
+	Zoom to Selection	התאמה לבחירה
+	{tool} — right-click or hold for more tools	{tool} — לחיצה ימנית או לחיצה ממושכת לכלים נוספים
