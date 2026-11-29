@@ -1320,3 +1320,7 @@
 @msg	{path}: not a SoundCraft track preset	{path}: אינו קובץ ערכת רצועה של SoundCraft
 @msg	{path}: too large to import	{path}: גדול מדי לייבוא
 @msg	“{name}” would need {reps} loops to fill that; a clip loops at most {max} times	"{name}" ידרוש {reps} חזרות למילוי; קליפ חוזר לכל היותר {max} פעמים
+	Folder path	נתיב תיקייה
+	File path	נתיב קובץ
+	Sends Default to	ברירת מחדל לשליחות
+	The audio settings were changed outside this window; your unapplied changes were replaced.	הגדרות השמע שונו מחוץ לחלון זה; השינויים שטרם הוחלו הוחלפו.
