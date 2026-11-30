@@ -270,9 +270,9 @@
 	DeckCraft Presentation (*.deckcraft)	מצגת DeckCraft (*.deckcraft)
 	DeckCraft can't export “{format}”	DeckCraft לא יכול לייצא אל “{format}”
 	DeckCraft can't find “{text}”.	DeckCraft לא מוצא את “{text}”.
-	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	ל-DeckCraft אין חשבונות: אין למה להתחבר, והמצגות שלך נשארות במכשירך.
+	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	ל-DeckCraft אין חשבונות: אין למה להתחבר, והמצגות נשארות במכשיר.
 	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft מדפיס דרך קובץ PDF: הקובץ ירד, מוכן להדפסה מהדפדפן או ממציג ה-PDF.
-	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft מדפיס דרך קובץ PDF: הוא נפתח במציג ה-PDF שלך, שם בוחרים את המדפסת.
+	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft מדפיס דרך קובץ PDF: הוא נפתח במציג ה-PDF, שם בוחרים את המדפסת.
 	DeckCraft's own format: everything is kept	התבנית הייעודית של DeckCraft: הכול נשמר
 	Decorative Text	טקסט מעוטר
 	Decorative Text style {n}	סגנון טקסט מעוטר {n}
@@ -635,7 +635,7 @@
 	Open file location	פתיחת מיקום הקובץ
 	Open source under MIT OR Apache-2.0. Not affiliated with Microsoft.	קוד פתוח תחת MIT OR Apache-2.0. ללא זיקה למיקרוסופט.
 	Opened the presentation as a PDF to print	המצגת נפתחה כקובץ PDF להדפסה
-	Opening {name}…	פותח את {name}…
+	Opening {name}…	פתיחת {name}…
 	Opens in PowerPoint and other presentation apps	נפתח ב-PowerPoint וביישומי מצגות אחרים
 	Opens on any device with a PDF viewer	נפתח בכל מכשיר עם מציג PDF
 	Order Objects	סידור עצמים
@@ -736,7 +736,7 @@
 	Print layout	פריסת הדפסה
 	Print layout:	פריסת הדפסה:
 	Print range	טווח הדפסה
-	Print them for your audience	הדפסה עבור הקהל שלך
+	Print them for your audience	הדפסה עבור הקהל
 	Product Information	מידע על המוצר
 	Program:	תוכנית:
 	Promote	העלאה בדרגה (Promote)
@@ -1049,7 +1049,7 @@
 	Very tight	צפוף מאוד
 	Video from File…	וידאו מקובץ…
 	Volume	כרך
-	Waiting for the audience window…	ממתין לחלון הקהל…
+	Waiting for the audience window…	המתנה לחלון הקהל…
 	Warm matte	מט חם
 	Waterfall	מפל
 	Wavy	גלי
@@ -1090,3 +1090,23 @@
 @plural	{n} Column|{n} Columns	{n} עמודה|{n} עמודות|{n} עמודות
 @plural	{n} Slide|{n} Slides	{n} שקופית|{n} שקופיות|{n} שקופיות
 @plural	{n} contributor|{n} contributors	{n} תורם|{n} תורמים|{n} תורמים
+	Animation Pane	חלונית הנפשה
+	Black Pen	עט שחור
+	Blue Pen	עט כחול
+	Design Ideas	רעיונות עיצוב
+	Format Shape	עיצוב צורה
+	Highlighter	מרקר
+	JPEG images (all slides)	תמונות JPEG (כל השקופיות)
+	Keep mouse cursor visible	השארת סמן העכבר גלוי
+	Missing alternative text	חסר טקסט חלופי
+	Missing slide title	חסרה כותרת שקופית
+	Pane	חלונית
+	Red Pen	עט אדום
+	Reuse Slides (Keep Source Formatting)…	שימוש חוזר בשקופיות (שמירה על עיצוב המקור)…
+	Revisions	תיקונים
+	Show Slide	הצגת שקופית
+	Text Pane	חלונית טקסט
+	Thesaurus	אוצר מילים
+	{name}  (dictionary)	{name}  (מילון)
+	{n} pt glow	זוהר {n} נקודות
+dash style	Dash	קו

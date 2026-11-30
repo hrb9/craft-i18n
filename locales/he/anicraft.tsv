@@ -263,7 +263,7 @@
 	Check Frame Script	בדיקת תסריט פריים
 	Check again	בדיקה חוזרת
 	Check for Updates…	בדיקת עדכונים…
-	Checking for updates…	בודק עדכונים…
+	Checking for updates…	בדיקת עדכונים…
 	Choose a Library item.	יש לבחור פריט מהספרייה.
 	Choose a font	בחירת גופן
 	Choose a font the document's text uses.	בחירת גופן שטקסט המסמך משתמש בו.
@@ -420,7 +420,7 @@
 	Don't close gaps	ללא סגירת מרווחים
 	Dot spacing	מרווח בין נקודות
 	Down: the button while it is pressed	לחוץ: הכפתור בעודו לחוץ
-	Downloading and verifying the update…	מוריד ומאמת את העדכון…
+	Downloading and verifying the update…	הורדה ואימות של העדכון…
 	Drag	גרירה
 	Drag Bone	גרירת עצם
 	Drag a corner or edge to scale (Shift keeps proportions, Alt scales from the centre), just outside a corner to rotate (Shift snaps 15°), inside to move.	גרירת פינה או שפה לשינוי גודל (Shift שומר על יחסים, Alt משנה גודל מהמרכז), מעט מחוץ לפינה לסיבוב (Shift מצמיד ל-15°), מבפנים להזזה.
@@ -589,7 +589,7 @@
 	File › Start Screen brings it back	קובץ › מסך פתיחה מחזיר אותו
 	Files	קבצים
 	Files go beside the document, in {folder}	הקבצים נשמרים לצד המסמך, בתוך {folder}
-	Files go to your downloads (several as one ZIP).	הקבצים נשמרים בהורדות שלך (כמה יחד כקובץ ZIP אחד).
+	Files go to your downloads (several as one ZIP).	הקבצים נשמרים בהורדות (כמה יחד כקובץ ZIP אחד).
 	Fill bitmap	מפת סיביות למילוי
 	Fill Colour	צבע מילוי
 	Fill colour	צבע מילוי
@@ -736,7 +736,7 @@
 	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	אופן השתנות רוחב הקו לאורכו. ניתן לעצב אותו ידנית בעזרת כלי הרוחב (U).
 	Hue	גוון
 	Icons: Lucide (ISC)	סמלים: Lucide (ISC)
-	If AniCraft closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	אם AniCraft נסגר במפתיע, ההפעלה הבאה תציע לשחזר אותו. העותקים נשמרים בתיקיית ההגדרות, לעולם לא על הקבצים שלך, ונמחקים בעת שמירה.
+	If AniCraft closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	אם AniCraft נסגר במפתיע, ההפעלה הבאה תציע לשחזר אותו. העותקים נשמרים בתיקיית ההגדרות, לעולם לא על הקבצים הקיימים, ונמחקים בעת שמירה.
 	If you don't save, your changes since the last save will be lost.	ללא שמירה, השינויים מאז השמירה האחרונה יאבדו.
 	Image added to the Library	התמונה נוספה לספרייה
 	Immediate	מיידי
@@ -1262,7 +1262,7 @@
 	Raw Points	נקודות גולמיות
 	Read times in frames	קריאת זמנים בפריימים
 	Read times in seconds	קריאת זמנים בשניות
-	Reading the sound…	קורא את הצליל…
+	Reading the sound…	קריאת הצליל…
 	Recoloured the fill. {undo} to undo.	המילוי נצבע מחדש. {undo} לביטול.
 	Recover Autosaved Documents…	שחזור מסמכים שנשמרו אוטומטית…
 	Recover unsaved work	שחזור עבודה שלא נשמרה
@@ -1439,14 +1439,14 @@
 	Saved the preset “{name}”	נשמרה הערכה המוגדרת “{name}”
 	Saved the template “{name}”. File › New from Template starts a document from it.	נשמרה התבנית “{name}”. קובץ › חדש מתבנית מתחיל מסמך ממנה.
 	Saved {path}	נשמר {path}
-	Saved {path} to your downloads	{path} נשמר בהורדות שלך
+	Saved {path} to your downloads	{path} נשמר בהורדות
 	Scale X	קנה מידה X
 	Scale Y	קנה מידה Y
 	Scale height	שינוי קנה מידה לגובה
 	Scale to the browser window	התאמה לגודל חלון הדפדפן
 	Scale width	שינוי קנה מידה לרוחב
 	Scaled instances keep the corners outside the guides unscaled, stretch the edges one way and the centre both ways (for buttons and panels). Edit the symbol to drag the guides	מופעים מוגדלים/מוקטנים משאירים את הפינות שמחוץ לקווי העזר בגודל מקורי, מותחים את השפות בכיוון אחד ואת המרכז בשני הכיוונים (לכפתורים ולחלוניות). יש לערוך את הסמל לגרירת קווי העזר
-	Scanning installed fonts…	סורק גופנים מותקנים…
+	Scanning installed fonts…	סריקת גופנים מותקנים…
 	Scene	סצנה
 	Screenshots	צילומי מסך
 	Script	סקריפט
@@ -1695,7 +1695,7 @@
 	Trace actions, frame-script logs and anything that couldn't run appear here.	פעולות מעקב, יומני תסריט-פריים וכל מה שלא יכול היה לרוץ מופיעים כאן.
 	Trace message	הודעת מעקב
 	Transform on Multiple Frames	התמרה על מספר פריימים
-	Try this if the window flickers or goes black with another choice.	נסו אפשרות זו אם החלון מהבהב או הופך לשחור בעת שימוש בשיטה אחרת.
+	Try this if the window flickers or goes black with another choice.	ניתן לנסות אפשרות זו אם החלון מהבהב או הופך לשחור בעת שימוש בשיטה אחרת.
 	Turn a format on first	יש להפעיל פורמט תחילה
 	Turn Off	כיבוי
 	Turn off on Linux desktops without an XDG desktop portal; AniCraft then asks for a path instead.	יש לכבות בשולחנות עבודה של Linux ללא פורטל שולחן עבודה XDG; AniCraft יבקש אז נתיב במקום.
@@ -1762,12 +1762,12 @@
 	Volume points of your own, per channel (Edit Envelope)	נקודות עוצמה משלך, לכל ערוץ (עריכת מעטפת)
 	WAV	WAV
 	WAV sound	צליל WAV
-	Waiting	ממתין
+	Waiting	המתנה
 	Walk cycle	מחזור הליכה
 	Wears the edge in by up to this part of the size, like chalk. The same every time	שחיקה של שולי הקו בשיעור זה מתוך גודל המברשת, כמו בגיר. התוצאה זהה בכל שימוש
 	Web page	דף אינטרנט
 	WebAssembly plug-in	תוסף WebAssembly
-	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	וידאו WebM או MP4, מופק עם ה-ffmpeg שלך (ffmpeg.org).
+	WebM or MP4 video, made with your ffmpeg (ffmpeg.org).	וידאו WebM או MP4, מופק באמצעות ffmpeg המותקן (ffmpeg.org).
 	Weights	משקלים
 	Welcome to AniCraft. Press Enter to play the sample animation.	ברוכים הבאים ל-AniCraft. יש להקיש Enter לניגון ההנפשה לדוגמה.
 	Went to {row}	עבר אל {row}
@@ -1789,7 +1789,7 @@
 	Width at Point	רוחב בנקודה
 	Window graphics	עיבוד גרפי של החלון
 	Window › Brush Library: every brush with a preview, and your own	חלון › ספריית מברשות: כל המברשות עם תצוגה מקדימה, כולל המברשות האישיות
-	Windows' own graphics: try this if the window flickers or goes black with another choice.	מנגנון הגרפיקה של Windows: נסו אותו אם החלון מהבהב או הופך לשחור בשיטה אחרת.
+	Windows' own graphics: try this if the window flickers or goes black with another choice.	מנגנון הגרפיקה של Windows: ניתן לנסות אותו אם החלון מהבהב או הופך לשחור בשיטה אחרת.
 	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	ללא עט דיגיטלי, ציור מהיר יותר יוצר קו דק יותר, בדומה ללחץ עט חלש
 	Working…	עובד…
 	Workspace	סביבת עבודה
