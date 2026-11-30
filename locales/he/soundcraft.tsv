@@ -1524,3 +1524,69 @@
 	Use Separate Play and Stop Keys	שימוש במקשים נפרדים לניגון ועצירה
 	Vertical MIDI Zoom	תקריב MIDI אנכי
 	Zoom Toggle Follows Edit Selection	החלפת תקריב עוקבת אחר בחירת העריכה
+	Advanced Meter Type Settings	הגדרות מתקדמות לסוג מונה
+	After Every Pass	לאחר כל מעבר
+	All Files	כל הקבצים
+	All — Summed	הכול — מסוכם
+	Always On	מופעל תמיד
+	Always Use 32-bit	שימוש תמיד ב-32 סיביות
+	At Bottom	בתחתית
+	At Insertion or Selection	בנקודת ההכנסה או בבחירה
+	At Timecode Lock	בעת נעילת Timecode
+	Auto Backup	גיבוי אוטומטי
+	Basics	בסיס
+	Category & Manufacturer	קטגוריה ויצרן
+	Cloud Storage Services	שירותי אחסון בענן
+	Controllers	בקרים
+	Data Collection and Personalization	איסוף נתונים והתאמה אישית
+	Delay Compensation for External Devices	פיצוי השהיה להתקנים חיצוניים
+	Digital VU	מד VU דיגיטלי
+	Direct to Rear Surrounds	ישירות לרמקולי הסראונד האחוריים
+	Disabled While Looping	מושבת בזמן לולאה
+	Docked MIDI Editor	עורך MIDI מעוגן
+	Downmix to Surrounds	מיקס מטה לסראונד
+	DSP Management	ניהול DSP
+	Expander/Gate Only	מרחיב/שער בלבד
+	Factory Default	ברירת מחדל של היצרן
+	Follow Session Settings	עקיבה אחר הגדרות ההפעלה
+	General Color	צבע כללי
+	Highest	הגבוה ביותר
+	Infinite	אינסופי
+	Linear Extended	ליניארי מורחב
+	Linked Systems	מערכות מקושרות
+	Logging	רישום יומן
+	Machine Control	בקרת מכונה
+	Manually	ידנית
+	Marker Colors	צבעי סמנים
+	Metering	מדידת עוצמה
+	MIDI Note 60	תו MIDI 60
+	MIDI / Score Editor Display	תצוגת עורך MIDI / תווים
+	Miscellaneous	שונות
+	Mixing	מיקס
+	No Change	ללא שינוי
+	No Files	אין קבצים
+	Non-Linear Device	התקן לא-ליניארי
+	Note Display	תצוגת תווים
+	Offline Processing	עיבוד לא-מקוון
+	On Exiting Trim Mode	בעת יציאה ממצב Trim
+	Polyphonic	פוליפוני
+	PPM Digital	PPM דיגיטלי
+	PPM Nordic	PPM נורדי
+	Priority Compressor/Limiter	עדיפות למדחס/מגביל
+	Priority Expander/Gate	עדיפות למרחיב/שער
+	Processing	עיבוד
+	Processor	מעבד
+	Remote Mode	מצב שלט רחוק
+	Routing Coefficients	מקדמי ניתוב
+	Sample Peak	שיא דגימה
+	Tagged Loop Files Only	קובצי לולאות מתויגים בלבד
+	Time Compression / Expansion	דחיסת / הרחבת זמן
+	Time Mode	מצב זמן
+	Track Collaboration	שיתוף פעולה ברצועה
+	Track Type	סוג רצועה
+	User Media and Settings Location	מיקום מדיה והגדרות משתמש
+	Warnings & Dialogs	אזהרות ותיבות דו-שיח
+	Whole File	כל הקובץ
+	Type to search preferences	יש להקליד לחיפוש בהעדפות
+	SoundCraft Preferences	העדפות SoundCraft
+	This preference is not available yet.	העדפה זו עדיין אינה זמינה.
