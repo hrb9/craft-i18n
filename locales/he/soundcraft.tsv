@@ -1331,3 +1331,196 @@
 	Enable Automation in Record	הפעלת אוטומציה בהקלטה
 	Enable Session File Auto Backup	הפעלת גיבוי אוטומטי לקובץ ההפעלה
 	Enable Track Notes Dialog	הפעלת חלון הערות לרצועה
+	Add New Playlists	הוספת פלייליסטים חדשים
+	Additional Empty Bars in the Score Editor	תיבות ריקות נוספות בעורך התווים
+	Adjusting Pinned Area Resizes Tracks	התאמת האזור הנעוץ משנה את גובה הרצועות
+	Advanced Video Logging	רישום וידאו מתקדם
+	After Write Pass, Switch To	לאחר מעבר כתיבה, מעבר אל
+	Allow External Track-Arm Commands in Local Mode	אפשר פקודות דריכת רצועה חיצוניות במצב מקומי
+	Allow External Transport Commands in Local Mode	אפשר פקודות טרנספורט חיצוניות במצב מקומי
+	Allow Latch Prime in Stop	אפשר דריכת Latch בזמן עצירה
+	Allow Sends to Persist During Low-Latency Monitoring	השאר שליחות פעילות בעת ניטור בשיהוי נמוך
+	Always Fill Channel Strips when Banking	מילוי תמיד של ערוצי מיקס בעת החלפת בנק
+	Always Show Assignable Knob Highlight	הצגה תמידית של הדגשת כפתור ניתן להקצאה
+	Anonymous Usage Data	נתוני שימוש אנונימיים
+	Audio During Fast Forward and Rewind	שמע בעת הרצה מהירה קדימה ואחורה
+	Audio Engine Errors Stop All Linked Systems	שגיאות מנוע השמע עוצרות את כל המערכות המקושרות
+	Audio Track Record Lock	נעילת הקלטה ברצועות שמע
+	Auto Accept Adjust Bounds	אישור אוטומטי של התאמת גבולות
+	Auto Insert Default Plugins from Control Surfaces	הוספה אוטומטית של תוספי ברירת מחדל ממשטחי בקרה
+	Auto-Adjust Pinned Area for Tracks	התאמה אוטומטית של האזור הנעוץ לרצועות
+	Auto-Name Memory Locations when Playing	מתן שם אוטומטי לנקודות זיכרון בזמן השמעה
+	Auto-Name Separated Clips	מתן שם אוטומטי לקליפים מופרדים
+	Auto-Switch Input Language	החלפת שפת קלט אוטומטית
+	Automatic Analysis on Tick-Based Tracks	ניתוח אוטומטי ברצועות מבוססות פעימות (Ticks)
+	Automatically Copy Files on Import	העתקה אוטומטית של קבצים בעת ייבוא
+	Automatically Create Click Track in New Sessions	יצירה אוטומטית של רצועת מטרונום בהפעלות חדשות
+	Automatically Create Fades	יצירת מעברים הדרגתיים (Fades) אוטומטית
+	Automatically Download New Shared Tracks	הורדה אוטומטית של רצועות משותפות חדשות
+	Automation Glide Time	זמן החלקת אוטומציה
+	Automation Match Time	זמן התאמת אוטומציה
+	Back/Forward Time Scale	סולם זמן לקפיצה אחורה/קדימה
+	Calibration Reference Level	רמת ייחוס לכיול
+	Change Documentation and Settings Location	שינוי מיקום התיעוד וההגדרות
+	Change Project Media Cache Location	שינוי מיקום מטמון המדיה של הפרויקט
+	Change Sound Libraries Location	שינוי מיקום ספריות הצלילים
+	Clip Auto Fade In/Out Length	אורך מעבר אוטומטי בתחילת/סוף קליפ
+	Clip Gain Nudge Value	ערך תזוזת עוצמת קליפ
+	Clip List Selection Follows Edit Selection	בחירת רשימת הקליפים עוקבת אחר בחירת העריכה
+	Coalesce when Removing Members from a VCA Group	מיזוג בעת הסרת רצועות מקבוצת VCA
+	Color Break High	סף שינוי צבע עליון
+	Color Break Low	סף שינוי צבע תחתון
+	Compensate Hardware Inputs	פצה על כניסות חומרה
+	Compensate Side Chains	פצה על שרשראות צד (Side Chain)
+	Console-Style Input Monitoring Indicators	מחווני ניטור כניסה בסגנון קונסולה
+	Controlled Device Type	סוג התקן נשלט
+	Convert Copied Files to Session Format	המרת קבצים מועתקים לפורמט ההפעלה
+	Convert Imported WAV Files to Broadcast Wave	המרת קובצי WAV מיובאים ל-Broadcast Wave
+	Create New Playlists when Loop Recording	יצירת פלייליסטים חדשים בהקלטת לולאה
+	Current Session 5.x to 7.x/9.x	הפעלה נוכחית מ-5.x ל-7.x/9.x
+	Current Session 7.x/9.x to 5.x	הפעלה נוכחית מ-7.x/9.x ל-5.x
+	Current Session Fold Down	קיפול ערוצים (Fold Down) בהפעלה הנוכחית
+	Current Session Includes LFE in Fold Down	ההפעלה הנוכחית כוללת LFE בקיפול הערוצים
+	Current Session Surround to Stereo	סראונד לסטריאו בהפעלה הנוכחית
+	Custom Fast Forward/Rewind Speed	מהירות מותאמת להרצה קדימה/אחורה
+	Custom Shuttle Lock Speed	מהירות נעילת Shuttle מותאמת אישית
+	Default Automatic Naming to English	מתן שמות אוטומטי באנגלית כברירת מחדל
+	Default Clip Color Coding	קידוד צבע ברירת מחדל לקליפים
+	Default Dynamics Insert Slot	חריץ אינסרט דינמיקה ברירת מחדל
+	Default EQ Insert Slot	חריץ אינסרט EQ ברירת מחדל
+	Default Fade In	פתיחה הדרגתית ברירת מחדל
+	Default Fade Out	דעיכה הדרגתית ברירת מחדל
+	Default Handle Length	אורך שוליים ברירת מחדל
+	Default Input Gain	הגבר כניסה ברירת מחדל
+	Default Sliced-Loop Fade	מעבר הדרגתי ברירת מחדל ללולאה חתוכה
+	Default Track Color Coding	קידוד צבע ברירת מחדל לרצועות
+	Degree of Thinning	רמת דילול
+	Delay after Play Command	השהיה לאחר פקודת נגינה
+	Delay before Locking to Longitudinal Timecode	השהיה לפני נעילה ל-LTC
+	Delay before Locking to Serial Timecode	השהיה לפני נעילה ל-Timecode טורי
+	Desktop Drag-and-Drop Conforms to Session Tempo	גרירה ושחרור משולחן העבודה מותאמת לקצב ההפעלה
+	Destructive Punch File Length	אורך קובץ להקלטת Punch הרסנית
+	Detailed Tool Tips	עצות כלי מפורטות
+	Disable DSP Mode when Disabling Record and Input	השבתת מצב DSP בעת השבתת הקלטה וכניסה
+	Disable Input Monitoring when Disarming a Stopped Track	השבתת ניטור כניסה בעת ביטול דריכת רצועה עצורה
+	Display Events as Modified by Real-Time Properties	הצגת אירועים כפי ששונו במאפייני זמן אמת
+	Display Waveforms in Low Resolution While Loading	הצגת צורות גל ברזולוציה נמוכה בעת טעינה
+	Do Not Convert Sample Rate on Import	ללא המרת קצב דגימה בייבוא
+	Double-Click Selects Automation Breakpoints	לחיצה כפולה בוחרת נקודות אוטומציה
+	Double-Clicking a MIDI Clip Opens	לחיצה כפולה על קליפ MIDI פותחת
+	Double-Clicking an Audio Clip Opens	לחיצה כפולה על קליפ שמע פותחת
+	Dynamic Transport Follows Selection During Playback	טרנספורט דינמי עוקב אחר הבחירה בזמן נגינה
+	Edit Insertion Follows Scrub and Shuttle	סמן העריכה עוקב אחר Scrub ו-Shuttle
+	Edit Selection Follows Clip List Selection	בחירת העריכה עוקבת אחר רשימת הקליפים
+	Edit Window Default Length	אורך ברירת מחדל לחלון עריכה
+	Edit Window Follows Banking	חלון העריכה עוקב אחר החלפת בנקים
+	Edit Window Follows Selection	חלון העריכה עוקב אחר הבחירה
+	Enable Analog Console Processing in New Sessions	הפעלת עיבוד קונסולה אנלוגית בהפעלות חדשות
+	Enable DSP Mode for Record-Armed or Input-Monitored Tracks	הפעלת מצב DSP לרצועות דרוכות להקלטה או מנוטרות בכניסה
+	Enable Elastic Audio on New Tracks	הפעלת שמע אלסטי ברצועות חדשות
+	Enable GPU Processing	הפעלת עיבוד GPU
+	EQ and Dynamics Cycling Starts at Insert	דילוג EQ ודינמיקה מתחיל מאינסרט
+	Fades Dialog Preview Post-Roll	תצוגת Post-Roll בחלון מעברים
+	Fades Dialog Preview Pre-Roll	תצוגת Pre-Roll בחלון מעברים
+	First Invite Shares All Tracks	ההזמנה הראשונה משתפת את כל הרצועות
+	Function Tool Tips	עצות תפקוד לכלים
+	Gain Reduction Meter Type	סוג מד הפחתת הגבר
+	Global MIDI Playback Offset	היסט גלובלי של השמעת MIDI
+	Ignore Track Arming	התעלם מדריכת רצועות
+	Import Sliced Loops as Clip Groups	ייבוא לולאות חתוכות כקבוצות קליפים
+	Include Control Changes in Undo Queue	כלול שינויי בקרה בתור הביטולים
+	Include Sends in Trim Mode	כלול שליחות במצב Trim
+	Joining a Project Downloads All Shared Tracks	הצטרפות לפרויקט מורידה את כל הרצועות המשותפות
+	Keep Most Recent Session Backups	שמירת גיבויי ההפעלה האחרונים ביותר
+	Keep Unused Folders on Session Close	שמירת תיקיות שאינן בשימוש בסגירת הפעלה
+	Latch Fast Forward and Rewind	נעל הרצה קדימה ואחורה
+	Latch Switch Controls in Touch Mode	נעל מתגים במצב Touch
+	Link Object and Audio Recording	קשר הקלטת אובייקטים ושמע
+	Link Record and Play Faders	קשר פיידרים של הקלטה והשמעה
+	Local Waveform Cache Versions	גרסאות מטמון צורות גל מקומי
+	Lock File Extension	נעילת סיומת קובץ
+	Machine Chases Memory Location	מכונה רודפת אחר נקודת זיכרון
+	Machine Cues Intelligently	מכונה ממוקמת בצורה חכמה
+	Machine Follows Edit Insertion and Scrub	מכונה עוקבת אחר נקודת העריכה וה-Scrub
+	MIDI Beat Clock	שעון פעימות MIDI
+	MIDI Input Monitoring Follows Selected Track	ניטור קלט MIDI עוקב אחר הרצועה הנבחרת
+	MIDI Merge Release Mode	מצב שחרור במיזוג MIDI
+	MIDI Note Color Shows Velocity	צבע תו MIDI מציג עוצמת לחיצה
+	MIDI Notes and Controllers	תווי MIDI ובקרים
+	Minimum Sync Delay	השהיית סנכרון מזערית
+	Mix Window Follows Banking	חלון המיקס עוקב אחר החלפת בנקים
+	Mix Window Follows Selection	חלון המיקס עוקב אחר הבחירה
+	Mouse Wheel Scrolling Snaps to Track	גלילת גלגלת העכבר נצמדת לרצועה
+	Mute Record-Armed Tracks While Stopped	השתקת רצועות דרוכות בזמן עצירה
+	New Session 5.x to 7.x/9.x	הפעלה חדשה מ-5.x ל-7.x/9.x
+	New Session 7.x/9.x to 5.x	הפעלה חדשה מ-7.x/9.x ל-5.x
+	New Session Fold Down	קיפול ערוצים בהפעלה החדשה
+	New Session Includes LFE in Fold Down	ההפעלה החדשה כוללת LFE בקיפול
+	New Session Surround to Stereo	סראונד לסטריאו בהפעלה החדשה
+	New Tracks Are Shared	רצועות חדשות משותפות
+	New Tracks Default to Tick Timebase	רצועות חדשות מתחילות בבסיס זמן פעימות (Tick)
+	Noise Burst Peak Protection	הגנת שיא מפני פרצי רעש
+	Non-Linear Transport Error Suppression	דיכוי שגיאות טרנספורט לא-ליניארי
+	Number Keys 1–5 Control	שליטת מקשי ספרות 1–5
+	Online Recording Starts	הקלטה מקוונת מתחילה
+	Open Unresourced DSP Plugins as Native	פתיחת תוספי DSP ללא משאבים כמקומיים (Native)
+	Organize Plugin Menus By	ארגון תפריטי תוספים לפי
+	Organize Track I/O Menus By	ארגון תפריטי כניסה/יציאה של רצועות לפי
+	Original Track Height While Pinned	גובה רצועה מקורי בעת נעיצה
+	Parallel Task Optimization	מיטוב משימות מקביליות
+	Pencil Resolution for Controller Data	רזולוציית עיפרון לנתוני בקרים
+	Personalize the Experience	התאמה אישית של החוויה
+	Play Start Follows Timeline Selection	תחילת הנגינה עוקבת אחר בחירת ציר הזמן
+	Play Start Latency	שיהוי תחילת נגינה
+	Plugin Controls Default to Auto-Enabled	פקדי תוסף מופעלים אוטומטית כברירת מחדל
+	Preserve Fades when Editing	שימור מעברים הדרגתיים בעריכה
+	Prevent Others from Overwriting an Open Session	מנע מאחרים לדרוס הפעלה פתוחה
+	Punch In Frame Offset	היסט פריימים ל-Punch In
+	Punch Out Frame Offset	היסט פריימים ל-Punch Out
+	Punch Recording Crossfade Length	אורך Crossfade להקלטת Punch
+	Randomize Marker Color Upon Creation	בחירה אקראית של צבע סמן בעת היצירה
+	Recall Memory Location at Original Track	אחזור נקודת זיכרון ברצועה המקורית
+	Receive Play Selections	קבלת בחירות נגינה
+	Record Enable Buttons	לחצני דריכה להקלטה
+	Remove Range Selection after Opening a MIDI or Score Editor	ביטול בחירת טווח לאחר פתיחת עורך MIDI או תווים
+	Remove Range Selection after Zooming In	ביטול בחירת טווח לאחר תקריב
+	Rendered File Bit Depth	עומק סיביות לקובץ מרונדר
+	Reserve Voices for Preview in Context	שמירת קולות לתצוגה מקדימה בהקשר
+	Reset Advanced Meter Settings	איפוס הגדרות מונה מתקדמות
+	Sample Rate Conversion Quality	איכות המרת קצב דגימה
+	Scroll to Track Banks Controllers	גלילה לרצועה מעבירה בנק בבקרים
+	Send Fully Overlapped Clips to a Playlist While Editing	שליחת קליפים חופפים במלואם לפלייליסט בזמן עריכה
+	Send Fully Overlapped Clips to a Playlist While Recording	שליחת קליפים חופפים במלואם לפלייליסט בזמן הקלטה
+	Send Pans Default to Follow Main Pan	צידוד שליחות עוקב אחר הצידוד הראשי כברירת מחדל
+	Separate Clip Operates on All Related Takes	הפרדת קליפ פועלת על כל הטייקים הקשורים
+	Separate Grid Settings when Zoomed In	הגדרות רשת נפרדות בתצוגת תקריב
+	Set Servo Lock at Play	נעל סרוו בנגינה
+	Show Dashboard After Closing a Session	הצגת לוח בקרה לאחר סגירת הפעלה
+	Show Dashboard Window at Startup	הצגת חלון לוח הבקרה בהפעלה
+	Show Insert Assignment Gain Reduction Meter	הצגת מד הפחתת הגבר ליד הקצאת אינסרט
+	Show Marker Lane Colors in Timeline Rulers	הצגת צבעי נתיבי סמנים בסרגלי ציר הזמן
+	Show Marker Lane Colors in Tracks	הצגת צבעי נתיבי סמנים ברצועות
+	Show Send Assignment Level Meter	הצגת מד עוצמה ליד הקצאת שליחה
+	Show Sound Libraries in Workspace Locations	הצגת ספריות צלילים במיקומי סביבת העבודה
+	Show Target Playlists after Sending a Clip Selection	הצגת פלייליסט יעד לאחר שליחת בחירת קליפ
+	Show Track Gain Reduction Meter	הצגת מד הפחתת הגבר של רצועה
+	Smart Tool Fade Adjustment	התאמת Fade של הכלי החכם
+	Smooth and Thin Data after Pass	החלק ודלל נתונים לאחר המעבר
+	Solo Independent of Linked State	סולו ללא תלות במצב קישור
+	Standard VCA Logic for Group Attributes	לוגיקת VCA תקנית לתכונות קבוצה
+	Steep Breakpoint Smoothing Time	זמן החלקה לנקודות חדות
+	Stop at Shuttle Speed Zero	עצירה במהירות Shuttle אפס
+	Suppress Automation Write-To Warnings	השתקת אזהרות כתיבת אוטומציה אל
+	Suppress Name Dialog when Creating New Playlists	אל תציג תיבת שם בעת יצירת פלייליסט חדש
+	Tab Respects Breakpoints in Automation Lanes	Tab מתחשב בנקודות בנתיבי אוטומציה
+	Timeline Insertion and Play Start Follow Playback	סמן הזמן ותחילת הנגינה עוקבים אחר ההשמעה
+	Track and Master Meter Types Linked	סוגי מוני רצועה ו-Master מקושרים
+	Track Position Numbers Stay with Hidden Tracks	מספרי המיקום של רצועות נשארים עם רצועות מוסתרות
+	Transmit Play Selections	שדר בחירות נגינה
+	Transport Record Lock	נעילת הקלטה בטרנספורט
+	Use Absolute Pan Linking	שימוש בקישור צידוד מוחלט
+	Use F11 for Wait for Note	שימוש ב-F11 להמתנה לתו
+	Use MIDI to Tap Tempo	שימוש ב-MIDI לקביעת קצב (Tap)
+	Use Separate Play and Stop Keys	שימוש במקשים נפרדים לניגון ועצירה
+	Vertical MIDI Zoom	תקריב MIDI אנכי
+	Zoom Toggle Follows Edit Selection	החלפת תקריב עוקבת אחר בחירת העריכה
