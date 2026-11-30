@@ -400,7 +400,7 @@
 	Deselected {name}	בוטלה בחירת {name}
 	Desktop app (source)	יישום שולחן עבודה (מקור)
 	Disable All	השבתת הכול
-	Discard	ביטול השינויים
+	Discard	ביטול
 	Discard Autosaved Document	השלכת מסמך שנשמר אוטומטית
 	Discard {name}…	מחיקת עותק השחזור של {name}…
 	Discarded the autosaved copy	העותק שנשמר אוטומטית הושלך
@@ -449,7 +449,7 @@
 	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	מצייר על {adapter} ואז מועתק לחלון (אטי יותר: לא ניתן לשתף את ההתקן הגרפי של החלון).
 	Drawing, image or sound	ציור, תמונה או צליל
 	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	מצייר את הבמה על הכרטיס הגרפי, ועל ה-CPU כשאין כרטיס מתאים. התמונה זהה בכל מקרה.
-	Drop	הטל
+	Drop	שחרור
 	Drop at most {n} files at once	ניתן להשליך לכל היותר {n} קבצים בבת אחת
 	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	השלכת ציורים, תמונות וצלילים על הבמה או על פריים של שכבה ממקמת אותם, או על הספרייה להוספה
 	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	השלכת {what} על הבמה או על פריים של שכבה ממקמת אותו, או על הספרייה להוספה
