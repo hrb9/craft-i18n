@@ -58,7 +58,7 @@
 	Check Again	בדיקה חוזרת
 	Check Now	בדיקה כעת
 	Check for Updates…	בדיקת עדכונים…
-	Checking for updates…	בודק עדכונים…
+	Checking for updates…	בדיקת עדכונים…
 	Clear Finished	ניקוי שהושלמו
 	Clear Finished Jobs	ניקוי משימות שהושלמו
 	Click to choose preset; double-click for settings	לחיצה לבחירת קביעה מוגדרת מראש; לחיצה כפולה להגדרות
@@ -146,7 +146,7 @@
 	Increment output file names if file exists	הוספת מספר סידורי לשמות קובצי פלט אם הקובץ קיים
 	Inspect Export Settings	בחינת הגדרות ייצוא
 	Inspect Settings…	בחינת הגדרות…
-	Installing…	מתקין…
+	Installing…	התקנה…
 	Interface Theme:	ערכת נושא לממשק:
 	Invalid range	טווח לא חוקי
 	Keyboard Shortcuts	קיצורי מקשים
@@ -239,7 +239,7 @@
 	Save Workspace As…	שמירת סביבת עבודה בשם…
 	Save and Update	שמירה ועדכון
 	Save or close your open work first; the update restarts the app.	מומלץ לשמור או לסגור תחילה עבודה פתוחה; העדכון מפעיל מחדש את היישום.
-	Saving your work…	שומר את עבודתך…
+	Saving your work…	שמירת העבודה…
 	Search presets…	חיפוש קביעות מוגדרות מראש…
 	Segment	מקטע
 	Select All Jobs	בחירת כל המשימות
@@ -249,7 +249,7 @@
 	Set Panel Visibility	הגדרת נראות חלונית
 	Shortcut recording cancelled.	הקלטת הקיצור בוטלה.
 	Show Encoding Log…	הצגת יומן קידוד…
-	Showing the first 20000 items of this folder	מציג את 20000 הפריטים הראשונים של תיקייה זו
+	Showing the first 20000 items of this folder	מוצגים 20000 הפריטים הראשונים בתיקייה זו
 	Shut down the computer when the queue finishes	כיבוי המחשב עם סיום התור
 	Shut the computer down 60 seconds after the queue finishes; you can cancel the countdown	כיבוי המחשב 60 שניות לאחר סיום התור; ניתן לבטל את הספירה לאחור
 	Social Media	רשתות חברתיות
@@ -316,7 +316,7 @@
 	{app} updated to {version}.	{app} עודכן לגרסה {version}.
 	{app} {running} follows the version chosen in the launcher, so it does not update itself.	{app} {running} עוקב אחר הגרסה שנבחרה ב-Launcher, ולכן אינו מעדכן את עצמו.
 	{app} {running} is the newest version.	{app} {running} היא הגרסה העדכנית ביותר.
-	{app} {version} is available. You have {running}.	גרסה {version} של {app} זמינה. מותקנת אצלך גרסה {running}.
+	{app} {version} is available. You have {running}.	גרסה {version} של {app} זמינה. הגרסה המותקנת היא {running}.
 	{done} of {total} items processed	{done} מתוך {total} פריטים עובדו
 	{items} ({selected} selected)	{items} ({selected} נבחרו)
 	{label} set to {shortcut}.	הקיצור של {label} הוגדר ל-{shortcut}.
