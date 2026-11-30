@@ -402,3 +402,7 @@ The two panel layout recovery messages were migrated from PhotoCraft commit `786
 ### Hebrew AniCraft parity follow-up (draft)
 
 - 29 new Hebrew interface rows by @nocturney, AI-assisted from English source meaning and code context, checked against official AniCraft commit c44b0c971d48c29b67693c2f624c9cc6bd2e3303 (merged PR #625). Existing catalog wording and prior credits are unchanged. Independent native-speaker and in-app RTL review remain pending; no runtime or cutover change.
+
+### Hebrew TextureCraft file-filter follow-up (draft)
+
+- One additional previously translated file-filter label (Images) from the retained Hebrew TextureCraft export/advanced-settings batch, verified against official `new_project_advanced.rs` blob `68593bea4da4762a213605678c52a1197c33fbc7` at line 418. AI-assisted, independent Hebrew review pending.
