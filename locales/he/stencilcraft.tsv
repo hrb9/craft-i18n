@@ -10,6 +10,7 @@
 	600 dpi	600 dpi
 	AI / EPS…	AI / EPS…
 	About StencilCraft	אודות StencilCraft
+	Action	פעולה
 	Actions	פעולות
 	Actual Size	גודל מקורי
 	Add Anchor Points	הוספת נקודות עוגן
@@ -21,6 +22,7 @@
 	All Artwork Above	כל הגרפיקה מעל
 	All Text Objects	כל אובייקטי הטקסט
 	All on Same Layers	הכול באותן שכבות
+	Angle	זווית
 	Appearance	מראה
 	Apply Last Effect	החלת האפקט האחרון
 	Arc	קשת
@@ -30,15 +32,23 @@
 	Auto Spell Check	בדיקת איות אוטומטית
 	Average	ממוצע
 	Average & Join…	מיצוע וחיבור…
+	Bevel	שיפוע קצה
+	Blank	ריק
+	Blank Document Presets ({count})	ערכות מסמך ריק ({count})
+	Bleed	גלישת דפוס (Bleed)
 	Box Select	בחירת תיבה
 	Break at Point	פיצול בנקודה
+	Brightness	בהירות
 	Bring to Front	הבאה לחזית
+	Brush	מברשת
 	Bytes sent to the cutter per write; lower it if a machine stops mid-job.	מספר הבתים הנשלחים לחותך בכל כתיבה; ניתן להקטין ערך זה אם המכשיר נעצר באמצע עבודה.
 	Calibration…	כיול…
 	Canvas	קנבס
 	Center Page	מרכוז עמוד
 	Center the mat and board (C)	מרכוז המשטח והלוח (C)
 	Center to Page	מרכוז לעמוד
+	Character Spacing	ריווח תווים
+	Character spacing	ריווח תווים
 	Check Spelling…	בדיקת איות…
 	Choose Select	מעבר לכלי הבחירה
 	Clean Up…	ניקוי…
@@ -51,18 +61,23 @@
 	Column of Four	טור של ארבעה
 	Column of Three	טור של שלושה
 	Combine (live)	שילוב (חי)
+	Concentric	משותף-מרכז
 	Connect / Rescan Devices	חיבור / סריקה מחדש של התקנים
+	Contiguous	רציף
 	Continue cutting	המשך חיתוך
 	Continue drawing	המשך ציור
 	Continue erasing	המשך מחיקה
 	Continue zooming	המשך שינוי תקריב
 	Contour	קו מתאר
 	Contour…	קו מתאר…
+	Contrast	ניגודיות
 	Convert Anchor Point	המרת נקודת עוגן
 	Convert Point	המרת נקודה
 	Convert to Path	המרה לנתיב
 	Convert to Shape	המרה לצורה
 	Copyright Symbol	סמל זכויות יוצרים
+	Corner	פינה
+	Count	ספירה
 	Create Outlines	יצירת קווי מתאר
 	Create Trim Marks	יצירת סימני חיתוך
 	Crop Image	חיתוך תמונה
@@ -77,18 +92,30 @@
 	DXF…	DXF…
 	Default fill style	סגנון מילוי ברירת מחדל
 	Defaults: new shapes	ברירות מחדל: צורות חדשות
+	Delete Layer	מחיקת שכבה
+	Delete Point	מחיקת נקודה
 	Delete Points	מחיקת נקודות
+	Delete Preset	מחיקת הגדרה קבועה מראש
 	Deselect	ביטול בחירה
 	Deselect All	ביטול בחירת הכול
+	Design File Compatibility	תאימות קובצי עיצוב
 	Design Page Settings…	הגדרות עמוד עיצוב…
 	Designs are always stored in millimetres; Units sets what you read and type. Designs are snapshotted every 30 s while unsaved.	העיצובים נשמרים תמיד במילימטרים; הגדרת היחידות קובעת את תצוגת הערכים והקלט. נשמרות נקודות שחזור של העיצובים בכל 30 שניות כל עוד לא נשמרו.
+	Despeckle	הסרת נקודות
 	Detach Lines	ניתוק קווים
 	Direct Select	בחירה ישירה
 	Direct Select (Nodes)	בחירה ישירה (צמתים)
+	Discard	ביטול
+	Distance	מרחק
 	Distort	עיוות
+	Distribute Horizontally	פיזור אופקי
 	Distribute Spacing by Value…	פיזור מרווחים לפי ערך…
+	Distribute Vertically	פיזור אנכי
+	Distribute spacing	פיזור ריווח
+	Divide	חלוקה
 	Document Setup…	הגדרת מסמך…
 	Documentation	תיעוד
+	Done	סיום
 	Dry Run	הרצת ניסיון
 	Duplicate	שכפול
 	Duplicate Above	שכפול מעל
@@ -104,12 +131,15 @@
 	Effect	אפקט
 	Ellipse	אליפסה
 	Engrave / Score	חריטה / סימון קיפול
+	Entire Font	כל הגופן
 	Envelope Options…	אפשרויות מעטפת…
 	Erase	מחיקה
 	Erase Color	מחיקת צבע
 	Erase…	מחיקה…
 	Exclude	הוצאה מן הכלל
 	Expand Appearance	הרחבת מראה
+	Expand Shape	הרחבת צורה
+	Expand…	הרחבה…
 	Export As JPEG…	ייצוא כ-JPEG…
 	Export As PDF…	ייצוא כ-PDF…
 	Export As PNG…	ייצוא כ-PNG…
@@ -120,11 +150,14 @@
 	Fill & Stroke	מילוי וקו מתאר
 	Fill Color	צבע מילוי
 	Fill Page	מילוי העמוד
+	Filters	מסננים
 	Find Font…	חיפוש גופן…
 	Find and Replace…	חיפוש והחלפה…
+	Fisheye	עין דג (Fisheye)
 	Fit Page in Window	התאמת העמוד לחלון
 	Fit the mat and board (F)	התאמת המשטח והלוח למסך (F)
 	Fit to Page	התאמה לעמוד
+	Flag	דגל
 	Flatten	השטחה
 	Flexible	גמיש
 	Font Family	משפחת גופנים
@@ -134,15 +167,22 @@
 	Freehand	יד חופשית
 	Full Screen Mode	מצב מסך מלא
 	G-code (Grbl)…	G-code (Grbl)…
+	Gap	מרווח
 	Glyphs	גליפים
 	Graphic Style	סגנון גרפי
 	Graphic Styles	סגנונות גרפיים
+	Greek	יוונית
+	Greyscale	גווני אפור
 	Grid	רשת
 	Grid Options…	אפשרויות רשת…
+	Grid spacing	מרווח רשת
+	Group name	שם קבוצה
 	Guides	קווי עזר
 	Hand	יד
 	Hand (Pan)	יד (הזזה)
+	Height	גובה
 	Hide	הסתרה
+	High Pass	מעבר עליון
 	History	היסטוריה
 	History…	היסטוריה…
 	Horizontal & Vertical Align Center	יישור למרכז אופקית ואנכית
@@ -150,13 +190,17 @@
 	Horizontal Distribute Left	פיזור צד שמאל אופקית
 	Horizontal Distribute Right	פיזור צד ימין אופקית
 	Horizontal Distribute Space	פיזור מרווחים אופקית
+	Image	תמונה
 	Image Trace	עקיבת תמונה
 	Image Trace…	עקיבת תמונה…
 	Image…	תמונה…
 	Import	ייבוא
+	Increment angle	זווית קידום
+	Inner	פנימי
 	Internal Offset…	היסט פנימי…
 	Intersect	חיתוך (Intersect)
 	Inverse	היפוך בחירה
+	Invert	היפוך
 	Join	חיבור
 	Join lines into polylines	איחוד קווים לקווים מרובי־מקטעים
 	Kerf Compensation…	פיצוי רוחב חיתוך…
@@ -170,11 +214,13 @@
 	Libraries	ספריות
 	Library	ספרייה
 	Library…	ספרייה…
+	Line Spacing	ריווח שורות
 	Line Style	סגנון קו
 	Load / Unload Media	טעינת / פריקת מדיה
 	Load Type	סוג טעינה
 	Lock	נעילה
 	Lock Guides	נעילת קווי עזר
+	Low	נמוך
 	Machine	מכונה
 	Maintenance	תחזוקה
 	Make	יצירה
@@ -189,6 +235,8 @@
 	Measure	מדידה
 	Merge Points	מיזוג נקודות
 	Merge…	מיזוג…
+	Minus Back	חיסור אחורי
+	Minus Front	חיסור קדמי
 	Mirror	שיקוף
 	Mirror Above	שיקוף כלפי מעלה
 	Mirror Below	שיקוף כלפי מטה
@@ -197,15 +245,19 @@
 	Mirror on Mat	שיקוף על המשטח
 	Modify	עיבוד צורות
 	Modify Panel…	חלונית עיבוד צורות…
+	Move	העברה
 	Move…	הזזה…
 	Multi-Cutter Jobs…	עבודות מרובות חותכים…
 	Multiple	מרובה
 	New from Template…	חדש מתבנית…
 	Next Object Above	האובייקט הבא מעל
 	Next Object Below	האובייקט הבא מתחת
+	No Fill	ללא מילוי
 	No Recent Documents	אין מסמכים אחרונים
+	No selection	אין בחירה
 	Normal Screen Mode	מצב מסך רגיל
 	Not yet implemented	עדיין לא מיושם
+	Objects	אובייקטים
 	Offset	היסט
 	Offset Path…	היסט נתיב…
 	Offset…	היסט…
@@ -214,8 +266,10 @@
 	Open Paths	נתיבים פתוחים
 	Open Recent	פתיחת אחרונים
 	Open Recovered…	פתיחת מסמכים משוחזרים…
+	Open folder	פתיחת תיקייה
 	Open…	פתיחה…
 	Operation (Cut / Engrave)	פעולה (חיתוך / חריטה)
+	Ornaments	קישוטים
 	Other Layers	שכבות אחרות
 	Outline Stroke	המרת קו מתאר לנתיב
 	Outline View	תצוגת קווי מתאר
@@ -225,6 +279,7 @@
 	PNG: Autotrace (cut round transparency)	PNG: עקיבה אוטומטית (חיתוך סביב שקיפות)
 	Packet size	גודל חבילה
 	Page Setup	הגדרת עמוד
+	Page width	רוחב עמוד
 	Panel mode	מצב חלוניות
 	Panels	חלוניות
 	Paste in Back	הדבקה מאחור
@@ -233,7 +288,10 @@
 	Paste without Formatting	הדבקה ללא עיצוב
 	Path	נתיב
 	Pathfinder	מיזוג צורות
+	Paths	נתיבים
+	Pattern	תבנית
 	Pen (Draw Path)	עט (שרטוט נתיב)
+	Perpendicular	מאונך
 	PixScan	PixScan
 	Pixel Preview	תצוגה מקדימה של פיקסלים
 	Place Lettering…	הצבת כיתוב…
@@ -245,20 +303,28 @@
 	Preferences	העדפות
 	Preferences…	העדפות…
 	Presentation Mode	מצב מצגת
+	Preset Details	פרטי ערכה
+	Pressure	לחץ
 	Preview Kerf Compensation	תצוגה מקדימה של פיצוי רוחב חיתוך
 	Print & Cut	הדפסה וחיתוך
 	Print & Cut SVG…	SVG להדפסה וחיתוך…
 	Print Page Setup…	הגדרת עמוד להדפסה…
+	Print Preview	תצוגה מקדימה להדפסה
 	Print resolution	רזולוציית הדפסה
 	Print…	הדפסה…
+	Punctuation	סימני פיסוק
+	Quality	איכות
 	Quit	יציאה
 	Radial	רדיאלי
 	Rasterize…	המרה לרסטר…
+	Recent ({count})	אחרונים ({count})
 	Recent Fonts	גופנים אחרונים
+	Recolor	צביעה מחדש
 	Recolor Artwork	צביעת גרפיקה מחדש
 	Register Print & Cut Marks	כיול סימני הדפסה וחיתוך
 	Registered Trademark Symbol	סמל סימן מסחרי רשום
 	Registration Marks	סימוני רישום
+	Regular	רגיל
 	Release	שחרור
 	Release Compound Path	שחרור נתיב מורכב
 	Release Guides	שחרור קווי עזר
@@ -270,6 +336,7 @@
 	Reset Rotate View	איפוס סיבוב תצוגה
 	Reset Workspace	איפוס סביבת עבודה
 	Reset with Warp…	איפוס עם עיוות…
+	Restore	שחזור
 	Restore Factory Defaults…	שחזור ברירות המחדל…
 	Reverse Path Direction	היפוך כיוון נתיב
 	Revert	חזרה לגרסה השמורה
@@ -284,12 +351,16 @@
 	Rotate Page	סיבוב עמוד
 	Rotate Three Copies	סיבוב שלושה עותקים
 	Rotate Two Copies	סיבוב שני עותקים
+	Rotate View	סיבוב תצוגה
+	Rotate view	סיבוב תצוגה
 	Rotate…	סיבוב…
+	Row	שורה
 	Row of Four	שורה של ארבעה
 	Row of Three	שורה של שלושה
 	Rulers	סרגלים
 	SVG…	SVG…
 	Same	זהה
+	Saturation	רוויה
 	Save As…	שמירה בשם…
 	Save Selection As…	שמירת הבחירה בשם…
 	Save Selection…	שמירת בחירה…
@@ -299,6 +370,7 @@
 	Scale Text Attributes	שינוי קנה מידה של תכונות טקסט
 	Scale…	שינוי קנה מידה…
 	Scan…	סריקה…
+	Segments	מקטעים
 	Select by Color	בחירה לפי צבע
 	Select by Color…	בחירה לפי צבע…
 	Selections	בחירות שמורות
@@ -312,6 +384,7 @@
 	Shape	צורה
 	Shapes fully inside	צורות שבתוך המסגרת במלואן
 	Shapes touching the box	צורות הנוגעות במסגרת
+	Shear	הטיה
 	Shear…	הטיה (Shear)…
 	Show All	הצגת הכול
 	Show Cut Border	הצגת גבול החיתוך
@@ -330,12 +403,14 @@
 	Show in Folder	הצגה בתיקייה
 	Show print border	הצגת גבול ההדפסה
 	Show print preview	הצגת תצוגה מקדימה להדפסה
+	Sides	צלעות
 	Simplify	פישוט
 	Single	יחידה
 	Smart Guides	קווי עזר חכמים
 	Smart Punctuation…	פיסוק חכם…
 	Smart Snapping	הצמדה חכמה
 	Smart guides	קווי עזר חכמים
+	Smooth	חלק
 	Smooth Freehand	ציור חופשי מוחלק
 	Snap to Grid	הצמדה לרשת
 	Snap to Point	הצמדה לנקודה
@@ -344,7 +419,10 @@
 	Space Vertically	פיזור אנכי
 	Space+drag or middle-drag to pan · wheel to zoom	מקש רווח וגרירה או גרירה בלחצן האמצעי להזזה · גלגלת לשינוי תקריב
 	Spelling…	בדיקת איות…
+	Spiral	ספירלה
 	Split Into Grid…	פיצול לרשת…
+	Start Recording	התחלת הקלטה
+	Start angle	זווית התחלה
 	Starter Mode	מצב מתחילים
 	Status	מצב
 	Stray Points	נקודות בודדות
@@ -360,11 +438,15 @@
 	Text Lettering	כיתוב
 	Text Stroke Color	צבע קו מתאר של טקסט
 	Text Style	סגנון טקסט
+	Text size	גודל טקסט
 	Theme	ערכת נושא
+	Threshold	סף
 	Tiled SVG Sheets…	גיליונות SVG מפוצלים…
 	Title Case	אותיות רישיות בראשי מילים
 	To Key Object	לאובייקט מפתח
 	Toggle tool rail columns	החלפת מספר טורי סרגל הכלים
+	Tolerance	סבילות (Tolerance)
+	Tool	כלי
 	Tool Holders…	מחזיקי כלים…
 	Tool: {tool}	כלי: {tool}
 	Tools: action after tool use	כלים: פעולה לאחר שימוש בכלי
@@ -376,6 +458,7 @@
 	Transform Each…	שינוי צורה לכל אחד…
 	Trim View	תצוגת חיתוך
 	Tutorials	מדריכים
+	Twist	פיתול
 	Type on a Path	כתיבה על נתיב
 	Uncombine	פירוק שילוב
 	Ungroup to Letters	פירוק קבוצה לאותיות
@@ -383,14 +466,18 @@
 	Units	יחידות
 	Unlock All	ביטול נעילת הכול
 	Unselected Artwork	גרפיקה שאינה נבחרת
+	Untitled	ללא שם
 	Update Selection	עדכון בחירה
+	Variation	וריאציה
 	Vertical Distribute Bottom	פיזור אנכי לפי קצה תחתון
 	Vertical Distribute Center	פיזור אנכי לפי מרכז
 	Vertical Distribute Space	פיזור רווח אנכי
 	Vertical Distribute Top	פיזור אנכי לפי קצה עליון
+	Visibility	נראות
 	Warp	עיוות צורה
 	Weld	ריתוך
 	When drag selecting	בעת בחירה בגרירה
+	Width	רוחב
 	Without Mat / Roll	ללא משטח / גליל
 	Zoom in	הגדלה
 	Zoom out	הקטנה
