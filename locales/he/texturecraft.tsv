@@ -273,7 +273,7 @@
 	Double-click or press Enter to edit	לחיצה כפולה או Enter לעריכה
 	Double-click to rename	לחיצה כפולה לשינוי שם
 	Download as	הורדה בתור
-	Downloaded {name}	הורד {name}
+	Downloaded {name}	{name} הורד
 	Drag onto an output channel	גרירה אל ערוץ פלט
 	Drag the frame to move the decal, a corner to scale it, the round handle to turn it	יש לגרור את המסגרת להזזת המדבקה, פינה לשינוי הגודל, או את הידית העגולה לסיבוב
 	Drags the layer stack's values along the stroke into the selected layer.	מורח את ערכי ערימת השכבות לאורך המשיכה אל תוך השכבה הנבחרת.
@@ -437,7 +437,7 @@
 	Import...	ייבוא...
 	Imported template "{name}"	התבנית "{name}" יובאה
 	Imported {name}	{name} יובא
-	Include in Bake	כלול באפייה
+	Include in Bake	הכללה באפייה
 	Index of refraction	מקדם שבירה
 	Input high	גבול קלט עליון
 	Input low	גבול קלט תחתון
@@ -994,7 +994,7 @@
 	Adds fine noise over the view	מוסיף רעש עדין על פני התצוגה
 	All Axis	כל הצירים
 	All selected texture sets processed	העיבוד של כל ערכות הטקסטורות שנבחרו הסתיים
-	Also write <mesh>.usd next to the textures: the whole mesh, with a material per texture set that reads the exported textures	כתוב גם את <mesh>.usd לצד הטקסטורות: הרשת השלמה, עם חומר לכל ערכת טקסטורות שקורא את הטקסטורות שיוצאו
+	Also write <mesh>.usd next to the textures: the whole mesh, with a material per texture set that reads the exported textures	כתיבה גם של <mesh>.usd לצד הטקסטורות: הרשת השלמה, עם חומר לכל ערכת טקסטורות שקורא את הטקסטורות שיוצאו
 	An image turned gray.	תמונה שהומרה לגוני אפור.
 	Anchor points	נקודות עיגון
 	Angle	זווית
@@ -1032,24 +1032,24 @@
 	Cage Surface Opacity	אטימות משטח הכלוב
 	Cage Wireframe	שלד הקווים של הכלוב
 	Cage Wireframe Opacity	אטימות שלד הקווים של הכלוב
-	Cancel Export	בטל ייצוא
+	Cancel Export	ביטול ייצוא
 	Cannot remove the default library.	לא ניתן להסיר את ספריית ברירת המחדל.
 	Cast shadows	הטלת צללים
 	Change the UV tiles of a texture set in Texture Set Settings	שינוי אריחי ה-UV של ערכת טקסטורות בהגדרות ערכת הטקסטורות
 	Changing the mesh or normal format can recalculate texture channels.	שינוי הרשת או פורמט הנורמלים עשוי לגרום לחישוב מחדש של ערוצי הטקסטורות.
 	Channels mapping	מיפוי ערוצים
 	Check All Mesh Maps	סימון כל מפות הרשת
-	Check all	סמן הכול
+	Check all	סימון הכול
 	Check {map} for More Texture Sets	סימון {map} בערכות טקסטורות נוספות
 	Checker mask	מסכת לוח שחמט
-	Choose how the input maps are named in this editor.	בחרו כיצד ייקראו מפות הקלט בעורך זה.
+	Choose how the input maps are named in this editor.	יש לבחור כיצד ייקראו מפות הקלט בעורך זה.
 	Choose the data folder	בחירת תיקיית הנתונים
 	Choose the folder	בחירת התיקייה
 	Clear All Cage Paint Strokes	ניקוי כל משיכות המכחול של הכלוב
 	Clear All Skew Paint Strokes	ניקוי כל משיכות המכחול של תיקון העיוות
-	Clear all overrides	נקה את כל ההגדרות העוקפות
+	Clear all overrides	ניקוי כל ההגדרות העוקפות
 	Clear channel	ניקוי ערוץ
-	Close the window and go back to the settings it opened with	סגור את החלון וחזור להגדרות שהיו בעת פתיחתו
+	Close the window and go back to the settings it opened with	סגירת החלון וחזרה להגדרות שהיו בעת פתיחתו
 	Collecting the exported files	אוסף את הקבצים שיוצאו
 	Computation mode	מצב חישוב
 	Compute tangent space per fragment	חישוב מרחב משיק לכל פרגמנט
@@ -1078,7 +1078,7 @@
 	Displacement	הסטת משטח
 	Display solo view without lighting (unlit)	הצגת התצוגה המבודדת ללא תאורה
 	Document resolution (px)	רזולוציית המסמך (פיקסלים)
-	Drop an input map onto a channel to assign it to that output.	גררו מפת קלט אל ערוץ כדי לשייך אותה לפלט זה.
+	Drop an input map onto a channel to assign it to that output.	יש לגרור מפת קלט אל ערוץ כדי לשייך אותה לפלט זה.
 	Duplicate this output	שכפול פלט זה
 	Each UV tile becomes a texture set of its own	כל אריח UV הופך לערכת טקסטורות נפרדת
 	Each material keeps its UV tiles in one texture set, and strokes paint across tiles	אריחי ה-UV של כל חומר נשמרים בערכת טקסטורות אחת, ומשיכות המברשת צובעות על פני האריחים
@@ -1088,16 +1088,16 @@
 	Enable GPU raytracing	הפעלת מעקב קרניים באמצעות המעבד הגרפי
 	Enable anisotropy	הפעלת אנאיזוטרופיה
 	Enable live preview baking process	הפעלת תצוגה מקדימה בזמן האפייה
-	Enable override	הפעל הגדרה עוקפת
+	Enable override	הפעלת הגדרה עוקפת
 	Enable specular color	הפעלת צבע השתקפות
 	Enable transmission	הפעלת העברת אור
-	Enlarge preview	הגדל את התצוגה המקדימה
+	Enlarge preview	הגדלת התצוגה המקדימה
 	Environment Alignment	יישור הסביבה
-	Export MaterialX	ייצא MaterialX
+	Export MaterialX	ייצוא MaterialX
 	Export Textures	ייצוא טקסטורות
-	Export USD asset	ייצא נכס USD
+	Export USD asset	ייצוא נכס USD
 	Export color spaces	מרחבי צבע לייצוא
-	Export shader settings	ייצא הגדרות מצליל
+	Export shader settings	ייצוא הגדרות מצליל
 	Export stopped: another project was opened	הייצוא הופסק: נפתח פרויקט אחר
 	Export stopped: the planned files for {set} changed	הייצוא הופסק: הקבצים המתוכננים עבור {set} השתנו
 	Extends Outside Shape	משתרע מעבר לצורה
@@ -1123,7 +1123,7 @@
 	Grime in cavities.	לכלוך שהצטבר בשקעים.
 	Hardware support acceleration	האצת חומרה
 	Hide Baking Meshes	הסתרת רשתות האפייה
-	Hide Console	הסתר מסוף
+	Hide Console	הסתרת המסוף
 	Hide projection gizmos	הסתרת ידיות ההקרנה
 	High (64 spp)	גבוהה (64 דגימות לפיקסל)
 	Horizontal mask	מסכה אופקית
@@ -1133,7 +1133,7 @@
 	Image inputs	תמונות קלט
 	Import cameras	ייבוא מצלמות
 	Import mesh normal maps and baked maps for all materials.	ייבוא מפות נורמלים של הרשת ומפות אפויות עבור כל החומרים.
-	Include all	כלול הכול
+	Include all	הכללת הכול
 	Input distribution	פיזור הקלטים
 	Interstice X	מרווח בציר X
 	Interstice X random	מרווח אקראי בציר X
@@ -1141,12 +1141,12 @@
 	Interstice Y random	מרווח אקראי בציר Y
 	Inverse direction	היפוך כיוון
 	Invert Checked Mesh Maps	היפוך סימון מפות הרשת
-	Invert all	הפוך את כל הסימונים
+	Invert all	היפוך כל הסימונים
 	Inverted	הפוך
 	Keep UV tiles together per material	שמירת אריחי UV יחד לפי חומר
 	Keep editing	המשך עריכה
 	Keep the cameras stored in the mesh file	שמירת המצלמות המאוחסנות בקובץ הרשת
-	Keep these settings for the next export and close the window	שמור את ההגדרות לייצוא הבא וסגור את החלון
+	Keep these settings for the next export and close the window	שמירת ההגדרות לייצוא הבא וסגירת החלון
 	LAYER STACK OPTIONS	אפשרויות ערימת השכבות
 	LIBRARY LOCATIONS	מיקומי ספריות
 	Leaves out faces turned away from the projector, so the fill doesn't run onto their back.	משמיט פאות הפונות בכיוון ההפוך למקרן, כדי שהמילוי לא יגלוש לצידן האחורי.
@@ -1196,11 +1196,11 @@
 	One or several errors have been found in Shortcuts settings	נמצאה שגיאה אחת או יותר בהגדרות קיצורי המקשים
 	Only display the selected material when painting	הצגת החומר הנבחר בלבד בעת הצביעה
 	Only the cage and the high poly meshes of the selected texture set show.	יוצגו רק הכלוב ורשתות עתירות המצולעים של ערכת הטקסטורות שנבחרה.
-	Open output directory	פתח תיקיית פלט
+	Open output directory	פתיחת תיקיית הפלט
 	Output Settings	הגדרות פלט
 	Output maps	מפות פלט
 	Override environment map color space	עקיפת מרחב הצבע של מפת הסביבה
-	Override every item	עקוף את ההגדרות של כל הפריטים
+	Override every item	עקיפת ההגדרות של כל הפריטים
 	Override(s) active	הגדרות עוקפות פעילות
 	PREVIEW OPTIONS	אפשרויות תצוגה מקדימה
 	Paints only the surface the projector sees first; parts hidden behind it stay unpainted.	צובע רק את המשטח הראשון הנראה למקרן; חלקים המוסתרים מאחוריו נותרים ללא צבע.
@@ -1234,13 +1234,13 @@
 	Reset Skew Correction Parameters	איפוס פרמטרי תיקון העיוות
 	Reset and Clear All	איפוס וניקוי הכול
 	Reset frame	איפוס המסגרת
-	Reset to default	אפס לברירת המחדל
+	Reset to default	איפוס לברירת המחדל
 	Reset {section}	איפוס {section}
 	Resolution	רזולוציה
 	Resolution X	רזולוציה בציר X
 	Resolution Y	רזולוציה בציר Y
-	Restore the default export parameters	שחזר את פרמטרי ברירת המחדל לייצוא
-	Restore the export defaults and select every texture	שחזר את ברירות המחדל לייצוא ובחר את כל הטקסטורות
+	Restore the default export parameters	שחזור פרמטרי ברירת המחדל לייצוא
+	Restore the export defaults and select every texture	שחזור ברירות המחדל לייצוא ובחירת כל הטקסטורות
 	Return to the preset's view	חזרה לתצוגה של ההגדרה המוגדרת מראש
 	Reverse rendering order	היפוך סדר הרינדור
 	Rotation 45°	סיבוב ב-45°
@@ -1251,8 +1251,8 @@
 	Same as context	זהה לרזולוציית ההקשר
 	Save Preset	שמירת הגדרה קבועה מראש
 	Save preprocessed scene files	שמירת קובצי סצנה שעברו עיבוד מקדים
-	Save settings	שמור הגדרות
-	Save the settings of each shader instance in a JSON file	שמור את ההגדרות של כל מופע מצליל בקובץ JSON
+	Save settings	שמירת הגדרות
+	Save the settings of each shader instance in a JSON file	שמירת ההגדרות של כל מופע מצליל בקובץ JSON
 	Saved texture {file}	הטקסטורה {file} נשמרה
 	Saving texture files	שומר קובצי טקסטורות
 	Scale amount	ערך קנה המידה
@@ -1263,13 +1263,13 @@
 	Scales the base resolution: below 1 the pattern is drawn coarser and smoothed back up.	משנה את רזולוציית הבסיס: בערך נמוך מ-1 התבנית מצוירת ברזולוציה נמוכה יותר ומוגדלת בהחלקה.
 	Select a 3D mesh first	יש לבחור תחילה רשת תלת־ממדית
 	Select a preview shader	בחירת מצליל לתצוגה מקדימה
-	Select every texture set, UV tile and output map	בחר את כל ערכות הטקסטורות, אריחי UV ומפות הפלט
+	Select every texture set, UV tile and output map	בחירת כל ערכות הטקסטורות, אריחי UV ומפות הפלט
 	Separate R, G and B	הפרדת R, G ו-B
 	Set the size of one unit yourself	הגדרה ידנית של גודל יחידה אחת
 	Shadows opacity	אטימות הצללים
 	Shape crop	חיתוך לפי צורה
 	Shapes laid out in a grid of tiles: rows, offsets, random size, rotation and brightness.	צורות המסודרות ברשת אריחים: שורות, היסטים, גודל, סיבוב ובהירות אקראיים.
-	Show Console	הצג מסוף
+	Show Console	הצגת המסוף
 	Show keyboard helper	הצגת עזר מקלדת
 	Show mesh wireframe	הצגת שלד הקווים של הרשת
 	Show projection gizmos	הצגת ידיות ההקרנה
@@ -1338,7 +1338,7 @@
 	UV Wrap	גלישת UV
 	Ultra (256 spp)	מרבית (256 דגימות לפיקסל)
 	Uncheck All Mesh Maps	ביטול סימון כל מפות הרשת
-	Uncheck all	בטל את כל הסימונים
+	Uncheck all	ביטול כל הסימונים
 	Unfinished Template Edit	עריכת תבנית שלא הושלמה
 	Use UV Tile workflow	שימוש בתהליך עבודה עם אריחי UV
 	Use a separate texture set for each tile	שימוש בערכת טקסטורות נפרדת לכל אריח
@@ -1365,7 +1365,7 @@
 	Worn fibreglass edges.	קצוות פיברגלס שחוקים.
 	Worn metal edges, scratched.	קצוות מתכת שחוקים ושרוטים.
 	Write 1 minus the value in this channel	כתיבת 1 פחות הערך בערוץ זה
-	Write the selected textures, and the extra files ticked in the settings	כתוב את הטקסטורות שנבחרו ואת הקבצים הנוספים שסומנו בהגדרות
+	Write the selected textures, and the extra files ticked in the settings	כתיבת הטקסטורות שנבחרו והקבצים הנוספים שסומנו בהגדרות
 	X amount	כמות בציר X
 	Y amount	כמות בציר Y
 	You can enable or disable UV tiles later in Texture Set Settings.	ניתן להפעיל או להשבית אריחי UV בהמשך, בהגדרות ערכת הטקסטורות.

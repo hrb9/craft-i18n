@@ -400,7 +400,7 @@
 	Deselected {name}	בוטלה בחירת {name}
 	Desktop app (source)	יישום שולחן עבודה (מקור)
 	Disable All	השבתת הכול
-	Discard	ביטול השינויים
+	Discard	ביטול
 	Discard Autosaved Document	השלכת מסמך שנשמר אוטומטית
 	Discard {name}…	מחיקת עותק השחזור של {name}…
 	Discarded the autosaved copy	העותק שנשמר אוטומטית הושלך
@@ -417,7 +417,7 @@
 	Document class	מחלקת מסמך
 	Documents you open or save show here, with a picture of their first frame.	מסמכים שנפתחו או נשמרו מופיעים כאן, עם תמונה של הפריים הראשון שלהם.
 	Don't ask again this session	לא להציג שאלה זו שוב בהפעלה הנוכחית
-	Don't close gaps	אל תסגור מרווחים
+	Don't close gaps	ללא סגירת מרווחים
 	Dot spacing	מרווח בין נקודות
 	Down: the button while it is pressed	לחוץ: הכפתור בעודו לחוץ
 	Downloading and verifying the update…	מוריד ומאמת את העדכון…
@@ -449,7 +449,7 @@
 	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	מצייר על {adapter} ואז מועתק לחלון (אטי יותר: לא ניתן לשתף את ההתקן הגרפי של החלון).
 	Drawing, image or sound	ציור, תמונה או צליל
 	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	מצייר את הבמה על הכרטיס הגרפי, ועל ה-CPU כשאין כרטיס מתאים. התמונה זהה בכל מקרה.
-	Drop	הטל
+	Drop	שחרור
 	Drop at most {n} files at once	ניתן להשליך לכל היותר {n} קבצים בבת אחת
 	Drop drawings, images and sounds on the stage or a layer's frame to place them, or on the Library to add them	השלכת ציורים, תמונות וצלילים על הבמה או על פריים של שכבה ממקמת אותם, או על הספרייה להוספה
 	Drop {what} on the stage or a layer's frame to place it, or on the Library to add it	השלכת {what} על הבמה או על פריים של שכבה ממקמת אותו, או על הספרייה להוספה
@@ -733,11 +733,11 @@
 	How far behind the stage this layer is: when the camera pans, a deeper layer moves less (parallax). Negative is in front.	עד כמה שכבה זו מרוחקת מאחורי הבמה: בהזזת מצלמה, שכבה עמוקה יותר זזה פחות (פרלקסה). ערך שלילי נמצא מלפנים.
 	How much the stroke is smoothed: 0 follows the hand closely	מידת החלקת המשיכה: 0 עוקב מקרוב אחר תנועת היד
 	How open ends finish: flat at the end (None), rounded, or squared off past it	אופן סיום קצוות פתוחים: ישר בקצה (ללא), מעוגל או מרובע מעבר לקצה
-	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	אופן השתנות רוחב הקו לאורכו. עצב ידנית עם כלי הרוחב (U).
+	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	אופן השתנות רוחב הקו לאורכו. ניתן לעצב אותו ידנית בעזרת כלי הרוחב (U).
 	Hue	גוון
 	Icons: Lucide (ISC)	סמלים: Lucide (ISC)
 	If AniCraft closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	אם AniCraft נסגר במפתיע, ההפעלה הבאה תציע לשחזר אותו. העותקים נשמרים בתיקיית ההגדרות, לעולם לא על הקבצים שלך, ונמחקים בעת שמירה.
-	If you don't save, your changes since the last save will be lost.	אם לא תשמור, השינויים מאז השמירה האחרונה יאבדו.
+	If you don't save, your changes since the last save will be lost.	ללא שמירה, השינויים מאז השמירה האחרונה יאבדו.
 	Image added to the Library	התמונה נוספה לספרייה
 	Immediate	מיידי
 	Import an image into the Library first (File › Import › Import to Library), then fill with it.	תחילה יש לייבא תמונה לספרייה (קובץ › ייבוא › ייבוא לספרייה), ולאחר מכן להשתמש בה למילוי.
@@ -751,8 +751,8 @@
 	Import to stage (SVG, PNG or JPEG; WAV, OGG or MP3 onto a new layer)	ייבוא לבמה (SVG, PNG או JPEG; WAV, OGG או MP3 בשכבה חדשה)
 	in use	בשימוש
 	In {folder}	בתוך {folder}
-	Include sound	כלול צליל
-	Include sounds	כלול צלילים
+	Include sound	הכללת צליל
+	Include sounds	הכללת צלילים
 	Ink	דיו
 	Ink Bottle	בקבוק דיו
 	Inner	פנימי
@@ -853,7 +853,7 @@
 	Library…	ספרייה…
 	Licenses & Notices	רישיונות והודעות
 	Like Event, but not if the sound is already playing	כמו אירוע, אך לא אם הצליל כבר מתנגן
-	Limit how far the joint turns, in every pose	הגבל כמה המפרק יכול להסתובב בכל תנוחה
+	Limit how far the joint turns, in every pose	הגבלת טווח הסיבוב של המפרק בכל תנוחה
 	Limits	גבולות
 	Line type	סוג קו
 	Line {line}, column {column}: {message}	שורה {line}, עמודה {column}: {message}
@@ -989,7 +989,7 @@
 	None yet. Set up a brush in Properties, then save it below.	עדיין אין מברשות אישיות. יש להגדיר מברשת בחלונית המאפיינים, ולאחר מכן לשמור אותה למטה.
 	Not Now	לא עכשיו
 	NOTICE	הודעה
-	Name it to address it from actions (letters, digits and _). Its events work without a name.	תן לו שם כדי לפנות אליו מפעולות (אותיות, ספרות ו-_). האירועים שלו פועלים גם ללא שם.
+	Name it to address it from actions (letters, digits and _). Its events work without a name.	יש לתת לו שם כדי לפנות אליו מפעולות (אותיות, ספרות ו-_). האירועים שלו פועלים גם ללא שם.
 	Never saved	מעולם לא נשמר
 	New Folder	תיקייה חדשה
 	New Text	טקסט חדש
@@ -2078,3 +2078,32 @@ button state	Hit	אזור לחיצה
 button state	Over	ריחוף
 left channel	L	ש'
 right channel	R	י'
+	Selection edges hidden	קצוות הבחירה מוסתרים
+	Selection edges shown	קצוות הבחירה מוצגים
+	Data Table	טבלת נתונים
+	Window grip: drag to dock this window	ידית החלון: יש לגרור כדי לעגן את החלון
+	Tools panel menu	תפריט חלונית הכלים
+	Collapse to icons	צמצום לסמלים
+	Close {panel}	סגירת {panel}
+	Resize	שינוי גודל
+	Convert Lines to Fills	המרת קווים למילויים
+	Turns each selected line into a fill of its outline, in the line's colour, and keeps a fill the shape already has	המרת כל קו שנבחר למילוי בצורת המתאר שלו ובצבע הקו, תוך שמירה על המילוי הקיים של הצורה
+	Select a line to turn it into a fill. A fill on its own stays as it is	יש לבחור קו כדי להמיר אותו למילוי. מילוי ללא קו נשאר כפי שהוא
+	Move {filter}: drag, or {up} and {down}	הזזת {filter}: בגרירה או באמצעות {up} ו־{down}
+	Fold {filter}	כיווץ {filter}
+	Unfold {filter}	הרחבת {filter}
+	Turn {filter} off (it keeps its settings)	כיבוי {filter} (ההגדרות נשמרות)
+	Turn {filter} on	הפעלת {filter}
+	{filter} (off)	{filter} (כבוי)
+	Parenting view	תצוגת יחסי הורה־ילד
+	Swatch {n}: {name}	דוגמית צבע {n}: {name}
+	{name} (imported)	{name} (לאחר ייבוא)
+	{name}, imported, unsaved changes	{name}, לאחר ייבוא, שינויים שלא נשמרו
+	{name}, imported	{name}, לאחר ייבוא
+	{name}, unsaved changes	{name}, שינויים שלא נשמרו
+	Imported	לאחר ייבוא
+	Close {name}	סגירת {name}
+	Imported from {path}. Saving makes a new AniCraft document; the original is never changed.	המסמך יובא מ־{path}. השמירה יוצרת מסמך AniCraft חדש; המקור נשאר ללא שינוי.
+	Not saved yet	טרם נשמר
+	View only the active layer	הצגת השכבה הפעילה בלבד
+	View only the active layer: hide the other layers' rows here (they stay on the stage). Click again to show every layer	הצגת השכבה הפעילה בלבד: הסתרת השורות של שאר השכבות כאן (הן נשארות על הבמה). לחיצה נוספת תציג את כל השכבות
