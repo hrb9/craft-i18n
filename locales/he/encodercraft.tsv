@@ -149,8 +149,8 @@
 	Installing…	התקנה…
 	Interface Theme:	ערכת נושא לממשק:
 	Invalid range	טווח לא חוקי
-	Keyboard Shortcuts	קיצורי מקשים
-	Keyboard shortcuts restored to defaults.	קיצורי המקשים שוחזרו לברירות המחדל.
+	Keyboard Shortcuts	קיצורי מקלדת
+	Keyboard shortcuts restored to defaults.	קיצורי המקלדת שוחזרו לברירות המחדל.
 	Language:	שפה:
 	Largest frame	הפריים הגדול ביותר
 	Local Storage	אחסון מקומי
@@ -222,7 +222,7 @@
 	Renderer:	מנוע רינדור:
 	Rendering & Hardware Acceleration	רינדור והאצת חומרה
 	Replace target preset on selected job(s)	החלפת קביעת היעד המוגדרת מראש במשימות שנבחרו
-	Reset Keyboard Shortcuts	איפוס קיצורי מקשים
+	Reset Keyboard Shortcuts	איפוס קיצורי מקלדת
 	Reset Selected	איפוס הבחירה
 	Reset Workspace	איפוס סביבת עבודה
 	Reset selected job(s) back to Ready	איפוס המשימות שנבחרו חזרה למצב מוכן
@@ -243,7 +243,7 @@
 	Search presets…	חיפוש קביעות מוגדרות מראש…
 	Segment	מקטע
 	Select All Jobs	בחירת כל המשימות
-	Select Change, then press the shortcut you want.	יש לבחור בשינוי ולאחר מכן להקיש את קיצור המקשים הרצוי.
+	Select Change, then press the shortcut you want.	יש לבחור ב"שינוי" ולאחר מכן להקיש את הקיצור הרצוי.
 	Select Default Output Directory	בחירת תיקיית פלט ברירת מחדל
 	Set Destination Directory…	הגדרת תיקיית יעד…
 	Set Panel Visibility	הגדרת נראות חלונית
