@@ -704,8 +704,8 @@
 	Render on the CPU	רינדור במעבד (CPU)
 	Rendering	רינדור
 	Rendering (path traced)	רינדור (עקיבת נתיבים)
-	Rendering on CPU: {n} / {max} samples, {s} s	מרנדר ב-CPU: {n} / {max} דגימות, {s} ש'
-	Rendering on GPU: {n} / {max} samples, {s} s	מרנדר ב-GPU: {n} / {max} דגימות, {s} ש'
+	Rendering on CPU: {n} / {max} samples, {s} s	רינדור ב-CPU: {n} / {max} דגימות, {s} ש'
+	Rendering on GPU: {n} / {max} samples, {s} s	רינדור ב-GPU: {n} / {max} דגימות, {s} ש'
 	Rendering, path traced	רינדור, מעקב קרניים
 	Replace Color	החלפת צבע
 	Replacement color	צבע מחליף
@@ -821,7 +821,7 @@
 	Spread Angle	זווית פיזור
 	Stamp depth	עומק חותמת
 	Start window	חלון התחלה
-	Starting render...	מתחיל רינדור...
+	Starting render...	תחילת רינדור...
 	Stencil	שבלונה (Stencil)
 	Steps	שלבים
 	Streaks	פסים
@@ -1213,7 +1213,7 @@
 	Position random Y	מיקום אקראי בציר Y
 	Post effects	אפקטים לאחר העיבוד
 	Post effects (viewport and Rendering mode)	אפקטים לאחר העיבוד (חלון התצוגה ומצב הרינדור)
-	Preparing texture export	מתכונן לייצוא הטקסטורות
+	Preparing texture export	הכנה לייצוא הטקסטורות
 	Preset name	שם ההגדרה הקבועה מראש
 	Preview the Selected Map	תצוגה מקדימה של המפה שנבחרה
 	Project Mesh	רשת הפרויקט
@@ -1227,7 +1227,7 @@
 	Recompute vertex normals	חישוב מחדש של נורמלי הקודקודים
 	Relative to Low Mesh (per UV Tile)	ביחס לרשת דלת הפוליגונים (לכל אריח UV)
 	Relative to Min/Max (per UV Tile)	ביחס לערכי מינימום ומקסימום (לכל אריח UV)
-	Rendering the selected maps	מרנדר את המפות שנבחרו
+	Rendering the selected maps	רינדור המפות שנבחרו
 	Reorder	שינוי סדר
 	Replaces the mesh's vertex normals with newly computed ones in the exported file.	החלפת נורמלי הקודקודים של הרשת בקובץ המיוצא בנורמלים שחושבו מחדש.
 	Reset Cage Parameters	איפוס פרמטרי הכלוב

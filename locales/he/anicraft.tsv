@@ -257,7 +257,7 @@
 	Cancelled	בוטל
 	Cap	קצה קו
 	Centre	מרכוז
-	Changed the stroke's width. {undo} to undo.	רוחב הקו שונה. {undo} לביטול.
+	Changed the stroke's width. {undo} to undo.	רוחב קו המתאר שונה. {undo} לביטול.
 	Change…	שינוי…
 	Character turnaround	סיבוב דמות
 	Check Frame Script	בדיקת תסריט פריים
@@ -282,7 +282,7 @@
 	Click a fill or an enclosed area to pour it.	יש ללחוץ על מילוי או על אזור סגור כדי לשפוך אותו.
 	Click a fill to pick its colour, gradient or bitmap (then pour it with the Paint Bucket), or a line to pick its colour, width and profile (then apply it with the Ink Bottle). With shapes selected, the picked style goes onto them. Shift-click picks into the other swatch only.	לחיצה על מילוי דוגמת את צבעו, המעבר או מפת הסיביות (ולאחר מכן שפיכה עם דלי הצבע), או על קו לדגימת צבעו, רוחבו והפרופיל שלו (והחלה עם קסת הדיו). כשצורות נבחרות, הסגנון שנדגם מוחל עליהן. Shift+לחיצה דוגמת לדוגמית האחרת בלבד.
 	Click a key to change it or + to add one; right-click a key to remove it. Changes save as you go.	יש ללחוץ על מקש לשינוי או על + להוספה; לחיצה ימנית על מקש מסירה אותו. השינויים נשמרים מיידית.
-	Click a shape to give it the current stroke colour and width.	לחיצה על צורה מעניקה לה את צבע הקו ורוחבו הנוכחיים.
+	Click a shape to give it the current stroke colour and width.	לחיצה על צורה מעניקה לה את צבע קו המתאר ורוחבו הנוכחיים.
 	Click a shape to give it this line.	לחיצה על צורה מעניקה לה קו זה.
 	Click a shape to show its points; on a merged drawing, the points of everything connected to it. Drag points or handles to reshape (a shared point moves every shape that has it; a smooth point's handles stay in line, Alt moves one alone); drag a line or fill to move everything connected. Shift adds to the point selection, drag on empty space to marquee points, arrow keys nudge them. Double-click an edge to add a point, Delete removes points, and right-click makes a point smooth or a corner. A motion path's points edit the same way (its ends stay).	לחיצה על צורה מציגה את נקודותיה; בציור ממוזג, את הנקודות של כל מה שמחובר אליה. גרירת נקודות או ידיות מעצבת מחדש (נקודה משותפת מזיזה כל צורה שכוללת אותה; ידיות של נקודה חלקה נשארות בקו אחד, Alt מזיז אחת לבדה); גרירת קו או מילוי מזיזה את כל המחובר. Shift מוסיף לבחירת הנקודות, גרירה בשטח ריק יוצרת מסגרת בחירה, מקשי החצים מזיזים מעט. לחיצה כפולה על שפה מוסיפה נקודה, Delete מסיר נקודות ולחיצה ימנית הופכת נקודה לחלקה או לפינה. נקודות נתיב התנועה נערכות באותו אופן (קצותיו נשארים).
 	Click inside an outline to fill it (on the layer's lines), or on a fill to recolour it. The gap size closes small openings.	לחיצה בתוך קו מתאר ממלאת אותו (על קווי השכבה), או על מילוי לצביעה מחדש. גודל המרווח סוגר פתחים קטנים.
@@ -445,8 +445,8 @@
 	Draw where each button answers the pointer (its Hit frame) over the movie	ציור המקום שבו כל כפתור מגיב למצביע (פריים הלחיצה שלו) מעל הסרט
 	Drawing	ציור
 	Drawing Object	אובייקט ציור
-	Drawing on {adapter}, straight into the window.	מצייר על {adapter}, ישירות לחלון.
-	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	מצייר על {adapter} ואז מועתק לחלון (אטי יותר: לא ניתן לשתף את ההתקן הגרפי של החלון).
+	Drawing on {adapter}, straight into the window.	ציור על {adapter}, ישירות לחלון.
+	Drawing on {adapter}, then copied to the window (slower: the window's graphics device can't be shared).	ציור על {adapter}, ולאחר מכן העתקה לחלון (אטי יותר: לא ניתן לשתף את ההתקן הגרפי של החלון).
 	Drawing, image or sound	ציור, תמונה או צליל
 	Draws the stage on the graphics card, and on the CPU when there is no card that can. The picture is the same either way.	מצייר את הבמה על הכרטיס הגרפי, ועל ה-CPU כשאין כרטיס מתאים. התמונה זהה בכל מקרה.
 	Drop	שחרור
@@ -668,7 +668,7 @@
 	Front, three-quarter, side and back views side by side, on head-height guides eight heads tall	מבטים חזית, שלושה-רבעים, פרופיל וגב זה לצד זה, על קווי עזר בגובה שמונה ראשים
 	Full HD video	וידאו Full HD
 	Full volume on both channels	עוצמה מלאה בשני הערוצים
-	GPU starting	המעבד הגרפי מאתחל
+	GPU starting	אתחול המעבד הגרפי
 	Gap length	אורך מרווח
 	Gap size	גודל מרווח
 	Get Layer Properties	קבלת מאפייני שכבה
@@ -716,8 +716,8 @@
 	Horizontal guides are at y, vertical ones at x, in stage pixels from its top-left corner	מיקום קווי עזר אופקיים נקבע לפי y, ואנכיים לפי x, בפיקסלים ביחס לפינה השמאלית העליונה של הבמה
 	Horizontal ruler	סרגל אופקי
 	Horizontal spacing	מרווח אופקי
-	How much of the stroke swells from a point at its start	מידת ההתרחבות של הקו מנקודה צרה בתחילתו
-	How much of the stroke thins to a point at its end	מידת ההיצרות של הקו עד לנקודה בקצהו
+	How much of the stroke swells from a point at its start	מידת ההתרחבות של קו המתאר מנקודה צרה בתחילתו
+	How much of the stroke thins to a point at its end	מידת ההיצרות של קו המתאר עד לנקודה בקצהו
 	HTML canvas	HTML canvas
 	Heard for {time} ({why}). Presets are shaped over this time; editing one makes it Custom.	מושמע למשך {time} ({why}). ערכות מוגדרות מעוצבות על משך זה; עריכת ערכה הופכת אותה למותאמת אישית.
 	Hide object	הסתרת עצם
@@ -728,12 +728,12 @@
 	Highlight	הדגשה
 	Hit: the area that answers the pointer, never shown (drawn over the other states while you edit them)	פגיעה: האזור המגיב למצביע, אינו מוצג לעולם (מצויר מעל המצבים האחרים בזמן העריכה)
 	Horizontal Center	מרכז אופקי
-	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	ריחוף מעל קו מציג את נקודות הרוחב שלו. גרירת ידית של נקודה מרחיבה או מצרה את הקו שם (Alt: צד אחד בלבד), גרירת הנקודה מזיזה לאורכו, וגרירה בכל מקום על הקו מוסיפה נקודה. לחיצה על נקודה והקשה על Delete מסירה אותה.
+	Hover a stroke to see its width points. Drag a point's handle to widen or narrow the stroke there (Alt: one side only), drag its dot to slide it along, or drag anywhere on the stroke to add a point. Click a point and press Delete to remove it.	ריחוף מעל קו מתאר מציג את נקודות הרוחב שלו. גרירת ידית של נקודה מרחיבה או מצרה את קו המתאר שם (Alt: צד אחד בלבד), גרירת הנקודה מזיזה לאורכו, וגרירה בכל מקום על קו המתאר מוסיפה נקודה. לחיצה על נקודה והקשה על Delete מסירה אותה.
 	How corners turn: sharp (Miter), rounded, or cut across (Bevel)	אופן פניית הפינות: חדות (חיבור זווית), מעוגלות או קטומות (שיפוע)
 	How far behind the stage this layer is: when the camera pans, a deeper layer moves less (parallax). Negative is in front.	עד כמה שכבה זו מרוחקת מאחורי הבמה: בהזזת מצלמה, שכבה עמוקה יותר זזה פחות (פרלקסה). ערך שלילי נמצא מלפנים.
 	How much the stroke is smoothed: 0 follows the hand closely	מידת החלקת המשיכה: 0 עוקב מקרוב אחר תנועת היד
 	How open ends finish: flat at the end (None), rounded, or squared off past it	אופן סיום קצוות פתוחים: ישר בקצה (ללא), מעוגל או מרובע מעבר לקצה
-	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	אופן השתנות רוחב הקו לאורכו. ניתן לעצב אותו ידנית בעזרת כלי הרוחב (U).
+	How the stroke's width varies along it. Shape it by hand with the Width tool (U).	אופן השתנות רוחב קו המתאר לאורכו. ניתן לעצב אותו ידנית בעזרת כלי הרוחב (U).
 	Hue	גוון
 	Icons: Lucide (ISC)	סמלים: Lucide (ISC)
 	If AniCraft closes unexpectedly, the next start offers to restore it. Copies stay in the settings folder, never over your files, and go away when you save.	אם AniCraft נסגר במפתיע, ההפעלה הבאה תציע לשחזר אותו. העותקים נשמרים בתיקיית ההגדרות, לעולם לא על הקבצים הקיימים, ונמחקים בעת שמירה.
@@ -1110,7 +1110,7 @@
 	Past its ends the gradient starts again	מעבר לקצותיו, מעבר הצבע מתחיל מחדש
 	Paste Ease	הדבקת עקומת קצב
 	Path	נתיב
-	Pen pressure sets the stroke's opacity (its average over the stroke)	לחץ העט קובע את אטימות הקו (בממוצע לאורך הקו)
+	Pen pressure sets the stroke's opacity (its average over the stroke)	לחץ העט קובע את אטימות קו המתאר (בממוצע לאורך קו המתאר)
 	Pen pressure varies the size, from 10 % to the full size	לחץ העט משנה את גודל המברשת, מ־10% ועד לגודל המלא
 	Pins	נעצים
 	Playback volume	עוצמת השמע בהפעלה
@@ -1151,7 +1151,7 @@
 	Picked the radial gradient.	נדגם מעבר צבע מעגלי.
 	Picked with the Eyedropper. It stays where it was on the stage (lock fill). Pick a colour to fill with a solid colour again.	נדגם בטפטפת. נשאר במקומו על הבמה (נעילת מילוי). יש לבחור צבע כדי למלא שוב בצבע אחיד.
 	Picked {color} into the fill colour.	{color} נדגם לצבע המילוי.
-	Picked {color} into the stroke colour.	{color} נדגם לצבע הקו.
+	Picked {color} into the stroke colour.	{color} נדגם לצבע קו המתאר.
 	Pin	הצמדה
 	Pin Bone	נעיצת עצם
 	Pin Here	הצמדה כאן
@@ -1179,7 +1179,7 @@
 	Playback	ניגון
 	Playhead	סמן ניגון
 	Playhead (frame ruler)	ראש נגינה (סרגל פריימים)
-	Playing without sound: {e}	מתנגן ללא שמע: {e}
+	Playing without sound: {e}	ניגון ללא שמע: {e}
 	Plays	מספר הפעלות
 	Plays again and again: to the end of the movie (event) or of this span (stream)	מנגן שוב ושוב: עד סוף הסרט (אירוע) או עד סוף מקטע זה (זרם)
 	Plays in full from this keyframe, independent of the timeline	מתנגן במלואו מפריים-מפתח זה, ללא תלות בציר הזמן
@@ -1246,7 +1246,7 @@
 	Publish report	דוח פרסום
 	Publish {format}	פרסום {format}
 	Published	פורסם
-	Publishing	מפרסם
+	Publishing	פרסום
 	Publishing is already running	הפרסום כבר רץ
 	Publishing is running	הפרסום פועל
 	Put every shortcut back to the defaults	החזרת כל קיצורי המקשים לברירת המחדל
@@ -1542,13 +1542,13 @@
 	Start	התחלה
 	Start Screen	מסך פתיחה
 	Start a bone on a symbol instance (convert artwork with F8), then drag to the instance it moves.	יש להתחיל עצם על מופע סמל (המרת גרפיקה עם F8), ואז לגרור אל המופע שהיא מזיזה.
-	Starting the graphics card…	מאתחל את הכרטיס הגרפי…
+	Starting the graphics card…	אתחול הכרטיס הגרפי…
 	Step one frame	צעד פריים אחד
 	Stereo	סטריאו
 	Stop after the frame being made; formats not started don't run	עצירה לאחר הפריים שנוצר כעת; פורמטים שטרם החלו לא ירוצו
 	Stop colour (this stop stays transparent)	צבע עצירה (עצירה זו נשארת שקופה)
 	Stop the preview	עצירת התצוגה המקדימה
-	Stopping…	עוצר…
+	Stopping…	עצירה…
 	Stops this sound	עוצר צליל זה
 	Storyboard	לוח סיפור
 	Storyboard 16:9	לוח סיפור 16:9
@@ -1557,14 +1557,14 @@
 	Straighten Path	יישור נתיב
 	Straighten motion path	יישור נתיב תנועה
 	Stream	זרם
-	Stroke Style	סגנון קו
-	Stroke cap	קצה קו
-	Stroke colour	צבע קו
-	Stroke join	חיבור קו
-	Stroke on/off	קו פעיל/כבוי
-	Stroke style	סגנון קו
-	Stroke width	רוחב קו
-	Stroke width profile	פרופיל רוחב קו
+	Stroke Style	סגנון קו מתאר
+	Stroke cap	קצה קו מתאר
+	Stroke colour	צבע קו מתאר
+	Stroke join	חיבור קו מתאר
+	Stroke on/off	קו מתאר פעיל/כבוי
+	Stroke style	סגנון קו מתאר
+	Stroke width	רוחב קו מתאר
+	Stroke width profile	פרופיל רוחב קו מתאר
 	Strokes	משיכות
 	Subselect	בחירת-משנה
 	Subselect Rectangle	מלבן בחירת-משנה
@@ -1790,8 +1790,8 @@
 	Window graphics	עיבוד גרפי של החלון
 	Window › Brush Library: every brush with a preview, and your own	חלון › ספריית מברשות: כל המברשות עם תצוגה מקדימה, כולל המברשות האישיות
 	Windows' own graphics: try this if the window flickers or goes black with another choice.	מנגנון הגרפיקה של Windows: ניתן לנסות אותו אם החלון מהבהב או הופך לשחור בשיטה אחרת.
-	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	ללא עט דיגיטלי, ציור מהיר יותר יוצר קו דק יותר, בדומה ללחץ עט חלש
-	Working…	עובד…
+	Without a pen: drawing faster makes the stroke thinner, as a pen pressed lightly would	ללא עט דיגיטלי, ציור מהיר יותר יוצר קו מתאר דק יותר, בדומה ללחץ עט חלש
+	Working…	בעבודה…
 	Workspace	סביבת עבודה
 	Wrap	גלישת שורות
 	Wrap lines at a fixed width; off, each paragraph stays on one line	גלישת שורות ברוחב קבוע; כבוי משאיר כל פסקה בשורה אחת
@@ -1816,7 +1816,7 @@
 	broken tween	ביניים שבור
 	by {author} · {id} · {size} KB	מאת {author} · {id} · {size} KB
 	cache {frames} fr · {size} MB · {hit}% hit	מטמון {frames} פר' · {size} MB · {hit}% פגיעות
-	cancelling	מבטל
+	cancelling	ביטול
 	changes	שינויים
 	classic tween	ביניים קלאסי
 	could not open {path}: {e}	לא ניתן לפתוח את {path}: {e}
@@ -1853,8 +1853,8 @@
 	paused	מושהה
 	play / stop	ניגון / עצירה
 	played once	נוגן פעם אחת
-	playing	מתנגן
-	quitting	יוצא
+	playing	ניגון
+	quitting	יציאה
 	render {ms} ms · tiles {ready}/{needed}	רינדור {ms} מ"ש · אריחים {ready}/{needed}
 	render {ms} ms · {renderer} · tiles {ready}/{needed}	רינדור {ms} מ"ש · {renderer} · אריחים {ready}/{needed}
 	selected	נבחר
