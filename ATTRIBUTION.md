@@ -467,3 +467,7 @@ Written by Lucas Batista (@batistalucasv) with AI assistance from the plain mean
 ### Hebrew TextureCraft file-filter follow-up (draft)
 
 - One additional previously translated file-filter label (Images) from the retained Hebrew TextureCraft export/advanced-settings batch, verified against official `new_project_advanced.rs` blob `68593bea4da4762a213605678c52a1197c33fbc7` at line 418. AI-assisted, independent Hebrew review pending.
+
+### Hebrew DeckCraft panel and presentation follow-up (draft)
+
+- 31 additional Hebrew interface rows proposed by @nocturney, AI-assisted with ChatGPT from the English source meaning and DeckCraft code context. Missing-key discovery: @filforce95 in [craft-i18n#658](https://github.com/storytold/craft-i18n/pull/658); the German wording was not used to derive the Hebrew translations. Source checked against `deckcraft@27dd4570b7e34c4479d46fe5371df72c17aa83a7` and its pinned `craft-libs@82ae5969349f2f70175011e01983eea32e4ae905`. Based on [#326](https://github.com/storytold/craft-i18n/pull/326) at `3c1398a9662825dc54c504f7fe537e49ae2adb32`; existing rows and contributor credits are unchanged. `Browse` and the four keys in #640 are excluded. The additions are listed in `drafts/he/deckcraft.tsv`; native-speaker and in-app RTL review remain pending.
