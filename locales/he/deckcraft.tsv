@@ -1110,3 +1110,34 @@
 	{name}  (dictionary)	{name}  (מילון)
 	{n} pt glow	זוהר {n} נקודות
 dash style	Dash	קו
+	(missing)	(הקובץ חסר)
+	+ New Slide	+ שקופית חדשה
+	Click the slide to zoom in. Esc cancels.	יש ללחוץ על השקופית כדי להגדיל את התצוגה. לביטול, יש להקיש Esc.
+	Go to slide	מעבר לשקופית
+	Has animation or transition	כוללת הנפשה או מעבר
+	Masters	תבניות בסיס
+	Measurement units	יחידות מידה
+	No glow	ללא זוהר
+	No soft edges	ללא קצוות רכים
+	Presentation Views	תצוגות מצגת
+	Remove Section && Slides	הסרת מקטע ושקופיות
+	Rotation {rot}°, brightness {brightness}, contrast {contrast}	סיבוב {rot}°, בהירות {brightness}, ניגודיות {contrast}
+	Select a picture to rotate it or change brightness and contrast	יש לבחור תמונה כדי לסובב אותה או לשנות את הבהירות והניגודיות שלה
+	Slide	שקופית
+	Slide inserted after {slide}	נוספה שקופית אחרי שקופית {slide}
+	Slide show	הצגת שקופיות
+	Slide {n} of {N}	שקופית {n} מתוך {N}
+	Slide {number}	שקופית {number}
+	Slide {slide} changed	שקופית {slide} שונתה
+	Slide {slide} deleted	שקופית {slide} נמחקה
+	Slide {slide} of {count}	שקופית {slide} מתוך {count}
+	Slide {slide}   Total {total}	זמן בשקופית: {slide}   זמן כולל: {total}
+	Text boxes have no picture options	אין אפשרויות תמונה לתיבות טקסט
+	This slide has no title placeholder.	בשקופית זו אין מציין מיקום לכותרת.
+	Your name (comments)	שמך (להערות)
+	{label} color	צבע {label}
+	{language} (not checked)	{language} (ללא בדיקת איות ודקדוק)
+	{name} Slide Master	תבנית בסיס לשקופית: {name}
+	{radius} pt glow	זוהר {radius} נקודות
+	{radius} pt soft edges	קצוות רכים: {radius} נקודות
+	{title} — Edited	{title} — נערך
