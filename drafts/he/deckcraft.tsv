@@ -1,7 +1,37 @@
 # Draft rows in locales/he/deckcraft.tsv. Not read by the apps.
 	(missing)
 	+ New Slide
+	Add a category
+	Add a tag
+	Add a title
+	Add an author
+	Add comments
+	Align Bottom
+	Align Center
+	Align Middle
+	Align Selected Objects
+	Align Top
+	Align to Slide
+	All Borders
+	As One Object
+	Background Styles
+	Background fill
+	Bottom Border
+	Bottom bevel
+	Bottom shadow
+	By Paragraph
+	Canvas scroll bars
+	Centered shadow
+	Chart data
+	Check Accessibility
+	Check for Issues
+	Choose a body font.
+	Choose a heading font.
 	Click the slide to zoom in. Esc cancels.
+	Close Master View
+	Create PDF Document
+	Diagonal Down Border
+	Diagonal Up Border
 	Go to slide
 	Has animation or transition
 	Masters
@@ -15,12 +45,12 @@
 	Slide
 	Slide inserted after {slide}
 	Slide show
-	Slide {n} of {N}
 	Slide {number}
+	Slide {n} of {N}
+	Slide {slide}   Total {total}
 	Slide {slide} changed
 	Slide {slide} deleted
 	Slide {slide} of {count}
-	Slide {slide}   Total {total}
 	Text boxes have no picture options
 	This slide has no title placeholder.
 	Your name (comments)

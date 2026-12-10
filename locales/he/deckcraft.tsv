@@ -15,9 +15,11 @@
 	  Present  	  הצגה  
 	 (not checked)	 (לא נבדק)
 	 — Edited	 — נערך
+	(missing)	(הקובץ חסר)
 	(no spelling suggestions)	(אין הצעות איות)
 	+ Add	+ הוספה
 	+ New Comment	+ הערה חדשה
+	+ New Slide	+ שקופית חדשה
 	+ Row	+ שורה
 	+ Series	+ סדרה
 	1 picture	תמונה אחת
@@ -67,8 +69,13 @@
 	Add Shape Before	הוספת צורה לפני
 	Add Shape Below	הוספת צורה מתחת
 	Add Vertical Guide	הוספת קו עזר אנכי
+	Add a category	הוספת קטגוריה
 	Add a picture or a text box first	יש להוסיף תחילה תמונה או תיבת טקסט
+	Add a tag	הוספת תגית
+	Add a title	הוספת כותרת
 	Add a title with a picture or some text to get layout ideas.	הוספת כותרת עם תמונה או מעט טקסט תניב רעיונות פריסה.
+	Add an author	הוספת מחבר
+	Add comments	הוספת הערות
 	Add to Quick Access Toolbar	הוספה לסרגל הכלים לגישה מהירה
 	Add\nAnimation	הוספת\nהנפשה
 	Address:	כתובת:
@@ -78,10 +85,17 @@
 	After text	אחרי הטקסט
 	After:	אחרי:
 	Album theme	ערכת נושא לאלבום
+	Align Bottom	יישור לתחתית
 	Align Cell Text	יישור טקסט תא
+	Align Center	יישור למרכז אופקי
+	Align Middle	יישור למרכז אנכי
+	Align Selected Objects	יישור האובייקטים שנבחרו זה לזה
+	Align Top	יישור לחלק העליון
 	Align text to the bottom of the cell	יישור טקסט לתחתית התא
 	Align text to the center of the cell	יישור טקסט למרכז התא
 	Align text to the top of the cell	יישור טקסט לראש התא
+	Align to Slide	יישור ביחס לשקופית
+	All Borders	כל הגבולות
 	All caps	אותיות רישיות בלבד
 	All slides	כל השקופיות
 	Alt Text	טקסט חלופי
@@ -90,6 +104,7 @@
 	An open-source, clean-room project. Not affiliated with Microsoft.	פרויקט קוד פתוח עצמאי (clean-room). ללא זיקה למיקרוסופט.
 	Animated GIF (.gif)	GIF מונפש (.gif)
 	Animation Painter (double-click to keep it on)	מברשת הנפשות (לחיצה כפולה להשארתה פעילה)
+	Animation Pane	חלונית הנפשה
 	Animation Styles	סגנונות הנפשה
 	Animation\nPainter	מברשת\nהנפשות
 	Animation\nPane	חלונית\nהנפשה
@@ -107,6 +122,7 @@
 	Art deco	אר דקו
 	Artistic Effects	אפקטים אומנותיים
 	Artistic\nEffects	אפקטים\nאמנותיים
+	As One Object	כאובייקט אחד
 	As:	בתור:
 	At	ב-
 	Audio from File…	שמע מקובץ…
@@ -119,6 +135,8 @@
 	Back	חזרה
 	Back (Esc)	חזרה (Esc)
 	Back or Previous	אחורה או הקודם
+	Background Styles	סגנונות רקע
+	Background fill	מילוי רקע
 	Background\nStyles	סגנונות\nרקע
 	Balanced	מאוזן
 	Banded Columns	עמודות מפוספסות
@@ -129,9 +147,14 @@
 	Before text	לפני הטקסט
 	Beginning	התחלה
 	Bevel	משופע (Bevel)
+	Black Pen	עט שחור
 	Blank Presentation	מצגת ריקה
+	Blue Pen	עט כחול
 	Body sample  {font}	דוגמת גוף טקסט  {font}
 	Body:	גוף הטקסט:
+	Bottom Border	גבול תחתון
+	Bottom bevel	שיפוע תחתון
+	Bottom shadow	צל תחתון
 	Box and Whisker	תרשים תיבה
 	Brick Scene	סצנת לבנים
 	Bright room	חדר מואר
@@ -148,7 +171,9 @@
 	Bullets and Numbering	תבליטים ומספור
 	Bullets and Numbering…	תבליטים ומספור…
 	By	לפי
+	By Paragraph	לפי פסקה
 	Camera capture is not available yet	לכידת מצלמה עדיין אינה זמינה
+	Canvas scroll bars	פסי גלילה של משטח העבודה
 	Capitalize Each Word	אות ראשונה רישית בכל מילה
 	Capitalize first letter of sentences	אות ראשונה רישית במשפטים
 	Capitalize names of days	אות רישית בשמות ימים
@@ -157,6 +182,7 @@
 	Cartoon	מצויר
 	Cell Margins	שולי תא
 	Center Tab	טאב מרכזי
+	Centered shadow	צל ממורכז
 	Change Chart Type	שינוי סוג תרשים
 	Change Colors	שינוי צבעים
 	Change File Type	שינוי סוג הקובץ
@@ -174,12 +200,17 @@
 	Chart Design	עיצוב תרשים
 	Chart Elements	רכיבי תרשים
 	Chart cell	תא תרשים
+	Chart data	נתוני תרשים
 	Chart…	תרשים…
+	Check Accessibility	בדיקת נגישות
+	Check for Issues	בדיקת בעיות
 	Check for Updates…	בדיקת עדכונים…
 	Check\nAccessibility	בדיקת\nנגישות
 	Chilly	קריר
 	Choose a SmartArt Graphic	בחירת גרפיקת SmartArt
+	Choose a body font.	יש לבחור גופן לגוף הטקסט.
 	Choose a font	בחירת גופן
+	Choose a heading font.	יש לבחור גופן לכותרות.
 	Choose a slide to show it, or press G to return.	יש לבחור שקופית להצגה, או להקיש G לחזרה.
 	Choose where to save	בחירת מיקום לשמירה
 	Choosing a presentation to reuse needs the desktop app	בחירת מצגת לשימוש חוזר דורשת את יישום שולחן העבודה
@@ -195,12 +226,14 @@
 	Click icon to add table	יש ללחוץ על הסמל להוספת טבלה
 	Click the preview to zoom.	לחיצה על התצוגה המקדימה מגדילה אותה.
 	Click the slide to take the colour under the pointer	לחיצה על השקופית דוגמת את הצבע שמתחת לסמן
+	Click the slide to zoom in. Esc cancels.	יש ללחוץ על השקופית כדי להגדיל את התצוגה. לביטול, יש להקיש Esc.
 	Click to add first slide	יש ללחוץ להוספת שקופית ראשונה
 	Click to add notes	יש ללחוץ להוספת הערות
 	Click to add subtitle	יש ללחוץ להוספת כותרת משנה
 	Click to add text	יש ללחוץ כדי להוסיף טקסט
 	Click to add title	יש ללחוץ להוספת כותרת
 	Click to change this one; Shift-click to change all	לחיצה משנה מופע זה; Shift+לחיצה משנה הכול
+	Close Master View	סגירת תצוגת תבניות הבסיס
 	Close Path	סגירת נתיב
 	Close\nMaster View	סגירת\nתצוגת תבנית
 	Clustered Bar	פסים מקובצים
@@ -242,6 +275,7 @@
 	Create Handouts	יצירת דפי מידע
 	Create New Theme Colors	יצירת צבעי ערכת נושא חדשים
 	Create New Theme Fonts	יצירת גופני ערכת נושא חדשים
+	Create PDF Document	יצירת מסמך PDF
 	Create a PDF Document	יצירת מסמך PDF
 	Crop 10% each side	חיתוך 10% מכל צד
 	Crop 20% each side	חיתוך 20% מכל צד
@@ -295,7 +329,10 @@
 	Delete cropped areas of pictures	מחיקת אזורים שנחתכו מתמונות
 	Demote	הורדת רמה
 	Design	עיצוב
+	Design Ideas	רעיונות עיצוב
 	Design\nIdeas	רעיונות\nעיצוב
+	Diagonal Down Border	גבול אלכסוני יורד
+	Diagonal Up Border	גבול אלכסוני עולה
 	Diagram	דיאגרמה
 	Diagram Design	עיצוב דיאגרמה
 	Diagram Styles	סגנונות דיאגרמה
@@ -377,6 +414,7 @@
 	Format Background	עיצוב רקע
 	Format Background…	עיצוב רקע…
 	Format Painter (double-click to keep it on)	מברשת עיצוב (לחיצה כפולה להשארתה פעילה)
+	Format Shape	עיצוב צורה
 	Format Shape…	עיצוב צורה…
 	Format\nBackground	עיצוב\nרקע
 	Format\nPane	חלונית\nעיצוב
@@ -399,6 +437,7 @@
 	Full Page Slides	שקופיות בעמוד מלא
 	Funnel	משפך
 	Go to	מעבר אל
+	Go to slide	מעבר לשקופית
 	Go to slide {n}	מעבר לשקופית {n}
 	Gradient Range - Accent 1	טווח הדרגה - הדגשה 1
 	Gradient Range - Accent 2	טווח הדרגה - הדגשה 2
@@ -431,6 +470,7 @@
 	Hanging	תלוי
 	Hard edge	קצה חד
 	Harsh	נוקשה
+	Has animation or transition	כוללת הנפשה או מעבר
 	Header &\nFooter	כותרת עליונה\nותחתונה
 	Header Row	שורת כותרת
 	Header and Footer	כותרת עליונה ותחתונה
@@ -447,6 +487,7 @@
 	Hide\nSlide	הסתרת\nשקופית
 	Hierarchy	היררכיה
 	Highlight click	הדגשת לחיצה
+	Highlighter	מרקר
 	How would you describe this object and its context to someone who is blind or has low vision?	כיצד היית מתאר עצם זה ואת הקשרו לאדם עיוור או כבד ראייה?
 	Hyperlink to:	היפר-קישור אל:
 	Icons	סמלים
@@ -501,11 +542,13 @@
 	Isometric top up	איזומטרי עליון כלפי מעלה
 	JPEG Picture (*.jpg)	תמונת JPEG (*.jpg)
 	JPEG image (current slide)	תמונת JPEG (שקופית נוכחית)
+	JPEG images (all slides)	תמונות JPEG (כל השקופיות)
 	Join our community on Discord	הצטרפו לקהילה שלנו ב-Discord
 	Join the ArtCraft community on Discord	הצטרפו לקהילת ArtCraft ב-Discord
 	Justify low	יישור דו-צדדי נמוך
 	Keep Source Formatting	שמירה על עיצוב המקור
 	Keep Text Only	שמירת טקסט בלבד
+	Keep mouse cursor visible	השארת סמן העכבר גלוי
 	Keep source formatting	שמירה על עיצוב המקור
 	Keeps the layout, fonts and pictures	שומר על הפריסה, הגופנים והתמונות
 	Language for All Text	שפה עבור כל הטקסט
@@ -538,10 +581,12 @@
 	Mark all text in the presentation as:	סימון כל הטקסט במצגת כשפה:
 	Mark as decorative	סימון כדקורטיבי
 	Mark selected text as:	סימון הטקסט הנבחר כ:
+	Masters	תבניות בסיס
 	Match case	התאמת רישיות
 	Match {n} of {total} on slide {slide} (notes).	התאמה {n} מתוך {total} בשקופית {slide} (הערות).
 	Match {n} of {total} on slide {slide}.	התאמה {n} מתוך {total} בשקופית {slide}.
 	Maximize content (else ensure fit)	הגדלת תוכן מרבית (אחרת הבטחת התאמה)
+	Measurement units	יחידות מידה
 	Measurement units:	יחידות מידה:
 	Media	מדיה
 	Media position	מיקום במדיה
@@ -551,6 +596,8 @@
 	Merge\nShapes	מיזוג\nצורות
 	Metal	Metal
 	Mirror type	סוג שיקוף
+	Missing alternative text	חסר טקסט חלופי
+	Missing slide title	חסרה כותרת שקופית
 	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	שמות חודשים ו-AM/PM מוצגים לאנגלית. שפות אחרות מציגות תאריך מספרי ושעה בתבנית 24 שעות.
 	More Brightness	תוספת בהירות
 	More Colors… #	צבעים נוספים… #
@@ -591,6 +638,7 @@
 	No contributor data was built into this copy.	לא נכללו נתוני תורמים בעותק זה.
 	No differences left.	לא נותרו הבדלים.
 	No fill	ללא מילוי
+	No glow	ללא זוהר
 	No icons match.	אין סמלים תואמים.
 	No line	ללא קו
 	No model credits were built into this copy.	לא נכללו פרטי קרדיט למודלים בעותק זה.
@@ -598,6 +646,7 @@
 	No pictures yet	אין תמונות עדיין
 	No presentation is open.	אין מצגת פתוחה.
 	No recent presentations match “{query}”.	אין מצגות אחרונות התואמות ל-“{query}”.
+	No soft edges	ללא קצוות רכים
 	No synonyms for "{word}".	אין מילים נרדפות עבור "{word}".
 	No themes or templates match “{query}”.	אין ערכות נושא או תבניות התואמות ל-“{query}”.
 	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	לא מותקן מילון עבור {lang}, ולכן מאותרות רק שגיאות כתיב נפוצות. יש להניח צמד קובצי Hunspell (.aff/.dic) ב-{folder}.
@@ -654,6 +703,7 @@
 	PNG images (all slides)	תמונות PNG (כל השקופיות)
 	PNG images (current slide)	תמונות PNG (שקופית נוכחית)
 	Page Setup…	הגדרת עמוד…
+	Pane	חלונית
 	Paper size	גודל נייר
 	Paragraph…	פסקה…
 	Pass pictures to insert.photoAlbum	העברת תמונות אל insert.photoAlbum
@@ -721,6 +771,7 @@
 	Powder	אבקתי
 	PowerPoint Presentation (*.pptx)	מצגת PowerPoint (*.pptx)
 	PowerPoint Presentation (.pptx)	מצגת PowerPoint (.pptx)
+	Presentation Views	תצוגות מצגת
 	Presentations	מצגות
 	Presentations and slide shows, rebuilt from scratch in pure Rust.	מצגות והצגות שקופיות, בנויות מחדש מאפס ב-Rust טהור.
 	Presentations you open show up here. Use Open to browse for one.	מצגות שנפתחו יופיעו כאן. ניתן להשתמש ב"פתיחה" כדי לאתר קובץ.
@@ -751,6 +802,7 @@
 	Record	הקלטה
 	Recording narration needs audio capture (coming soon)	הקלטת קריינות דורשת לכידת שמע (בקרוב)
 	Recover Unsaved Presentations	שחזור מצגות שלא נשמרו
+	Red Pen	עט אדום
 	Reflection	השתקפות
 	Regroup	קיבוץ מחדש
 	Rehearse\nTimings	תרגול\nתזמונים
@@ -764,6 +816,7 @@
 	Remove More (looser)	הסרת יותר (ריווח)
 	Remove Section	הסרת מקטע
 	Remove Section & Slides	הסרת מקטע ושקופיות
+	Remove Section && Slides	הסרת מקטע ושקופיות
 	Remove Shape	הסרת צורה
 	Remove bullets and numbering	הסרת תבליטים ומספור
 	Remove from Quick Access Toolbar	הסרה מסרגל הכלים לגישה מהירה
@@ -806,8 +859,10 @@
 	Return	חזרה
 	Return to the audience window to resume the connection.	יש לחזור לחלון הקהל כדי לחדש את החיבור.
 	Reuse Slides	שימוש חוזר בשקופיות
+	Reuse Slides (Keep Source Formatting)…	שימוש חוזר בשקופיות (שמירה על עיצוב המקור)…
 	Reuse Slides needs the desktop app	שימוש חוזר בשקופיות דורש את יישום שולחן העבודה
 	Reuse Slides…	שימוש חוזר בשקופיות…
+	Revisions	תיקונים
 	Rewind after Playing	החזרה להתחלה לאחר ההפעלה
 	Ribbon Tab	לשונית ברצועת הכלים
 	Riblet	פסי צלעות
@@ -821,6 +876,7 @@
 	Rotate all text 270°	סיבוב כל הטקסט ב-270°
 	Rotate all text 90°	סיבוב כל הטקסט ב-90°
 	Rotate with shape	סיבוב עם הצורה
+	Rotation {rot}°, brightness {brightness}, contrast {contrast}	סיבוב {rot}°, בהירות {brightness}, ניגודיות {contrast}
 	Round Dot	נקודה עגולה
 	Rounded	מעוגל
 	Run program:	הפעלת תוכנית:
@@ -854,6 +910,7 @@
 	Select a Diagram graphic to edit its text.	יש לבחור גרפיקת דיאגרמה כדי לערוך את הטקסט שלה.
 	Select a SmartArt graphic to edit its text.	יש לבחור גרפיקת SmartArt כדי לערוך את הטקסט שלה.
 	Select a chart first.	יש לבחור תרשים תחילה.
+	Select a picture to rotate it or change brightness and contrast	יש לבחור תמונה כדי לסובב אותה או לשנות את הבהירות והניגודיות שלה
 	Select a shape to format it.	יש לבחור צורה כדי לעצב אותה.
 	Select a word on the slide, or type one above.	יש לבחור מילה בשקופית, או להקליד מילה למעלה.
 	Select an object on the slide and add an animation from the Animations tab.	יש לבחור עצם בשקופית ולהוסיף הנפשה מלשונית ההנפשות.
@@ -876,6 +933,7 @@
 	Shape Outline	קו מתאר של צורה
 	Shape\nStyles	סגנונות\nצורה
 	Show Media Controls	הצגת פקדי מדיה
+	Show Slide	הצגת שקופית
 	Show smart guides	הצגת קווי עזר חכמים
 	Show type	סוג הצגה
 	Show without animation	הצגה ללא הנפשה
@@ -889,6 +947,7 @@
 	Size (% of text):	גודל (% מהטקסט):
 	Size and Position	גודל ומיקום
 	Size and Position…	גודל ומיקום…
+	Slide	שקופית
 	Slide Master	תבנית בסיס לשקופית
 	Slide Number	מספר שקופית
 	Slide Show	הצגת שקופיות
@@ -896,15 +955,23 @@
 	Slide Sorter	סדרן שקופיות
 	Slide Zoom	תקריב שקופית
 	Slide background fill	מילוי רקע שקופית
+	Slide inserted after {slide}	נוספה שקופית אחרי שקופית {slide}
 	Slide number	מספר שקופית
+	Slide show	הצגת שקופיות
 	Slide text	טקסט שקופית
 	Slide timings recorded.	תזמוני השקופיות הוקלטו.
 	Slide title	כותרת שקופית
+	Slide {number}	שקופית {number}
 	Slide {n}	שקופית {n}
+	Slide {n} of {N}	שקופית {n} מתוך {N}
 	Slide {n} of {total}	שקופית {n} מתוך {total}
 	Slide {n}: {issue}	שקופית {n}: {issue}
 	Slide {n}: {issue} — {name}	שקופית {n}: {issue} — {name}
 	Slide {n}: “{word}”	שקופית {n}: “{word}”
+	Slide {slide}   Total {total}	זמן בשקופית: {slide}   זמן כולל: {total}
+	Slide {slide} changed	שקופית {slide} שונתה
+	Slide {slide} deleted	שקופית {slide} נמחקה
+	Slide {slide} of {count}	שקופית {slide} מתוך {count}
 	Slide\nMaster	תבנית\nשקופית
 	Slide\nNumber	מספר\nשקופית
 	Slide\nSize	גודל\nשקופית
@@ -984,10 +1051,12 @@
 	Text Fill	מילוי טקסט
 	Text Highlight Color	צבע סימון טקסט
 	Text Outline	קו מתאר של טקסט
+	Text Pane	חלונית טקסט
 	Text Shadow	צל טקסט
 	Text Transform	התמרת טקסט
 	Text Transparency	שקיפות טקסט
 	Text box:	תיבת טקסט:
+	Text boxes have no picture options	אין אפשרויות תמונה לתיבות טקסט
 	Text is longer than 400 characters	הטקסט ארוך מ-400 תווים
 	Text ruler	סרגל טקסט
 	Text\nBox	תיבת\nטקסט
@@ -1009,9 +1078,11 @@
 	Themes	ערכות נושא
 	Themes (whole presentation)	ערכות נושא (כל המצגת)
 	There are no unsaved presentations to recover	אין מצגות שלא נשמרו לשחזור
+	Thesaurus	אוצר מילים
 	This Document	מסמך זה
 	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	למצגת זו אין הצגות מותאמות אישית (הצגת שקופיות ▸ הצגת שקופיות מותאמת אישית).
 	This slide has no animations	לשקופית זו אין הנפשות
+	This slide has no title placeholder.	בשקופית זו אין מציין מיקום לכותרת.
 	Three a page leaves lines for notes	שלוש בעמוד משאיר שורות להערות
 	Three pt	שלוש נקודות
 	Tick at least one slide to insert	יש לסמן לפחות שקופית אחת להוספה
@@ -1070,7 +1141,8 @@
 	WordArt style {n}	סגנון WordArt {n}
 	Wrap Text in Shape	גלישת טקסט בתוך הצורה
 	Wrap text in shape	גלישת טקסט בתוך הצורה
-	Your name (comments):	שמך (להערות):
+	Your name (comments)	שם להצגה (הערות)
+	Your name (comments):	שם להצגה (הערות):
 	Zoom level	רמת זום
 	Zoom to	הגדלה ל
 	a dictionaries folder	תיקיית מילונים
@@ -1078,9 +1150,17 @@
 	{char}  Bullet	{char}  תבליט
 	{color} hex	{color} בהקסדצימלי
 	{kind} (click to change)	{kind} (לחיצה לשינוי)
+	{label} color	צבע {label}
 	{label} value	ערך של {label}
+	{language} (not checked)	{language} (ללא בדיקת איות ודקדוק)
+	{name}  (dictionary)	{name}  (מילון)
+	{name} Slide Master	תבנית בסיס לשקופית: {name}
 	{name} options	אפשרויות {name}
+	{n} pt glow	זוהר {n} נקודות
 	{path} — this file can't be found	{path} — קובץ זה לא נמצא
+	{radius} pt glow	זוהר {radius} נקודות
+	{radius} pt soft edges	קצוות רכים: {radius} נקודות
+	{title} — Edited	{title} — נערך
 	“{font}” isn't used explicitly.	הגופן “{font}” אינו בשימוש מפורש.
 	“{name}” is not available yet.	“{name}” עדיין אינו זמין.
 @plural	First {n} slide|First {n} slides	{n} השקופית הראשונה|{n} השקופיות הראשונות|{n} השקופיות הראשונות
@@ -1090,54 +1170,4 @@
 @plural	{n} Column|{n} Columns	{n} עמודה|{n} עמודות|{n} עמודות
 @plural	{n} Slide|{n} Slides	{n} שקופית|{n} שקופיות|{n} שקופיות
 @plural	{n} contributor|{n} contributors	{n} תורם|{n} תורמים|{n} תורמים
-	Animation Pane	חלונית הנפשה
-	Black Pen	עט שחור
-	Blue Pen	עט כחול
-	Design Ideas	רעיונות עיצוב
-	Format Shape	עיצוב צורה
-	Highlighter	מרקר
-	JPEG images (all slides)	תמונות JPEG (כל השקופיות)
-	Keep mouse cursor visible	השארת סמן העכבר גלוי
-	Missing alternative text	חסר טקסט חלופי
-	Missing slide title	חסרה כותרת שקופית
-	Pane	חלונית
-	Red Pen	עט אדום
-	Reuse Slides (Keep Source Formatting)…	שימוש חוזר בשקופיות (שמירה על עיצוב המקור)…
-	Revisions	תיקונים
-	Show Slide	הצגת שקופית
-	Text Pane	חלונית טקסט
-	Thesaurus	אוצר מילים
-	{name}  (dictionary)	{name}  (מילון)
-	{n} pt glow	זוהר {n} נקודות
 dash style	Dash	קו
-	(missing)	(הקובץ חסר)
-	+ New Slide	+ שקופית חדשה
-	Click the slide to zoom in. Esc cancels.	יש ללחוץ על השקופית כדי להגדיל את התצוגה. לביטול, יש להקיש Esc.
-	Go to slide	מעבר לשקופית
-	Has animation or transition	כוללת הנפשה או מעבר
-	Masters	תבניות בסיס
-	Measurement units	יחידות מידה
-	No glow	ללא זוהר
-	No soft edges	ללא קצוות רכים
-	Presentation Views	תצוגות מצגת
-	Remove Section && Slides	הסרת מקטע ושקופיות
-	Rotation {rot}°, brightness {brightness}, contrast {contrast}	סיבוב {rot}°, בהירות {brightness}, ניגודיות {contrast}
-	Select a picture to rotate it or change brightness and contrast	יש לבחור תמונה כדי לסובב אותה או לשנות את הבהירות והניגודיות שלה
-	Slide	שקופית
-	Slide inserted after {slide}	נוספה שקופית אחרי שקופית {slide}
-	Slide show	הצגת שקופיות
-	Slide {n} of {N}	שקופית {n} מתוך {N}
-	Slide {number}	שקופית {number}
-	Slide {slide} changed	שקופית {slide} שונתה
-	Slide {slide} deleted	שקופית {slide} נמחקה
-	Slide {slide} of {count}	שקופית {slide} מתוך {count}
-	Slide {slide}   Total {total}	זמן בשקופית: {slide}   זמן כולל: {total}
-	Text boxes have no picture options	אין אפשרויות תמונה לתיבות טקסט
-	This slide has no title placeholder.	בשקופית זו אין מציין מיקום לכותרת.
-	Your name (comments)	שמך (להערות)
-	{label} color	צבע {label}
-	{language} (not checked)	{language} (ללא בדיקת איות ודקדוק)
-	{name} Slide Master	תבנית בסיס לשקופית: {name}
-	{radius} pt glow	זוהר {radius} נקודות
-	{radius} pt soft edges	קצוות רכים: {radius} נקודות
-	{title} — Edited	{title} — נערך

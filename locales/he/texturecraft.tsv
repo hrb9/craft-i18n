@@ -104,8 +104,8 @@
 	Baked maps imported: {count}	מפות אפויות שיובאו: {count}
 	Baking	אפייה
 	Baking Visualization	המחשת אפייה
-	Baking {map} ({n}/{total})	אופה את {map} ({n}/{total})
-	Baking {map} ({n}/{total}), texture set {set} of {sets}	אופה את {map} ({n}/{total}), ערכת טקסטורות {set} מתוך {sets}
+	Baking {map} ({n}/{total})	אפיית {map} ({n}/{total})
+	Baking {map} ({n}/{total}), texture set {set} of {sets}	אפיית {map} ({n}/{total}), ערכת טקסטורות {set} מתוך {sets}
 	Base color	צבע בסיס
 	Base color is the diffuse color, Specular the F0 color and Glossiness 1 - roughness (add these channels in the texture set settings).	צבע בסיס הוא הצבע המפוזר, ספקולר הוא צבע F0 וברק (Glossiness) הוא 1 פחות חספוס (ניתן להוסיף ערוצים אלה בהגדרות ערכת הטקסטורות).
 	Base color, Metallic, Roughness and Specular level.	צבע בסיס, מתכתיות, חספוס ורמת השתקפות ספקולרית.
