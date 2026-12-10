@@ -1683,7 +1683,7 @@
 	Tint amount	עוצמת גוון
 	Tint blue	גוון כחול
 	Tint colour	צבע גוון
-	Tint frames before the playhead and after it in their colours; off, they keep their own colours	צבע פריימים לפני ראש הנגינה ואחריו בצבעיהם; כבוי שומר על צבעיהם המקוריים
+	Tint frames before the playhead and after it in their colours; off, they keep their own colours	צביעת פריימים שלפני ראש הנגינה ואחריו בצבעיהם; כשהאפשרות כבויה, נשמרים צבעיהם המקוריים
 	Tint green	גוון ירוק
 	Tint red	גוון אדום
 	Tiny	קטן מאוד
