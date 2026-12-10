@@ -45,6 +45,7 @@
 	Accent 5	הדגשה 5
 	Accent 6	הדגשה 6
 	Accept	קבלה
+	Accept All	קבלת הכול
 	Accept All ({n})	קבלת הכול ({n})
 	Accept Revision	קבלת תיקון
 	Accept\nAll	קבלת\nהכול
@@ -268,6 +269,8 @@
 	Cool slant	שיפוע אלגנטי
 	Copied the path	הנתיב הועתק
 	Copy path	העתקת נתיב
+	Copy shapes to keep their source formatting.	יש להעתיק צורות כדי לשמור על עיצוב המקור שלהן.
+	Copy shapes to paste them as a picture.	יש להעתיק צורות כדי להדביק אותן כתמונה.
 	Correct TWo INitial CApitals	תיקון שתי אותיות רישיות בתחילת מילה
 	Correct accidental use of cAPS LOCK key	תיקון שימוש מקרי במקש cAPS LOCK
 	Corrections	תיקונים
@@ -280,11 +283,15 @@
 	Crop 10% each side	חיתוך 10% מכל צד
 	Crop 20% each side	חיתוך 20% מכל צד
 	Crop to Shape	חיתוך לצורה
+	Custom Range	טווח מותאם אישית
+	Custom Show	הצגה מותאמת אישית
 	Custom Show 1	הצגה מותאמת אישית 1
 	Custom Shows	הצגות מותאמות אישית
 	Custom Show…	הצגה מותאמת אישית…
 	Custom Slide Show	הצגת שקופיות מותאמת אישית
+	Custom character	תו מותאם אישית
 	Custom character:	תו מותאם אישית:
+	Custom show	הצגה מותאמת אישית
 	Custom width	רוחב מותאם אישית
 	Custom\nShow	הצגה\nמותאמת
 	Customize Colors…	התאמה אישית של צבעים…
@@ -365,6 +372,7 @@
 	Edit Data	עריכת נתונים
 	Edit Photo Album…	עריכת אלבום תמונות…
 	Edit Points	עריכת נקודות
+	Edit Shape	עריכת צורה
 	Edit SmartArt Text	עריכת טקסט SmartArt
 	Edit Text	עריכת טקסט
 	Edit the data: first row = series names, first column = categories.	עריכת הנתונים: שורה ראשונה = שמות סדרות, עמודה ראשונה = קטגוריות.
@@ -378,6 +386,7 @@
 	End Review	סיום סקירה
 	End Show	סיום הצגה
 	End of slide show	סוף הצגת השקופיות
+	End of slide show, click to exit.	הצגת השקופיות הסתיימה. יש ללחוץ כדי לצאת.
 	End trim (s):	חיתוך סיום (שנ'):
 	End\nReview	סיום\nסקירה
 	English (United Kingdom)	אנגלית (בריטניה)
@@ -414,6 +423,7 @@
 	Format Background	עיצוב רקע
 	Format Background…	עיצוב רקע…
 	Format Painter (double-click to keep it on)	מברשת עיצוב (לחיצה כפולה להשארתה פעילה)
+	Format Pane	חלונית עיצוב
 	Format Shape	עיצוב צורה
 	Format Shape…	עיצוב צורה…
 	Format\nBackground	עיצוב\nרקע
@@ -425,6 +435,8 @@
 	Freeform	צורה חופשית
 	Freezing	קרחוני
 	French (France)	צרפתית (צרפת)
+	From Beginning	מההתחלה
+	From Current Slide	מהשקופית הנוכחית
 	From bottom left	מלמטה משמאל
 	From bottom right	מלמטה מימין
 	From center	מהמרכז
@@ -471,6 +483,7 @@
 	Hard edge	קצה חד
 	Harsh	נוקשה
 	Has animation or transition	כוללת הנפשה או מעבר
+	Header & Footer	כותרת עליונה ותחתונה
 	Header &\nFooter	כותרת עליונה\nותחתונה
 	Header Row	שורת כותרת
 	Header and Footer	כותרת עליונה ותחתונה
@@ -480,6 +493,7 @@
 	Heading:	כותרת:
 	Heavy	עבה
 	Height ({abbr}):	גובה ({abbr}):
+	Hidden slides	שקופיות מוסתרות
 	Hide Background Graphics	הסתרת גרפיקת רקע
 	Hide During Show	הסתרה במהלך ההצגה
 	Hide Slide	הסתרת שקופית
@@ -551,12 +565,15 @@
 	Keep mouse cursor visible	השארת סמן העכבר גלוי
 	Keep source formatting	שמירה על עיצוב המקור
 	Keeps the layout, fonts and pictures	שומר על הפריסה, הגופנים והתמונות
+	Landscape Orientation	כיוון לרוחב
 	Language for All Text	שפה עבור כל הטקסט
 	Large (1280 px wide)	גדול (רוחב 1280 px)
 	Last Column	עמודה אחרונה
 	Last Slide	שקופית אחרונה
 	Last Slide Viewed	השקופית האחרונה שהוצגה
 	Layout Placeholders	מצייני מיקום של פריסה
+	Layouts	פריסות
+	Learn More	מידע נוסף
 	Learn\nMore	מידע\nנוסף
 	Leave the slide background out: only what is on the slide is drawn	השמטת רקע השקופית: רק התוכן שעל השקופית מצויר
 	Left Tab	טאב שמאלי
@@ -568,6 +585,7 @@
 	Line Spacing Options…	אפשרויות ריווח שורות…
 	Line spacing must be a number	ריווח שורות חייב להיות מספר
 	Line with Markers	קו עם סמנים
+	Link…	קישור…
 	Lock aspect ratio	נעילת יחס גובה-רוחב
 	Long Dash	קו מקווקו ארוך
 	Long Dash Dot	קו ארוך-נקודה
@@ -629,7 +647,9 @@
 	New\nSlide	שקופית\nחדשה
 	New\nWindow	חלון\nחדש
 	Next Slide	השקופית הבאה
+	No Fill	ללא מילוי
 	No Glow	ללא זוהר
+	No Outline	ללא קו מתאר
 	No Reflection	ללא השתקפות
 	No Shadow	ללא צל
 	No Soft Edges	ללא קצוות רכים
@@ -674,6 +694,7 @@
 	Offset right	היסט ימינה
 	Offset top	היסט למעלה
 	On Click	בלחיצה
+	On Click Of	בעת לחיצה על
 	On Click of {name}	בלחיצה על {name}
 	On Click of… (none)	בלחיצה על… (ללא)
 	On Mouse Click	בלחיצת עכבר
@@ -682,6 +703,7 @@
 	Open a presentation from a folder (Ctrl+O)	פתיחת מצגת מתיקייה (Ctrl+O)
 	Open another window on this presentation	פתיחת חלון נוסף של מצגת זו
 	Open file location	פתיחת מיקום הקובץ
+	Open presenter window	פתיחת חלון המציג
 	Open source under MIT OR Apache-2.0. Not affiliated with Microsoft.	קוד פתוח תחת MIT OR Apache-2.0. ללא זיקה למיקרוסופט.
 	Opened the presentation as a PDF to print	המצגת נפתחה כקובץ PDF להדפסה
 	Opening {name}…	פתיחת {name}…
@@ -717,6 +739,7 @@
 	Pen Color	צבע עט
 	Pen Style	סגנון עט
 	Pen Weight	עובי עט
+	Pens	עטים
 	Percent:	אחוז:
 	Perspective above	פרספקטיבה מלמעלה
 	Perspective above left facing	פרספקטיבה מלמעלה, מופנה שמאלה
@@ -756,6 +779,8 @@
 	Play Full Screen	הפעלה במסך מלא
 	Play Narrations	הפעלת קריינות
 	Play animated GIF	הפעלת GIF מונפש
+	Play from Current Slide	הצגה מהשקופית הנוכחית
+	Play from Start	הצגה מההתחלה
 	Play from\nCurrent Slide	הפעלה מהשקופית\nהנוכחית
 	Play from\nStart	הפעלה\nמההתחלה
 	Play the shape's media	הפעלת המדיה של הצורה
@@ -764,6 +789,8 @@
 	Playback	ניגון
 	Point Type	סוג נקודה
 	Polished	מלוטש
+	Popup blocked. Allow popups, then click to retry.	החלון הקופץ נחסם. יש לאפשר חלונות קופצים ולאחר מכן ללחוץ לניסיון חוזר.
+	Portrait Orientation	כיוון לאורך
 	Position Objects	מיקום עצמים
 	Position and Size	מיקום וגודל
 	Post	פרסום
@@ -783,6 +810,8 @@
 	Previewing animations	תצוגה מקדימה להנפשות
 	Previous Slide	השקופית הקודמת
 	Print (220 ppi): excellent quality on most printers and screens	הדפסה (220 ppi): איכות מצוינת במרבית המדפסות והצגים
+	Print All Slides	הדפסת כל השקופיות
+	Print Current Slide	הדפסת השקופית הנוכחית
 	Print Hidden Slides	הדפסת שקופיות מוסתרות
 	Print layout	פריסת הדפסה
 	Print layout:	פריסת הדפסה:
@@ -805,6 +834,7 @@
 	Red Pen	עט אדום
 	Reflection	השתקפות
 	Regroup	קיבוץ מחדש
+	Rehearse Timings	תרגול תזמונים
 	Rehearse\nTimings	תרגול\nתזמונים
 	Reject	דחייה
 	Reject All ({n})	דחיית הכול ({n})
@@ -841,6 +871,7 @@
 	Replace text as you type	החלפת טקסט בזמן ההקלדה
 	Replace with:	החלפה ב:
 	Replaced “{font}” with “{replacement}”.	“{font}” הוחלף ב-“{replacement}”.
+	Replacements	החלפות
 	Replace…	החלפה…
 	Reply…	תשובה…
 	Rescan Installed Fonts	סריקה מחדש של גופנים מותקנים
@@ -895,6 +926,7 @@
 	Screenshot (not available yet)	צילום מסך (עדיין לא זמין)
 	Scroll ribbon left	גלילת רצועת הכלים שמאלה
 	Scroll ribbon right	גלילת רצועת הכלים ימינה
+	Search commands	חיפוש פקודות
 	Search commands (⇧⌘P)	חיפוש פקודות (⇧⌘P)
 	Search commands…	חיפוש פקודות…
 	Search for a file	חיפוש קובץ
@@ -915,6 +947,7 @@
 	Select a word on the slide, or type one above.	יש לבחור מילה בשקופית, או להקליד מילה למעלה.
 	Select an object on the slide and add an animation from the Animations tab.	יש לבחור עצם בשקופית ולהוסיף הנפשה מלשונית ההנפשות.
 	Selected text	הטקסט שנבחר
+	Selection Pane	חלונית בחירה
 	Selection Pane…	חלונית בחירה…
 	Selection\nPane	חלונית\nבחירה
 	Send\nBackward	העברה\nאחורה
@@ -931,7 +964,9 @@
 	Shape Fill	מילוי צורה
 	Shape Format	עיצוב צורה
 	Shape Outline	קו מתאר של צורה
+	Shape Styles	סגנונות צורה
 	Shape\nStyles	סגנונות\nצורה
+	Show Comments	הצגת הערות
 	Show Media Controls	הצגת פקדי מדיה
 	Show Slide	הצגת שקופית
 	Show smart guides	הצגת קווי עזר חכמים
@@ -944,6 +979,7 @@
 	Simple Fill	מילוי פשוט
 	Simple, white	פשוט, לבן
 	Single	יחיד
+	Size (% of text)	גודל (% מהטקסט)
 	Size (% of text):	גודל (% מהטקסט):
 	Size and Position	גודל ומיקום
 	Size and Position…	גודל ומיקום…
@@ -1021,7 +1057,11 @@
 	Stacked Column	עמודות מוערמות
 	Stacked Line	קו מוערם
 	Standard Colors	צבעים סטנדרטיים
+	Start After Previous	התחלה לאחר ההנפשה הקודמת
 	Start Automatically	התחלה אוטומטית
+	Start On Click	התחלה בלחיצה
+	Start With Previous	התחלה עם ההנפשה הקודמת
+	Start at	התחלה ב־
 	Start time (s):	זמן התחלה (שנ'):
 	Stealth end	קצה חץ משונן
 	Still opening {name}	עדיין פותח את {name}
@@ -1081,6 +1121,7 @@
 	Thesaurus	אוצר מילים
 	This Document	מסמך זה
 	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	למצגת זו אין הצגות מותאמות אישית (הצגת שקופיות ▸ הצגת שקופיות מותאמת אישית).
+	This presentation has no custom shows.	למצגת זו אין הצגות מותאמות אישית.
 	This slide has no animations	לשקופית זו אין הנפשות
 	This slide has no title placeholder.	בשקופית זו אין מציין מיקום לכותרת.
 	Three a page leaves lines for notes	שלוש בעמוד משאיר שורות להערות

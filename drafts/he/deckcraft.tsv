@@ -1,6 +1,7 @@
 # Draft rows in locales/he/deckcraft.tsv. Not read by the apps.
 	(missing)
 	+ New Slide
+	Accept All
 	Add a category
 	Add a tag
 	Add a title
@@ -29,19 +30,54 @@
 	Choose a heading font.
 	Click the slide to zoom in. Esc cancels.
 	Close Master View
+	Copy shapes to keep their source formatting.
+	Copy shapes to paste them as a picture.
 	Create PDF Document
+	Custom Range
+	Custom Show
+	Custom character
+	Custom show
 	Diagonal Down Border
 	Diagonal Up Border
+	Edit Shape
+	End of slide show, click to exit.
+	Format Pane
+	From Beginning
+	From Current Slide
 	Go to slide
 	Has animation or transition
+	Header & Footer
+	Hidden slides
+	Landscape Orientation
+	Layouts
+	Learn More
+	Link…
 	Masters
 	Measurement units
+	No Fill
+	No Outline
 	No glow
 	No soft edges
+	On Click Of
+	Open presenter window
+	Pens
+	Play from Current Slide
+	Play from Start
+	Popup blocked. Allow popups, then click to retry.
+	Portrait Orientation
 	Presentation Views
+	Print All Slides
+	Print Current Slide
+	Rehearse Timings
 	Remove Section && Slides
+	Replacements
 	Rotation {rot}°, brightness {brightness}, contrast {contrast}
+	Search commands
 	Select a picture to rotate it or change brightness and contrast
+	Selection Pane
+	Shape Styles
+	Show Comments
+	Size (% of text)
 	Slide
 	Slide inserted after {slide}
 	Slide show
@@ -51,7 +87,12 @@
 	Slide {slide} changed
 	Slide {slide} deleted
 	Slide {slide} of {count}
+	Start After Previous
+	Start On Click
+	Start With Previous
+	Start at
 	Text boxes have no picture options
+	This presentation has no custom shows.
 	This slide has no title placeholder.
 	Your name (comments)
 	{label} color
