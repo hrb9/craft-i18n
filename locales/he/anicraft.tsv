@@ -32,7 +32,7 @@
 	A list of actions, in order	רשימת פעולות, לפי הסדר
 	A pattern such as h.llo or \\d+ (Rust regex syntax; runs in linear time)	תבנית כגון h.llo או \\d+ (תחביר regex של Rust; רצה בזמן ליניארי)
 	A pinned bone, and the bones it hangs from, stay put while you drag the bones below it	עצם נעוצה, והעצמות שמהן היא תלויה, נשארות במקומן בזמן גרירת העצמות שמתחתיה
-	A recovery copy of your unsaved work. If AniCraft closes unexpectedly, the next start offers it back.	עותק שחזור של עבודתך שלא נשמרה. אם AniCraft נסגר במפתיע, ההפעלה הבאה מציעה להשיב אותו.
+	A recovery copy of your unsaved work. If AniCraft closes unexpectedly, the next start offers it back.	עותק שחזור של עבודה שלא נשמרה. אם AniCraft נסגר במפתיע, ההפעלה הבאה מציעה להשיב אותו.
 	A round eraser	מחק עגול
 	A round or oval tip	קצה עגול או אליפטי
 	A script runs only when all of it is in the ActionScript 3.0 subset AniCraft runs: timeline control (stop, play, go to a frame or label), mouse listeners, trace, and setting x, y, alpha, visible, rotation and scale on named instances. Until then it is kept as written and doesn't run.	תסריט רץ רק כשכולו בתת-הקבוצה של ActionScript 3.0 ש-AniCraft מריץ: שליטה בציר הזמן (עצירה, ניגון, מעבר לפריים או תווית), מאזיני עכבר, trace וקביעת x, y, אלפא, נראות, סיבוב וקנה מידה על מופעים בעלי שם. עד אז הוא נשמר כפי שנכתב ואינו רץ.
@@ -119,7 +119,7 @@
 	An entry point of a frame-script plug-in (WebAssembly)	נקודת כניסה של תוסף תסריט-פריים (WebAssembly)
 	Anchor Markers	עיגון סמנים
 	AniCraft document	מסמך AniCraft
-	AniCraft is free software: MIT OR Apache-2.0, at your option.	AniCraft היא תוכנה חופשית: MIT OR Apache-2.0, לפי בחירתך.
+	AniCraft is free software: MIT OR Apache-2.0, at your option.	AniCraft היא תוכנה חופשית: MIT OR Apache-2.0, לפי הבחירה.
 	AniCraft opens .anicraft, .fla and .xfl documents, and imports SVG drawings, PNG and JPEG images, and WAV, Ogg and MP3 sounds	AniCraft פותח מסמכי .anicraft, .fla ו-.xfl, ומייבא ציורי SVG, תמונות PNG ו-JPEG, וצלילי WAV, Ogg ו-MP3
 	AniCraft opens one document at a time; drop the others on their own	AniCraft פותח מסמך אחד בכל פעם; יש לגרור את האחרים בנפרד
 	AniCraft {version}	AniCraft {version}
@@ -325,7 +325,7 @@
 	Copy Frames	העתקת פריימים
 	Copy on Multiple Frames	העתקה על מספר פריימים
 	Corner radius	רדיוס פינה
-	Corners sharper than this are bevelled: how far a point may reach, in stroke widths	פינות חדות מערך זה מקוטמות: המרחק שאליו נקודה רשאית להגיע, במכפלות רוחב הקו
+	Corners sharper than this are bevelled: how far a point may reach, in stroke widths	פינות חדות מערך זה מקוטמות: המרחק שאליו נקודה רשאית להגיע, במכפלות רוחב קו המתאר
 	Could not make the archive: {e}	לא ניתן ליצור את הארכיון: {e}
 	Could not open {name}: {e}	לא ניתן לפתוח את {name}: {e}
 	Could not restore {name}: {error}	לא ניתן לשחזר את {name}: {error}
@@ -1116,7 +1116,7 @@
 	Playback volume	עוצמת השמע בהפעלה
 	Playback volume: {pct} %	עוצמת השמעה: {pct} %
 	Plug-ins	תוספים
-	Plug-ins run sandboxed: they can change the open document through AniCraft's commands, never your files. An export format only reads the frames; AniCraft writes its file.	תוספים פועלים בסביבה מבודדת: הם יכולים לשנות את המסמך הפתוח באמצעות פקודות AniCraft, אך לא לגשת לקבצים במחשב. פורמט ייצוא קורא את הפריימים בלבד; AniCraft כותבת את הקובץ.
+	Plug-ins run sandboxed: they can change the open document through AniCraft's commands, never your files. An export format only reads the frames; AniCraft writes its file.	תוספים פועלים בסביבה מבודדת: הם יכולים לשנות את המסמך הפתוח באמצעות פקודות AniCraft, אך לא לגשת לקבצים במחשב. פורמט ייצוא קורא את הפריימים בלבד; AniCraft כותב את הקובץ.
 	PNG image	תמונת PNG
 	PNG sequence	רצף PNG
 	PNG sprite sheet	גיליון ספרייטים PNG
@@ -1177,7 +1177,7 @@
 	Play the sound	ניגון הצליל
 	Play the sound with this envelope	ניגון הצליל עם מעטפת זו
 	Playback	ניגון
-	Playhead	סמן ניגון
+	Playhead	ראש נגינה
 	Playhead (frame ruler)	ראש נגינה (סרגל פריימים)
 	Playing without sound: {e}	ניגון ללא שמע: {e}
 	Plays	מספר הפעלות
@@ -1416,7 +1416,7 @@
 	Spring	קפיץ
 	Springs	קפיצים
 	Stack With	צירוף לערימה
-	Stamp the tip as separate dabs along the stroke	החתמת קצה המברשת כטביעות נפרדות לאורך הקו
+	Stamp the tip as separate dabs along the stroke	החתמת קצה המברשת כטביעות נפרדות לאורך קו המתאר
 	Static text	טקסט סטטי
 	Stop {stop} at	נקודת מעבר צבע {stop} במיקום
 	Strength	עוצמה
@@ -1730,7 +1730,7 @@
 	Up/Down choose · Enter run · Esc close	למעלה/למטה לבחירה · Enter להפעלה · Esc לסגירה
 	Up: the button as it first shows	רגיל: הכפתור כפי שהוא מוצג תחילה
 	Update and restart	עדכון והפעלה מחדש
-	Update ready. Restarting…	העדכון מוכן. מפעיל מחדש…
+	Update ready. Restarting…	העדכון מוכן. הפעלה מחדש…
 	Updated the preset “{name}”	עודכנה הערכה המוגדרת “{name}”
 	Updated to {version}.	עודכן לגרסה {version}.
 	Updated {name} {version} — find it in Commands › Plug-ins	עודכן {name} {version} — ניתן למצוא אותו תחת פקודות › תוספים
@@ -1759,7 +1759,7 @@
 	Viewers can select the text while the movie plays	הצופים יכולים לבחור טקסט בזמן שהסרט מתנגן
 	Visible	גלוי
 	Volume	עוצמת שמע
-	Volume points of your own, per channel (Edit Envelope)	נקודות עוצמה משלך, לכל ערוץ (עריכת מעטפת)
+	Volume points of your own, per channel (Edit Envelope)	נקודות עוצמה בהתאמה אישית, לכל ערוץ (עריכת מעטפת)
 	WAV	WAV
 	WAV sound	צליל WAV
 	Waiting	המתנה

@@ -760,7 +760,7 @@
 	Photo Album options	אפשרויות אלבום תמונות
 	Photo Album…	אלבום תמונות…
 	Photo\nAlbum	אלבום\nתמונות
-	Pick a design for this slide. Ideas are generated on your device.	יש לבחור עיצוב לשקופית זו. הרעיונות נוצרים על מכשירך.
+	Pick a design for this slide. Ideas are generated on your device.	יש לבחור עיצוב לשקופית זו. הרעיונות נוצרים במכשיר.
 	Pick a graphic; type one item per line.	יש לבחור גרפיקה; יש להקליד פריט אחד בכל שורה.
 	Picture	תמונה
 	Picture (PNG)	תמונה (PNG)
@@ -1064,7 +1064,7 @@
 	Start at	התחלה ב־
 	Start time (s):	זמן התחלה (שנ'):
 	Stealth end	קצה חץ משונן
-	Still opening {name}	עדיין פותח את {name}
+	Still opening {name}	פתיחת {name} עדיין נמשכת
 	Stock	מניות
 	Stopped opening {name}	פתיחת {name} נעצרה
 	Style {n}	סגנון {n}
@@ -1275,7 +1275,7 @@ dash style	Dash	קו
 	Centred title over the text	כותרת ממורכזת מעל הטקסט
 	Chart Layouts	פריסות תרשים
 	Chart types	סוגי תרשימים
-	Choose a Diagram Graphic	בחירת גרפיקה של סכמה
+	Choose a Diagram Graphic	בחירת גרפיקת דיאגרמה
 	Choose pictures to add to the album	בחירת תמונות להוספה לאלבום
 	Clockwise	עם כיוון השעון
 	Color to dark	מעבר מצבע לכהה
@@ -1327,8 +1327,8 @@ dash style	Dash	קו
 	Deutsch (Schweiz)	גרמנית (שווייץ)
 	Diagonal brick	לבנים אלכסוניות
 	Diagonal cross	הצלבה אלכסונית
-	Diagram layouts	פריסות סכמה
-	Diagram preview	תצוגה מקדימה של סכמה
+	Diagram layouts	פריסות דיאגרמה
+	Diagram preview	תצוגה מקדימה של דיאגרמה
 	Dictionary: {dictionary}	מילון: {dictionary}
 	Discard Recovered Presentations	מחיקת מצגות ששוחזרו
 	Distance from ground	מרחק מהקרקע
@@ -1342,7 +1342,7 @@ dash style	Dash	קו
 	Drawing	ציור
 	Drop Shadow Rectangle	מלבן עם צל מוטל
 	Dynamic Content	תוכן דינמי
-	Edit Diagram Text	עריכת טקסט בסכמה
+	Edit Diagram Text	עריכת טקסט בדיאגרמה
 	Edit Header & Footer	עריכת כותרת עליונה ותחתונה
 	Edit Master	עריכת תבנית בסיס
 	Editing an album	עריכת אלבום
@@ -1415,8 +1415,8 @@ dash style	Dash	קו
 	Ink to Math	המרת כתב יד לנוסחה
 	Ink to Text	המרת כתב יד לטקסט
 	Inner shadow	צל פנימי
-	Insert Picture in Diagram	הוספת תמונה לסכמה
-	Insert Picture in Diagram…	הוספת תמונה לסכמה…
+	Insert Picture in Diagram	הוספת תמונה לדיאגרמה
+	Insert Picture in Diagram…	הוספת תמונה לדיאגרמה…
 	Insert Shapes	הוספת צורות
 	Inside Borders	גבולות פנימיים
 	Inside Horizontal Border	גבול אופקי פנימי

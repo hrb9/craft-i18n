@@ -1313,7 +1313,7 @@
 	Texture export complete	ייצוא הטקסטורות הושלם
 	Texture set {set}	ערכת טקסטורות {set}
 	Texture sets {first} and {second} both export {file}: add $textureSet to the template's file names or rename a texture set	ערכות הטקסטורות {first} ו-{second} מייצאות שתיהן את {file}: יש להוסיף את $textureSet לשמות הקבצים בתבנית או לשנות שם של אחת הערכות
-	TextureCraft Nightly keeps its autosaves, smart materials, presets, templates and UI layouts in its own profile, beside its settings.	TextureCraft Nightly שומרת את קובצי השמירה האוטומטית, החומרים החכמים, ההגדרות המוגדרות מראש, התבניות ופריסות הממשק בפרופיל נפרד, לצד ההגדרות שלה.
+	TextureCraft Nightly keeps its autosaves, smart materials, presets, templates and UI layouts in its own profile, beside its settings.	TextureCraft Nightly שומר את קובצי השמירה האוטומטית, החומרים החכמים, ההגדרות המוגדרות מראש, התבניות ופריסות הממשק בפרופיל נפרד, לצד ההגדרות שלו.
 	TextureCraft cannot do this yet: it writes the vertex normals the mesh has in the project.	אפשרות זו עדיין אינה נתמכת ב-TextureCraft: התוכנה מייצאת את נורמלי הקודקודים הקיימים ברשת שבפרויקט.
 	TextureCraft keeps meshes as triangles, so the exported mesh is always triangulated.	TextureCraft שומר רשתות כמשולשים, ולכן הרשת המיוצאת תמיד מחולקת למשולשים.
 	The active texture set’s shader can affect the available map names.	המצליל של ערכת הטקסטורות הפעילה עשוי להשפיע על שמות המפות הזמינים.
