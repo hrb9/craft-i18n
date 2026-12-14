@@ -76,12 +76,14 @@ swatch	[Registration]
 @msg	`actions` is larger than 16 MiB
 @msg	`actions` must be a list
 @msg	`actions{place}` is nested more than 64 levels deep
+@msg	`activeArtboard` must be a whole number
 @msg	`align` is start, center or end
 @msg	`align` must be "left", "center" or "right", not {other}
 @msg	`align` must be a string
 @msg	`alignOn` cannot be empty
 @msg	`alignOn` must be a string
 @msg	`all` must be true
+@msg	`all` must be true or false
 @msg	`amount` must be from 0 to 1
 @msg	`anchor` must be a [subpath, anchor] pair
 @msg	`anchor` needs `id`, the path the point is on
@@ -227,6 +229,7 @@ swatch	[Registration]
 @msg	`ends` applies to joining exactly two paths
 @msg	`event` must be click, change or close
 @msg	`event` must be one of {_1}
+@msg	`events` lists `{shown}` twice
 @msg	`events` names an unknown event `{shown}`: use selection.changed, document.opened, document.saved or layer.changed
 @msg	`events` needs plug-in API level {EVENTS_API}: give `api` {EVENTS_API}
 @msg	`events` needs the permission `events`, and `events` needs a list of `events`
@@ -307,6 +310,7 @@ swatch	[Registration]
 @msg	`id` must be an object id, not {v}
 @msg	`id` must be area type or type on a path
 @msg	`id` must be the id of an input object
+@msg	`ids` must be an array of non-negative integer object ids
 @msg	`ids` must contain non-negative integer object ids
 @msg	`ids` must name Objects on Path groups or objects in them
 @msg	`ids` names an object twice
@@ -366,6 +370,7 @@ swatch	[Registration]
 @msg	`label` must be a non-empty name of at most 200 characters
 @msg	`label` must be a string
 @msg	`language` must be a language name or tag, such as "Turkish" or "tr"
+@msg	`layer` must be a string
 @msg	`layer` must be at most {MAX_NAME} characters
 @msg	`layer` must not be empty
 @msg	`leader` must be a string
@@ -396,6 +401,7 @@ swatch	[Registration]
 @msg	`message` is required
 @msg	`message` must be a string
 @msg	`message` must have a character other than whitespace
+@msg	`method` must be classic or perceptual
 @msg	`method` must be classic, perceptual, hue-clockwise or hue-counterclockwise
 @msg	`method` must be userDefined, average or random, not {v}
 @msg	`min` and `max` go with scheme tint or gray
@@ -453,6 +459,7 @@ swatch	[Registration]
 @msg	`path` is empty: give a file path, or leave it out for `dataBase64`
 @msg	`path` must be a folder
 @msg	`path` must be a path object
+@msg	`path` must name a .js or .jsx file
 @msg	`path` must name a .js, .mjs or .jsx file
 @msg	`pathfinder` must be an object
 @msg	`pens` must be an array of 1 to 255 #rrggbb colors
@@ -933,6 +940,7 @@ swatch	[Registration]
 @msg	a 3D effect on a group's fill or stroke draws nothing to export
 @msg	a \\u escape needs four hexadecimal digits
 @msg	a batch preview cannot switch documents
+@msg	a bitmap of {w} × {h} pixels is too large to draw
 @msg	a blend's input objects can't leave their blend input: to restack the blend, select the whole blend
 @msg	a blur's stdDeviation
 @msg	a bristle brush has no options of its own on a path
@@ -995,6 +1003,7 @@ swatch	[Registration]
 @msg	a document with unsaved changes has no recovery copy
 @msg	a drag or an undo group is open; finish it before running a script
 @msg	a DXF drawing has one origin: pass useArtboards: true for one drawing per artboard
+@msg	a DXF or DWG drawing has one origin: pass useArtboards: true for one drawing per artboard
 @msg	a failed command changed undo steps that could not be put back, so the script was stopped
 @msg	a feConvolveMatrix filter's order is {x}×{y}, which overflows the kernel-size multiply usvg makes
 	A file saved by an older VectorCraft version opens with [Converted] after its name, and Save asks where to save it; off, Save replaces the file.
@@ -1155,6 +1164,7 @@ swatch	[Registration]
 @msg	a print presets file with over {_1} presets
 @msg	a process color can't colorize a grayscale image with transparency: use a spot color, black or white
 @msg	a profile is already called {n}
+@msg	a profile is already called {to}
 @msg	A profile supports one Revolve effect. Edit the existing effect's options instead.
 @msg	a property descriptor cannot have both a value or writable and a get or set
 @msg	a property descriptor must be an object
@@ -1326,6 +1336,7 @@ file-filter	Action sets
 	Adjust Vertical Diacritic Position
 	Adjustment
 	Advanced Character Formats
+	After Latin Text
 @msg	agents can't change the agent settings: the person sets them in Preferences › AI Integrations
 	Agents can't change the agent settings: the person sets them in Preferences › AI Integrations.
 @msg	agents can't use this window: it keeps no preferences (VECTORCRAFT_NO_PREFS), or it is a nightly
@@ -1462,6 +1473,7 @@ swatch	Amber
 	Anchors selected: {count}
 @msg	angle and roundness must be finite
 	Angled Flat
+	Angled Guide
 	Angled Round
 @msg	angles must be a list as long as pins (degrees or null)
 	Angular Guides
@@ -1487,6 +1499,7 @@ file-filter	Applications
 	Apply Font
 	Apply Gradient Preset
 @msg	apply is "fill" or "stroke", not `{other}`
+	Apply Last Filter
 	Apply Last Gradient
 	Apply Nearest Swatch
 	Apply Numbers
@@ -1581,6 +1594,7 @@ swatch	Aqua
 @msg	assignment to the constant '{ident}'
 @msg	assignment to the import '{ident}'
 	At 100% zoom, one inch of the document fills an inch of the display, or 96 screen points where the system reports no usable display size.
+	At 100% zoom, one inch of the document takes 96 screen points instead of 72.
 @msg	at least one row that isn't excluded needs a weight above 0
 	At least {sent} of {total} bytes had gone out before the send failed; the cutter may still cut what it received.
 @msg	at most {MAX_ALLOWED_COMMANDS} commands in `commandAllowlist`
@@ -1701,6 +1715,7 @@ swatch	Azure
 @msg	batches cannot nest
 	Beads
 	Bearing
+	Before Latin Text
 	Behind Object
 	Behind Selection
 	Below Object
@@ -1709,6 +1724,7 @@ swatch	Azure
 digits	Bengali
 	Between Line and Object
 @msg	bevel custom needs {BEVEL_PROFILE}, the bevel's points
+@msg	bevel must be none or one of {_1}
 @msg	bevel must be none or one of {_1}, or custom with {BEVEL_PROFILE}
 @msg	bevel: give a shape id, or {{custom: name}} for a bevel of the bevels file (threeD.bevels.list)
 	Bevels
@@ -1779,6 +1795,7 @@ swatch	Brown
 @msg	brush must be a name or null
 	Brush Options
 	Brush Pen
+	Brush Preview
 @msg	Brush.name is read-only
 @msg	Brush.remove is not available
 	Brushed Metal
@@ -1978,6 +1995,7 @@ swatch	Brown
 	Chisel Flow
 swatch	Chocolate
 @msg	choices must be 1-64 non-empty, printable strings
+@msg	Choose a .js or .jsx script
 @msg	Choose a .js, .mjs or .jsx script
 @msg	choose a file or folder first, or deny
 	Choose a filter
@@ -3015,6 +3033,7 @@ arrowhead	Feather
 	Font Family
 	Font Family & Style
 @msg	font family `{family}` is not available
+@msg	font family `{f}` is not available
 @msg	font family `{tf}` is not available
 	Font Family, Style & Size
 	Font Family:
@@ -3070,6 +3089,7 @@ arrowhead	Feather
 	From the next start, the window shows each frame without waiting for the display's refresh where the graphics driver allows, at most 240 frames a second.
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.
 	From the next start, VectorCraft draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.
+	From the next start, VectorCraft draws the window's title bar even where the desktop would draw it, unless System Title Bar is on.
 	From:
 	Frost Spectrum
 	Fully Enclosed
@@ -3261,6 +3281,7 @@ variable-kind	Graph Data
 @msg	Graphic Style Options needs one selected style
 	Graphics map onto planar faces: pick the Plane or Extrude object type.
 @msg	Graphics map onto planar faces: use the Extrude or Plane object type
+@msg	Graphics map onto the Plane, Extrude and Revolve object types
 	Graphics map onto the Plane, Extrude and Revolve object types.
 @msg	Graphics map onto the Plane, Extrude, Revolve and Inflate object types
 	Graphics map onto the Plane, Extrude, Revolve and Inflate object types.
@@ -3427,7 +3448,9 @@ digits	Hindi
 @msg	id {_1} is a layer, not an object
 @msg	id {_1} is clipped differently from id {_2}: the nearest clip group or clipped layer around each object must be the same one, or none for all
 @msg	id {_1} is hidden or in a hidden layer or group
+@msg	id {_1} is listed twice
 @msg	id {_1} is locked, in a locked layer or group, or contains locked art
+@msg	id {_1} is on a locked artboard
 @msg	id {_1} is part of a compound path or another object; give that object's id
 @msg	id {_1} {message}
 @msg	id {value} is a layer, not an object
@@ -3481,6 +3504,7 @@ liquify-kind	images
 	Import SVG Filter
 @msg	Import SVG Filter reads SVG files, not SVGZ
 	Import SVG Filter…
+	Imported workspace
 @msg	importSlices must be true or false
 @msg	importSlices: a linked PSD file is placed as its flat image; give link: false to embed it with its slices
 	in
@@ -3510,6 +3534,7 @@ liquify-kind	images
 	Incoming
 	Increase Arc Size
 @msg	index 0 of an Image Trace object is its source image; use index 1 or more
+@msg	index must be a whole number
 @msg	index out of range
 @msg	indexes may hold at most {MAX_GUIDE_INDEXES} entries
 @msg	indexes must be an array of guide indexes
@@ -3602,6 +3627,8 @@ swatch	Indigo
 @msg	invalid t
 @msg	invalid time value
 @msg	invalid tolerance
+	Invalid VectorCraft workspace file
+	Invalid VectorCraft workspace layout
 @msg	InvalidPerspectiveGridType has no presets
 	Inventory Icons
 	Invisible Geometry
@@ -3727,6 +3754,7 @@ digits	Kannada
 	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.
 	Language packs aren't available: there is no font store folder for this user.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.
+	Language unavailable
 	Lantern String
 	Large gives each filter or command plug-in run at least 250 million instructions, with the same time limit; Normal keeps the plug-in's own budget. Live effects, exporters and importers keep theirs.
 	Large Text
@@ -4004,6 +4032,7 @@ liquify-kind	meshes
 @msg	missing `attrs`
 @msg	missing `color` or `opacity`
 @msg	missing `colors`
+@msg	missing `command`
 @msg	missing `commands`
 @msg	missing `dataBase64`
 @msg	missing `destinationFolder`
@@ -4140,6 +4169,7 @@ liquify-kind	meshes
 	Move Action Step
 	Move Anchor Point
 	Move Brush
+	Move Direction Handles
 	Move Document
 	Move Library Group
 	Move Light to Back
@@ -4168,6 +4198,7 @@ liquify-kind	meshes
 @msg	must have exactly `kind` and `value`
 @msg	name (a toolbar's name) is required
 @msg	name (a toolbar's name) must be a string
+@msg	name must be a string
 @msg	name must be a toolbar's name
 @msg	name must be text
 	Name the layer.
@@ -4260,6 +4291,7 @@ liquify-kind	meshes
 @msg	no asset {id} (see assets.list)
 @msg	no assets to export
 @msg	no assets yet: collect art for export first (assets.add)
+	No available workspace name
 @msg	no bevels file here
 @msg	no bound object reports a value (locked objects and embedded images report none)
 @msg	No bridge of this width fits across the selected art
@@ -4307,6 +4339,7 @@ liquify-kind	meshes
 @msg	no field {field}
 @msg	no fields
 @msg	no file picker here
+	No file reader is available
 @msg	no file to open
 	No filter plug-ins installed
 @msg	no folder picked
@@ -4389,6 +4422,7 @@ liquify-kind	meshes
 @msg	no pattern named `{choice}`
 @msg	no pattern swatch `{name}`
 @msg	no PDF preset named `{n}`
+@msg	no perspective grid preset called {name}
 @msg	no perspective grid preset named `{b}` (see perspective.presets.list)
 @msg	no perspective grid preset named `{n}`
 @msg	no plug-in effect is deferred
@@ -4476,6 +4510,7 @@ liquify-kind	meshes
 @msg	no swatch library `{key}` (see swatch.library.list; "document": the document's swatches)
 @msg	no swatch library `{key}` (see swatch.library.list; "{DOCUMENT_SWATCHES}": the document's swatches)
 @msg	no swatch library `{l}` (see swatch.library.list)
+@msg	no swatch named `{name}`
 @msg	no swatch named `{n}`
 @msg	no swatch or colour group `{n}`
 @msg	no swatch or colour group `{n}` in `{_1}`
@@ -4510,6 +4545,7 @@ liquify-kind	meshes
 @msg	no variable named `{v}`
 @msg	no view named `{name}`
 @msg	no width profile called {name} (see stroke.widthProfile.list)
+	No window
 	no window
 @msg	no window
 @msg	no window to ask in
@@ -4604,6 +4640,7 @@ liquify-kind	meshes
 @msg	nothing in data set {name} was applied: no object is bound to a variable it has a value for
 	Nothing is selected.
 @msg	nothing prints
+	Nothing selected
 @msg	nothing selected is in a group
 @msg	nothing to bind
 @msg	nothing to change
@@ -4875,6 +4912,14 @@ imageTrace	Outline
 @plural	Packaged {n} file in {folder}|Packaged {n} files in {folder}
 @plural	Packaged {n} file {note} in {folder}|Packaged {n} files {note} in {folder}
 @plural	Packaged {n} file {note}|Packaged {n} files {note}
+	Packaged {n} file(s)
+@msg	Packaged {n} file(s)
+	Packaged {n} file(s) in {folder}
+@msg	Packaged {n} file(s) in {folder}
+	Packaged {n} file(s) in {folder} {note}
+@msg	Packaged {n} file(s) in {folder} {note}
+	Packaged {n} file(s) {note}
+@msg	Packaged {n} file(s) {note}
 @plural	Packaged {n} file|Packaged {n} files
 	Packaging Tools
 @msg	Packaging {_1}
@@ -4905,6 +4950,7 @@ imageTrace	Outline
 	Painted and Sketched
 	Palette Knife
 	Palette Knife…
+@msg	panel floats; collapse its group with window.panel.float {panel, collapsed}
 @msg	panel is not in a dock group
 @msg	panel is required
 @msg	panel position must be finite
@@ -5013,6 +5059,7 @@ file-filter	Perspective grid presets
 	Photocopy…
 @msg	pick a colour, gradient or pattern to save as a swatch
 	Pick a graphic above to map it onto the object.
+	Pick an alignment point.
 	Pick Color From
 	Pick Color From:
 	Pick from Swatches
@@ -5574,6 +5621,7 @@ swatch	Rust
 @msg	Safe Mode is on: plug-ins don't load or run until VectorCraft starts normally
 	Safe Mode…
 	Sample
+	Sample Key Color from Brush Preview
 	Sample Text:
 @msg	sampled text would exceed the canvas (coordinates out of range)
 	Sand
@@ -5638,6 +5686,7 @@ swatch	Sand
 	Scale (%):
 @msg	scale `{s}`: a factor such as 2x, a width (100w), a height (100h) or a resolution (72ppi)
 	Scale at Center
+	Scale by Percentage…
 	Scale mode
 @msg	scale must be a number above 0, at most 64
 @msg	scale must be a number from {_1} to {_2}, not {_3}
@@ -5734,6 +5783,7 @@ liquify-tool	Scallop
 	Search Preferences
 @msg	seconds must be a whole number from 1 to 60
 	Seed:
+	Segment Angle
 @msg	segment does not exist
 	Segmented color wheel
 	Select a 3D object to map the graphic onto it.
@@ -5923,6 +5973,7 @@ liquify-tool	Scallop
 	Set Fold Angle
 	Set Fold Angle…
 	Set Font Height Reference
+	Set New Art Appearance
 	Set Options
 	Set Options…
 	Set Panel View
@@ -6524,6 +6575,7 @@ digits	Telugu
 	The background is read at the center of the selection.
 @msg	the banner has no width or height
 @msg	the bitmap's inks couldn't be stored
+@msg	the bitmap's pixels don't match its size
 @msg	the bitmap's transparency doesn't match its size
 @msg	the bitmaps hold more pixels than one file may
 	The bounding box and the Transform panel measure point type by the ink of its glyphs instead of its em box.
@@ -6702,6 +6754,7 @@ digits	Telugu
 @msg	the file's variable bindings weren't all read (bindings skipped: {_1}): those objects aren't bound to their variables
 @msg	the file's variable library couldn't be read: the Variables panel doesn't list it
 @msg	the file's variable library was partly read (entries skipped: {_1}): the Variables panel lists the rest
+@msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them
 @msg	the file's version {v} is newer than this version of VectorCraft reads ({TRACE_PRESET_VERSION})
 @msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first
 @msg	the Find text is empty
@@ -6731,6 +6784,7 @@ digits	Telugu
 @msg	The graphics processor tried first couldn't show the window, so VectorCraft started again on {summary} (Settings › Performance › Graphics Processor › Automatic uses the one that drives your display)
 @msg	the grommet inset is too large for the banner
 @msg	the guide is hidden or locked
+@msg	the guide would reach past the edge of the canvas
 @msg	the header `{cell}` for `{name}` would read back as the variable `{other}`: rename one of them
 @msg	the header `{header}` for `{name}` would read back as the variable `{other}`: rename one of them
 @msg	the HEIC or HEIF file can't be read
@@ -6766,6 +6820,7 @@ digits	Telugu
 @msg	the image's header does not describe its color space
 @msg	the image's header does not describe its pixels
 @msg	the image's pixels are missing
+@msg	the image's pixels are not in the document
 @msg	the image's pixels aren't in the document
 @msg	the image's pixels can't be read: {e}
 @msg	the image's proportions leave no size with both sides between 0.1 and 1000000 pt
@@ -7164,6 +7219,7 @@ digits	Telugu
 	The swatch could not be kept because another swatch has its name and color.
 @msg	the swatch exchange file holds more than {ASE_MAX_ENTRIES} colors and groups
 @msg	the swatch exchange file is cut short
+	The swatch no longer exists.
 @msg	the Swatch Options dialog is gone
 @msg	the symbols are nested too deeply to expand their instances
 	The system matches the window to the display's colors.
@@ -7250,6 +7306,7 @@ digits	Telugu
 @msg	the Word document was last saved with fast save, which VectorCraft doesn't read; save it again with fast save turned off
 @msg	the Word document was saved by Word 6.0 or Word 95, which VectorCraft doesn't read; save it as a Word 97-2003 document
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place
+	The workspace file has no name
 @msg	the written PDF has no catalog
 @msg	the written PDF has no cross-reference table
 @msg	the written PDF's metadata can't be edited
@@ -7376,6 +7433,9 @@ digits	Telugu
 @msg	this script's file access can be allowed only once
 	This symbol belongs to the document that opened the dialog.
 @msg	this warp's points can't be edited: use Reset with Mesh first
+	This workspace file is too large
+	This workspace is too large to export
+	This workspace name is not available
 @msg	threaded type can't be numbered: its frames share one story
 @msg	three shapes set the radius themselves: leave `radius` out
 	Three-Point Arc
@@ -7494,6 +7554,8 @@ digits	Telugu
 	Total of All Slices
 	Total Width
 	Touching
+	Tracing images and comparing fonts…
+	Tracing images…
 file-filter	Tracing presets
 	Tracing Presets…
 	Tracing Settings
@@ -7643,6 +7705,7 @@ variable-kind	Unknown
 @msg	unknown CMYK profile `{name}`
 @msg	unknown colour profile: {0}
 @msg	unknown command `{0}`; did you mean `{1}`?
+@msg	unknown command `{cmd}`
 @msg	unknown command `{id}`
 @msg	unknown command ui.character.{other}
 @msg	unknown command {FLOOD_FILL}
@@ -7763,6 +7826,7 @@ variable-kind	Unknown
 @msg	unsafe destination file name
 	Unselected Artwork
 	Unshift All Colors
+	Unsupported VectorCraft workspace file version
 @msg	unterminated character class
 @msg	unterminated group
 	Up/Down:
@@ -7773,6 +7837,7 @@ variable-kind	Unknown
 @msg	URIError: {e}
 	Use at most 255 characters for the layer name.
 	Use fonts embedded in imported PDFs
+	Use Mojikumi Preset Spacing
 	Use Monitor Profile for Canvas
 @msg	use paths or compound paths
 	Use Profile Defaults
@@ -7848,6 +7913,7 @@ font-technology	Variable
 	VectorCraft Title Bar on Every Desktop
 	VectorCraft Uncoated CMYK (FOGRA52)
 	VectorCraft Updates
+	VectorCraft Workspace
 	VectorCraft {release} and later (version {n})
 	Version: {version}
 	Vertical Gap
@@ -7962,6 +8028,7 @@ breakText	Words
 	Working CMYK: {name}
 	Working RGB (don't tag)
 	Working RGB: {name}
+	Workspace exported
 @msg	workspace name can't be empty
 	Workspace Options
 	Workspace {i}
@@ -8109,6 +8176,8 @@ variable-list-two	{0}, {1}
 @msg	{class}.{key} must be from {min} to {max}
 @msg	{class}.{name} is not available yet
 @msg	{code}: {0}
+	{count} file(s) in {folder} {note}. Show the package folder?
+	{count} file(s) in {folder}. Show the package folder?
 	{count} more
 @msg	{count} presets are more than one file holds ({TRACE_PRESET_MAX_COUNT}): export fewer with `names`
 @msg	{C}: no effect at index {list}
@@ -8191,6 +8260,7 @@ variable-list-two	{0}, {1}
 @msg	{kind} files have no transparency, and the file would have {what}: flatten it first (object.flattenTransparency)
 @msg	{kind} images can't be opened (see document.formats)
 @msg	{kind} options: {e}
+@msg	{kind} scale must be a positive number up to {_1}, not {scale}
 @msg	{kind} {field} `{s}`: {allowed}
 	{kind}, {instances}
 	{kind}, {rows} × {cols}
@@ -8294,6 +8364,7 @@ variable-list-two	{0}, {1}
 @msg	{name}: only this Affinity file's embedded preview could be read; use File › Open to see it with its warning, or export SVG or PDF from Affinity before placing
 @msg	{name}: the constructor property is not an object
 @msg	{name}: the message is longer than 16 KiB
+@msg	{name}: the next answer in `answers` is for {_1}, not {_2}
 @msg	{name}: the next answer in `answers` is for {_1}, not {name}
 @msg	{name}: the text the field starts with is longer than 16 KiB
 @msg	{name}: the title is longer than 256 bytes

@@ -208,12 +208,14 @@ swatch	[Registration]	[Passmärke]
 @msg	`actions` is larger than 16 MiB	`actions` är större än 16 MiB
 @msg	`actions` must be a list	`actions` måste vara en lista
 @msg	`actions{place}` is nested more than 64 levels deep	`actions{place}` är nästlad djupare än 64 nivåer
+@msg	`activeArtboard` must be a whole number	`activeArtboard` måste vara ett heltal
 @msg	`align` is start, center or end	`align` är start, center eller end
 @msg	`align` must be "left", "center" or "right", not {other}	`align` måste vara "left", "center" eller "right", inte {other}
 @msg	`align` must be a string	`align` måste vara en sträng
 @msg	`alignOn` cannot be empty	`alignOn` får inte vara tomt
 @msg	`alignOn` must be a string	`alignOn` måste vara en sträng
 @msg	`all` must be true	`all` måste vara true
+@msg	`all` must be true or false	`all` måste vara true eller false
 @msg	`amount` must be from 0 to 1	`amount` måste vara från 0 till 1
 @msg	`anchor` must be a [subpath, anchor] pair	`anchor` måste vara ett par [subpath, anchor]
 @msg	`anchor` needs `id`, the path the point is on	`anchor` behöver `id`, banan som punkten ligger på
@@ -364,6 +366,7 @@ swatch	[Registration]	[Passmärke]
 @msg	`ends` applies to joining exactly two paths	`ends` gäller bara när exakt två banor sammanfogas
 @msg	`event` must be click, change or close	`event` måste vara click, change eller close
 @msg	`event` must be one of {_1}	`event` måste vara något av {_1}
+@msg	`events` lists `{shown}` twice	`events` listar `{shown}` två gånger
 @msg	`events` names an unknown event `{shown}`: use selection.changed, document.opened, document.saved or layer.changed	`events` anger en okänd händelse `{shown}`: använd selection.changed, document.opened, document.saved eller layer.changed
 @msg	`events` needs plug-in API level {EVENTS_API}: give `api` {EVENTS_API}	`events` kräver plugin-API-nivå {EVENTS_API}: ange `api` {EVENTS_API}
 @msg	`events` needs the permission `events`, and `events` needs a list of `events`	`events` kräver behörigheten `events`, och `events` kräver en lista med `events`
@@ -448,6 +451,7 @@ swatch	[Registration]	[Passmärke]
 @msg	`id` must be an object id, not {v}	`id` måste vara ett objekt-id, inte {v}
 @msg	`id` must be area type or type on a path	`id` måste vara områdestext eller text på bana
 @msg	`id` must be the id of an input object	`id` måste vara id:t för ett indataobjekt
+@msg	`ids` must be an array of non-negative integer object ids	`ids` måste vara en array av objekt-id:n som är icke-negativa heltal
 @msg	`ids` must be an array of object ids, not {v}	`ids` måste vara en array med objekt-id:n, inte {v}
 @msg	`ids` must contain non-negative integer object ids	`ids` måste innehålla objekt-id:n som är icke-negativa heltal
 @msg	`ids` must name Objects on Path groups or objects in them	`ids` måste ange grupper av typen Objekt på bana eller objekt i dem
@@ -508,6 +512,7 @@ swatch	[Registration]	[Passmärke]
 @msg	`label` must be a non-empty name of at most 200 characters	`label` måste vara ett namn som inte är tomt och har högst 200 tecken
 @msg	`label` must be a string	`label` måste vara en sträng
 @msg	`language` must be a language name or tag, such as "Turkish" or "tr"	`language` måste vara ett språknamn eller en språktagg, till exempel "Turkish" eller "tr"
+@msg	`layer` must be a string	`layer` måste vara en sträng
 @msg	`layer` must be at most {MAX_NAME} characters	`layer` får vara högst {MAX_NAME} tecken
 @msg	`layer` must not be empty	`layer` får inte vara tomt
 @msg	`leader` must be a string	`leader` måste vara en sträng
@@ -539,6 +544,7 @@ swatch	[Registration]	[Passmärke]
 @msg	`message` is required	`message` krävs
 @msg	`message` must be a string	`message` måste vara en sträng
 @msg	`message` must have a character other than whitespace	`message` måste innehålla minst ett tecken som inte är blanksteg
+@msg	`method` must be classic or perceptual	`method` måste vara classic eller perceptual
 @msg	`method` must be classic, perceptual, hue-clockwise or hue-counterclockwise	`method` måste vara classic, perceptual, hue-clockwise eller hue-counterclockwise
 @msg	`method` must be userDefined, average or random, not {v}	`method` måste vara userDefined, average eller random, inte {v}
 @msg	`min` and `max` go with scheme tint or gray	`min` och `max` hör ihop med schemat tint eller gray
@@ -597,6 +603,7 @@ swatch	[Registration]	[Passmärke]
 @msg	`path` is empty: give a file path, or leave it out for `dataBase64`	`path` är tomt: ange en sökväg, eller utelämna det för `dataBase64`
 @msg	`path` must be a folder	`path` måste vara en mapp
 @msg	`path` must be a path object	`path` måste vara ett banobjekt
+@msg	`path` must name a .js or .jsx file	`path` måste ange en .js- eller .jsx-fil
 @msg	`path` must name a .js, .mjs or .jsx file	`path` måste ange en .js-, .mjs- eller .jsx-fil
 @msg	`pathfinder` must be an object	`pathfinder` måste vara ett objekt
 @msg	`pens` must be an array of 1 to 255 #rrggbb colors	`pens` måste vara en array med 1 till 255 färger i formatet #rrggbb
@@ -1113,6 +1120,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a batch preview cannot switch documents	en förhandsgranskning av batch kan inte byta dokument
 @msg	a bitmap is empty	en bitmapp är tom
 @msg	a bitmap is too large to read	en bitmapp är för stor för att läsas
+@msg	a bitmap of {w} × {h} pixels is too large to draw	en bitmapp på {w} × {h} pixlar är för stor för att ritas
 @msg	a blend's input objects can't leave their blend input: to restack the blend, select the whole blend	en blandnings indataobjekt kan inte lämna blandningens indata: markera hela blandningen för att ändra dess staplingsordning
 @msg	a blur's stdDeviation	stdDeviation för en oskärpa
 @msg	a bristle brush has no options of its own on a path	en borstpensel har inga egna alternativ på en bana
@@ -1180,6 +1188,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a document with unsaved changes has no recovery copy	ett dokument med osparade ändringar har ingen återställningskopia
 @msg	a drag or an undo group is open; finish it before running a script	en dragning eller ångragrupp är öppen; avsluta den innan du kör ett skript
 @msg	a DXF drawing has one origin: pass useArtboards: true for one drawing per artboard	en DXF-ritning har ett origo: ange useArtboards: true för en ritning per rityta
+@msg	a DXF or DWG drawing has one origin: pass useArtboards: true for one drawing per artboard	en DXF- eller DWG-ritning har ett enda origo: ange useArtboards: true för en ritning per rityta
 @msg	a failed command changed undo steps that could not be put back, so the script was stopped	ett misslyckat kommando ändrade ångrasteg som inte kunde återställas, så skriptet stoppades
 @msg	a feConvolveMatrix filter's order is {x}×{y}, which overflows the kernel-size multiply usvg makes	ordningen för ett feConvolveMatrix-filter är {x}×{y}, vilket får multiplikationen av kärnstorleken i usvg att spilla över
 	A file dialog is open: choose there first	En fildialog är öppen: välj där först
@@ -1363,6 +1372,7 @@ swatch	[Registration]	[Passmärke]
 @msg	a print presets file with over {_1} presets	en fil med utskriftsförinställningar med fler än {_1} förinställningar
 @msg	a process color can't colorize a grayscale image with transparency: use a spot color, black or white	en processfärg kan inte färglägga en gråskalebild med genomskinlighet: använd en dekorfärg, svart eller vitt
 @msg	a profile is already called {n}	det finns redan en profil som heter {n}
+@msg	a profile is already called {to}	det finns redan en profil som heter {to}
 @msg	A profile supports one Revolve effect. Edit the existing effect's options instead.	En profil stöder en effekt av typen Rotera runt axel. Redigera den befintliga effektens alternativ i stället.
 @msg	a property descriptor cannot have both a value or writable and a get or set	en egenskapsbeskrivning kan inte ha både value eller writable och get eller set
 @msg	a property descriptor must be an object	en egenskapsbeskrivning måste vara ett objekt
@@ -1595,6 +1605,7 @@ file-filter	Action sets	Åtgärdsuppsättningar
 	Advanced Character Formats	Avancerade teckenformat
 	Advanced Options	Avancerade alternativ
 	After First:	Efter första:
+	After Latin Text	Efter latinsk text
 @msg	agents can't change the agent settings: the person sets them in Preferences › AI Integrations	agenter kan inte ändra agentinställningarna: personen anger dem i Inställningar › AI-integrationer
 	Agents can't change the agent settings: the person sets them in Preferences › AI Integrations.	Agenter kan inte ändra agentinställningarna: det gör personen själv i Inställningar › AI-integrationer.
 @msg	agents can't use this window: it keeps no preferences (VECTORCRAFT_NO_PREFS), or it is a nightly	agenter kan inte använda det här fönstret: det sparar inga inställningar (VECTORCRAFT_NO_PREFS), eller så är det en nightly
@@ -1786,6 +1797,7 @@ swatch	Amber	Bärnsten
 	Anchors:	Ankare:
 @msg	angle and roundness must be finite	angle och roundness måste vara ändliga
 	Angled Flat	Sned platt
+	Angled Guide	Vinklad stödlinje
 	Angled Round	Sned rund
 	Angled Strokes	Vinklade streck
 	Angled Strokes…	Vinklade streck…
@@ -1837,6 +1849,7 @@ file-filter	Applications	Program
 @msg	apply is "fill" or "stroke", not `{other}`	apply är "fill" eller "stroke", inte `{other}`
 	Apply Last Color	Använd senaste färgen
 	Apply Last Effect	Använd senaste effekten
+	Apply Last Filter	Använd senaste filter
 	Apply Last Gradient	Använd senaste gradienten
 	Apply Nearest Swatch	Använd närmaste färgruta
 	Apply Numbers	Använd numrering
@@ -1979,6 +1992,7 @@ swatch	Aqua	Akvamarin
 @msg	assignment to the constant '{ident}'	tilldelning till konstanten '{ident}'
 @msg	assignment to the import '{ident}'	tilldelning till importen '{ident}'
 	At 100% zoom, one inch of the document fills an inch of the display, or 96 screen points where the system reports no usable display size.	Vid 100 % zoom fyller en tum av dokumentet en tum av skärmen, eller 96 skärmpunkter om systemet inte anger en användbar skärmstorlek.
+	At 100% zoom, one inch of the document takes 96 screen points instead of 72.	Vid 100 % zoom tar en tum av dokumentet upp 96 skärmpunkter i stället för 72.
 @msg	at least one row that isn't excluded needs a weight above 0	minst en rad som inte är utesluten behöver en vikt över 0
 	At least {sent} of {total} bytes had gone out before the send failed; the cutter may still cut what it received.	Minst {sent} av {total} byte hade skickats innan överföringen misslyckades; skärplottern kan ändå skära det den tog emot.
 @msg	at most {MAX_ALLOWED_COMMANDS} commands in `commandAllowlist`	högst {MAX_ALLOWED_COMMANDS} kommandon i `commandAllowlist`
@@ -2149,6 +2163,7 @@ swatch	Azure	Azurblå
 	Beads	Pärlor
 	Bearing	Riktning
 	Before Last:	Före sista:
+	Before Latin Text	Före latinsk text
 @msg	before must name a panel	before måste ange en panel
 	Begin Recording	Börja spela in
 	Begin Undo Group	Starta ångragrupp
@@ -2167,6 +2182,7 @@ digits	Bengali	Bengali
 @msg	bevel custom needs {BEVEL_PROFILE}, the bevel's points	bevel custom kräver {BEVEL_PROFILE}, fasningens punkter
 	Bevel Inside	Fasning inuti
 	Bevel Join	Fasad fog
+@msg	bevel must be none or one of {_1}	bevel måste vara none eller ett av {_1}
 @msg	bevel must be none or one of {_1}, or custom with {BEVEL_PROFILE}	bevel måste vara none, något av {_1} eller custom med {BEVEL_PROFILE}
 	Bevel Shape	Fasningsform
 @msg	bevel: give a shape id, or {{custom: name}} for a bevel of the bevels file (threeD.bevels.list)	bevel: ange ett form-id, eller {{custom: name}} för en fasning i fasningsfilen (threeD.bevels.list)
@@ -2301,6 +2317,7 @@ swatch	Brown	Brun
 	Brush Options	Penselalternativ
 	Brush Options…	Penselalternativ…
 	Brush Pen	Penselpenna
+	Brush Preview	Förhandsgranskning av pensel
 	Brush Scale Options	Alternativ för penselskala
 	Brush Size	Penselstorlek
 @msg	Brush.name is read-only	Brush.name är skrivskyddad
@@ -2582,6 +2599,7 @@ swatch	Brown	Brun
 swatch	Chocolate	Choklad
 @msg	choice must be "merge" or "add", not `{choice}`	choice måste vara "merge" eller "add", inte `{choice}`
 @msg	choices must be 1-64 non-empty, printable strings	valen måste vara 1-64 icke-tomma, utskrivbara strängar
+@msg	Choose a .js or .jsx script	Välj ett .js- eller .jsx-skript
 @msg	Choose a .js, .mjs or .jsx script	Välj ett .js-, .mjs- eller .jsx-skript
 @msg	Choose a circle or a perfect arc	Välj en cirkel eller en perfekt båge
 @msg	choose a destination folder	välj en målmapp
@@ -3535,7 +3553,7 @@ digits	Devanagari	Devanagari
 	Dither Amount:	Mängd dithering:
 	Dither:	Dithering:
 	Divide	Dela upp
-	Divide and Outline Will Remove Unpainted Artwork	Dela upp och Konturvy tar bort omålat bildmaterial
+	Divide and Outline Will Remove Unpainted Artwork	Dela upp och Kontur tar bort omålat bildmaterial
 	Divide Horizontally Into	Dela horisontellt i
 @msg	divide into 1 to {MAX_PIECES} slices	dela i 1 till {MAX_PIECES} skivor
 	Divide into Dashes	Dela upp i streck
@@ -4425,6 +4443,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	Font Family	Typsnittsfamilj
 	Font Family & Style	Typsnittsfamilj och stil
 @msg	font family `{family}` is not available	typsnittsfamiljen `{family}` är inte tillgänglig
+@msg	font family `{f}` is not available	typsnittsfamiljen `{f}` är inte tillgänglig
 @msg	font family `{tf}` is not available	typsnittsfamiljen `{tf}` är inte tillgänglig
 	Font Family, Style & Size	Typsnittsfamilj, stil och storlek
 	Font Family:	Typsnittsfamilj:
@@ -4503,6 +4522,7 @@ file-filter	Flattener presets	Förinställningar för plattning
 	From the next start, the window shows each frame without waiting for the display's refresh where the graphics driver allows, at most 240 frames a second.	Från nästa start visar fönstret varje bildruta utan att vänta på skärmens uppdatering där grafikdrivrutinen tillåter det, högst 240 bildrutor per sekund.
 	From the next start, the window shows frames without waiting for the display to refresh, at most 240 a second; off, the display paces them. A present mode set at launch overrides it.	Från nästa start visar fönstret bildrutor utan att vänta på att skärmen uppdateras, högst 240 per sekund; avstängt styr skärmen takten. Ett presentationsläge som anges vid start går före.
 	From the next start, VectorCraft draws the window's title bar even where the desktop would draw it, unless System Title Bar is on or the VECTORCRAFT_TITLEBAR variable chooses it.	Från nästa start ritar VectorCraft fönstrets namnlist även där skrivbordsmiljön skulle rita den, om inte Systemets namnlist är på eller variabeln VECTORCRAFT_TITLEBAR väljer den.
+	From the next start, VectorCraft draws the window's title bar even where the desktop would draw it, unless System Title Bar is on.	Från nästa start ritar VectorCraft fönstrets namnlist även där skrivbordsmiljön skulle rita den, om inte Systemets namnlist är på.
 	from your earlier imports	från dina tidigare importer
 	From:	Från:
 	Front	Framifrån
@@ -4765,6 +4785,7 @@ variable-kind	Graph Data	Diagramdata
 	Graphic Styles Options	Grafikstilalternativ
 	Graphics map onto planar faces: pick the Plane or Extrude object type.	Grafik mappas på plana ytor: välj objekttypen Plan eller Extrudera.
 @msg	Graphics map onto planar faces: use the Extrude or Plane object type	Grafik placeras på plana sidor: använd objekttypen Extrudera eller Plan
+@msg	Graphics map onto the Plane, Extrude and Revolve object types	Grafik mappas till objekttyperna Plan, Extrudera och Rotera runt axel
 	Graphics map onto the Plane, Extrude and Revolve object types.	Grafik mappas på objekttyperna Plan, Extrudera och Rotera runt axel.
 @msg	Graphics map onto the Plane, Extrude, Revolve and Inflate object types	Grafik placeras på objekttyperna Plan, Extrudera, Rotera runt axel och Blås upp
 	Graphics map onto the Plane, Extrude, Revolve and Inflate object types.	Grafik placeras på objekttyperna Plan, Extrudera, Rotera runt axel och Blås upp.
@@ -5047,7 +5068,9 @@ effect	Horizontal	Horisontell
 @msg	id {_1} is a layer, not an object	id {_1} är ett lager, inte ett objekt
 @msg	id {_1} is clipped differently from id {_2}: the nearest clip group or clipped layer around each object must be the same one, or none for all	id {_1} är urklippt på ett annat sätt än id {_2}: närmaste klippgrupp eller urklippta lager runt varje objekt måste vara densamma, eller ingen för alla
 @msg	id {_1} is hidden or in a hidden layer or group	id {_1} är dolt eller ligger i ett dolt lager eller en dold grupp
+@msg	id {_1} is listed twice	id {_1} finns två gånger
 @msg	id {_1} is locked, in a locked layer or group, or contains locked art	id {_1} är låst, ligger i ett låst lager eller en låst grupp, eller innehåller låst bildmaterial
+@msg	id {_1} is on a locked artboard	id {_1} ligger på en låst rityta
 @msg	id {_1} is part of a compound path or another object; give that object's id	id {_1} ingår i en sammansatt bana eller ett annat objekt; ange det objektets id
 @msg	id {_1} {message}	id {_1} {message}
 @msg	id {value} is a layer, not an object	id {value} är ett lager, inte ett objekt
@@ -5136,6 +5159,7 @@ liquify-kind	images	bilder
 	Import SVG Filter…	Importera SVG-filter…
 	Import Transparency Flattener Presets	Importera förinställningar för transparensutjämning
 @msg	Imported library {name}	Importerade biblioteket {name}
+	Imported workspace	Importerade arbetslayouten
 @msg	Imported {what}: {_1}	Importerade {what}: {_1}
 	Imported {what}: {}	Importerade {what}: {}
 	Imported. Press OK to keep the imported set.	Importerat. Tryck på OK för att behålla den importerade uppsättningen.
@@ -5191,6 +5215,7 @@ liquify-kind	images	bilder
 @msg	index 0 of an Image Trace object is its source image; use index 1 or more	index 0 för ett bildkalkeringsobjekt är dess källbild; använd index 1 eller högre
 @msg	index must be a number or first, previous, next or last	index måste vara ett tal eller first, previous, next eller last
 @msg	index must be a number or first, previous, next or last, not `{other}`	index måste vara ett tal eller first, previous, next eller last, inte `{other}`
+@msg	index must be a whole number	index måste vara ett heltal
 @msg	index must be ≥ 0	index får inte vara negativt
 @msg	index out of range	index utanför intervallet
 @msg	indexes may hold at most {MAX_GUIDE_INDEXES} entries	indexes får innehålla högst {MAX_GUIDE_INDEXES} poster
@@ -5316,6 +5341,8 @@ swatch	Indigo	Indigo
 @msg	invalid t	ogiltigt t
 @msg	invalid time value	ogiltigt tidsvärde
 @msg	invalid tolerance	ogiltig tolerans
+	Invalid VectorCraft workspace file	Ogiltig arbetslayoutfil för VectorCraft
+	Invalid VectorCraft workspace layout	Ogiltig layout i VectorCraft-arbetslayouten
 @msg	InvalidPerspectiveGridType has no presets	InvalidPerspectiveGridType har inga förinställningar
 	Inventory Icons	Inventarieikoner
 	Inverse	Omvänd
@@ -5532,6 +5559,7 @@ digits	Kannada	Kannada
 	Language packs add spelling and hyphenation for languages other than English. They are shared with the other Craft apps.	Språkpaket lägger till stavning och avstavning för andra språk än engelska. De delas med de andra Craft-apparna.
 	Language packs aren't available: there is no font store folder for this user.	Språkpaket är inte tillgängliga: det finns ingen typsnittsmapp för den här användaren.
 	Language packs can't be installed in the browser yet: only English is spell-checked here.	Språkpaket kan inte installeras i webbläsaren än: här stavningskontrolleras bara engelska.
+	Language unavailable	Språket är inte tillgängligt
 	Lantern String	Lyktgirlang
 	Large Gaps	Stora mellanrum
 	Large gives each filter or command plug-in run at least 250 million instructions, with the same time limit; Normal keeps the plug-in's own budget. Live effects, exporters and importers keep theirs.	Stor ger varje körning av en filter- eller kommandoplugin minst 250 miljoner instruktioner med samma tidsgräns; Normal behåller pluginens egen budget. Liveeffekter, exportörer och importörer behåller sin.
@@ -6028,6 +6056,7 @@ liquify-kind	meshes	nät
 @msg	missing `attrs`	`attrs` saknas
 @msg	missing `color` or `opacity`	`color` eller `opacity` saknas
 @msg	missing `colors`	`colors` saknas
+@msg	missing `command`	`command` saknas
 @msg	missing `commands`	`commands` saknas
 @msg	missing `dataBase64`	`dataBase64` saknas
 @msg	missing `destinationFolder`	`destinationFolder` saknas
@@ -6201,6 +6230,7 @@ liquify-kind	meshes	nät
 	Move Artwork with Artboard	Flytta grafik med ritytan
 	Move Brush	Flytta pensel
 	Move Direction Handle	Flytta riktningshandtag
+	Move Direction Handles	Flytta riktningshandtag
 	Move Document	Flytta dokument
 	Move Effect	Flytta effekt
 	Move Envelope Mesh Point	Flytta nätpunkt i kuvert
@@ -6263,6 +6293,7 @@ liquify-kind	meshes	nät
 @msg	name (a toolbar's name) must be a string	name (ett verktygsfälts namn) måste vara en sträng
 	Name 40%	Namn 40 %
 @msg	name is empty	namnet är tomt
+@msg	name must be a string	name måste vara en sträng
 @msg	name must be a toolbar's name	name måste vara namnet på ett verktygsfält
 @msg	name must be text	namnet måste vara text
 @msg	name the file	namnge filen
@@ -6436,6 +6467,7 @@ liquify-kind	meshes	nät
 @msg	no assets to export	inga resurser att exportera
 	No assets yet. Collect art with Object › Collect for Export, or drag it into the Asset Export panel.	Inga resurser ännu. Samla grafik med Objekt › Samla för export, eller dra den till panelen Resursexport.
 @msg	no assets yet: collect art for export first (assets.add)	inga resurser än: samla grafik för export först (assets.add)
+	No available workspace name	Det finns inget ledigt namn för arbetslayouten
 @msg	no bevels file here	ingen fasningsfil här
 @msg	no blend options	inga blandningsalternativ
 @msg	no bound object reports a value (locked objects and embedded images report none)	inget bundet objekt rapporterar ett värde (låsta objekt och inbäddade bilder rapporterar inget)
@@ -6516,6 +6548,7 @@ liquify-kind	meshes	nät
 @msg	no file manager here	ingen filhanterare här
 @msg	no file picker here	ingen filväljare här
 @msg	no file reader	ingen filläsare
+	No file reader is available	Det finns ingen filläsare
 @msg	no file system here	inget filsystem här
 @msg	no file to open	ingen fil att öppna
 @msg	no file writer	ingen filskrivare
@@ -6624,6 +6657,7 @@ liquify-kind	meshes	nät
 @msg	no pattern named `{choice}`	inget mönster med namnet `{choice}`
 @msg	no pattern swatch `{name}`	ingen mönsterfärgruta `{name}`
 @msg	no PDF preset named `{n}`	ingen PDF-förinställning med namnet `{n}`
+@msg	no perspective grid preset called {name}	det finns ingen förinställning för perspektivrutnät som heter {name}
 @msg	no perspective grid preset named `{b}` (see perspective.presets.list)	ingen förinställning för perspektivrutnät med namnet `{b}` (se perspective.presets.list)
 @msg	no perspective grid preset named `{name}`	ingen förinställning för perspektivrutnät med namnet `{name}`
 @msg	no perspective grid preset named `{n}`	ingen förinställning för perspektivrutnät med namnet `{n}`
@@ -6753,6 +6787,7 @@ liquify-kind	meshes	nät
 @msg	no swatch library `{key}` (see swatch.library.list; "document": the document's swatches)	inget färgrutebibliotek `{key}` (se swatch.library.list; "document": dokumentets färgrutor)
 @msg	no swatch library `{key}` (see swatch.library.list; "{DOCUMENT_SWATCHES}": the document's swatches)	inget färgrutebibliotek `{key}` (se swatch.library.list; "{DOCUMENT_SWATCHES}": dokumentets färgrutor)
 @msg	no swatch library `{l}` (see swatch.library.list)	inget färgrutebibliotek `{l}` (se swatch.library.list)
+@msg	no swatch named `{name}`	det finns ingen färgruta som heter `{name}`
 @msg	no swatch named `{n}`	ingen färgruta med namnet `{n}`
 @msg	no swatch or colour group `{n}`	ingen färgruta eller färggrupp `{n}`
 @msg	no swatch or colour group `{n}` in `{_1}`	ingen färgruta eller färggrupp `{n}` i `{_1}`
@@ -6796,6 +6831,7 @@ liquify-kind	meshes	nät
 	no variable to rename	ingen variabel att byta namn på
 @msg	no view named `{name}`	ingen vy med namnet `{name}`
 @msg	no width profile called {name} (see stroke.widthProfile.list)	ingen breddprofil med namnet {name} (se stroke.widthProfile.list)
+	No window	Inget fönster
 	no window	inget fönster
 @msg	no window	inget fönster
 @msg	no window to ask in	inget fönster att fråga i
@@ -6921,6 +6957,7 @@ liquify-kind	meshes	nät
 	Nothing is selected. Select the art to export, then open this tab again.	Inget är markerat. Markera teckningen som ska exporteras och öppna fliken igen.
 	Nothing matches the Show filter.	Inget matchar filtret Visa.
 @msg	nothing prints	ingenting skrivs ut
+	Nothing selected	Inget markerat
 @msg	nothing selected	inget markerat
 @msg	nothing selected is in a group	inget av det markerade ligger i en grupp
 @msg	nothing to align	inget att justera
@@ -7032,6 +7069,7 @@ liquify-kind	meshes	nät
 @msg	object {value} is not the stored path: it changed, or the document is another one	objekt {value} är inte den sparade banan: den har ändrats, eller så är dokumentet ett annat
 @msg	object {value} is too complex to measure	objekt {value} är för komplext för att mätas
 @msg	Object.create's prototype must be an object or null	prototypen för Object.create måste vara ett objekt eller null
+@id	object.pathfinder.outline	Kontur
 @msg	Object.preventExtensions: the proxy did not stop being extensible	Object.preventExtensions: proxyn slutade inte vara utökningsbar
 @msg	Object.setPrototypeOf could not set the prototype	Object.setPrototypeOf kunde inte ange prototypen
 @msg	Object.setPrototypeOf was given undefined or null	Object.setPrototypeOf fick undefined eller null
@@ -7377,7 +7415,15 @@ imageTrace	Outline	Kontur
 @plural	Packaged {n} file in {folder}|Packaged {n} files in {folder}	Paketerade {n} fil i {folder}|Paketerade {n} filer i {folder}
 @plural	Packaged {n} file {note} in {folder}|Packaged {n} files {note} in {folder}	Paketerade {n} fil i {folder} {note}|Paketerade {n} filer i {folder} {note}
 @plural	Packaged {n} file {note}|Packaged {n} files {note}	Paketerade {n} fil {note}|Paketerade {n} filer {note}
+	Packaged {n} file(s)	Paketerade {n} fil(er)
+@msg	Packaged {n} file(s)	Paketerade {n} fil(er)
+	Packaged {n} file(s) in {folder}	Paketerade {n} fil(er) i {folder}
+@msg	Packaged {n} file(s) in {folder}	Paketerade {n} fil(er) i {folder}
+	Packaged {n} file(s) in {folder} {note}	Paketerade {n} fil(er) i {folder} {note}
+@msg	Packaged {n} file(s) in {folder} {note}	Paketerade {n} fil(er) i {folder} {note}
 	Packaged {n} file(s) in {folder}{note}	Paketerade {n} fil(er) i {folder}{note}
+	Packaged {n} file(s) {note}	Paketerade {n} fil(er) {note}
+@msg	Packaged {n} file(s) {note}	Paketerade {n} fil(er) {note}
 	Packaged {n} file(s){note}	Paketerade {n} fil(er){note}
 @msg	Packaged {n} file(s){note}	Paketerade {n} fil(er){note}
 @plural	Packaged {n} file|Packaged {n} files	Paketerade {n} fil|Paketerade {n} filer
@@ -7422,6 +7468,7 @@ imageTrace	Outline	Kontur
 	Palette Knife…	Palettkniv…
 	Palette:	Palett:
 	Panel	Panel
+@msg	panel floats; collapse its group with window.panel.float {panel, collapsed}	panelen är flytande; komprimera dess grupp med window.panel.float {panel, collapsed}
 @msg	panel group is empty	panelgruppen är tom
 @msg	panel is not in a dock group	panel ligger inte i en dockningsgrupp
 @msg	panel is required	panel krävs
@@ -7505,6 +7552,7 @@ imageTrace	Outline	Kontur
 	Pathfinder Options	Alternativ för banfinnare
 	Pathfinder Options…	Alternativ för banfinnare…
 @id	pathfinder.add	Addera
+@id	pathfinder.outline	Kontur
 	Pathfinders:	Banfinnare:
 @msg	PathPoint.selected = PathPointSelection.NOSELECTION is not available yet on PathItem {_1}: the group or compound path that holds it is selected	PathPoint.selected = PathPointSelection.NOSELECTION finns inte än för PathItem {_1}: gruppen eller den sammansatta banan som innehåller den är markerad
 @msg	PathPoint.selected = {s} is not available yet: only anchor points can be selected	PathPoint.selected = {s} finns inte än: endast ankarpunkter kan markeras
@@ -7621,6 +7669,7 @@ file-filter	Perspective grid presets	Förinställningar för perspektivrutnät
 	Photocopy…	Fotokopia…
 @msg	pick a colour, gradient or pattern to save as a swatch	välj en färg, gradient eller ett mönster att spara som färgruta
 	Pick a graphic above to map it onto the object.	Välj en grafik ovan för att mappa den på objektet.
+	Pick an alignment point.	Välj en justeringspunkt.
 	Pick Color From	Hämta färg från
 	Pick Color From:	Hämta färg från:
 	Pick from Swatches	Välj från färgrutor
@@ -8612,6 +8661,7 @@ swatch	Rust	Rost
 	Sample	Sampla
 	Sample Color	Ta färgprov
 	Sample Color from Screen	Hämta färg från skärmen
+	Sample Key Color from Brush Preview	Sampla nyckelfärg från förhandsgranskning av pensel
 	Sample Text:	Exempeltext:
 @msg	sampled text would exceed the canvas (coordinates out of range)	den samplade texten skulle hamna utanför arbetsytan (koordinater utanför intervallet)
 	Sand	Sand
@@ -8782,6 +8832,7 @@ swatch	Sand	Sand
 @msg	scale `{s}`: a factor such as 2x, a width (100w), a height (100h) or a resolution (72ppi)	scale `{s}`: en faktor som 2x, en bredd (100w), en höjd (100h) eller en upplösning (72ppi)
 	Scale Artwork with Artboard	Skala grafik med rityta
 	Scale at Center	Skala från mitten
+	Scale by Percentage…	Skala med procent…
 	Scale Corners	Skala hörn
 	Scale Cursor Proportional to UI	Skala pekaren proportionellt mot gränssnittet
 	Scale Design	Skala design
@@ -8921,6 +8972,7 @@ liquify-tool	Scallop	Bågkant
 @msg	seconds must be a whole number from 1 to 60	seconds måste vara ett heltal från 1 till 60
 	Section Symbol	Paragraftecken
 	Seed:	Startvärde:
+	Segment Angle	Segmentvinkel
 @msg	segment does not exist	segmentet finns inte
 	Segmented color wheel	Segmenterat färghjul
 @msg	select (or target) objects whose appearance isn't basic	markera (eller ange som mål) objekt vars utseende inte är grundläggande
@@ -9207,6 +9259,7 @@ liquify-tool	Scallop	Bågkant
 	Set History Limit…	Ange historikgräns…
 	Set Keyboard Shortcut	Ange kortkommando
 	Set Mesh Point Color	Ange färg för nätpunkt
+	Set New Art Appearance	Ange utseende för ny grafik
 	Set Options	Alternativ för uppsättning
 	Set Options…	Alternativ för uppsättning…
 	Set Panel View	Ange panelvy
@@ -10169,6 +10222,7 @@ file-filter	Templates	Mallar
 @msg	the background worker stopped	bakgrundsprocessen stoppades
 @msg	the banner has no width or height	bannern saknar bredd eller höjd
 @msg	the bitmap's inks couldn't be stored	bitmappens tryckfärger kunde inte lagras
+@msg	the bitmap's pixels don't match its size	bitmappens pixlar stämmer inte med dess storlek
 @msg	the bitmap's transparency doesn't match its size	bitmappens transparens stämmer inte med dess storlek
 @msg	the bitmaps hold more pixels than one file may	bitmapparna innehåller fler pixlar än en fil får innehålla
 @msg	the blend has no spine	blandningen har ingen ryggrad
@@ -10380,6 +10434,7 @@ file-filter	Templates	Mallar
 @msg	the file's variable bindings weren't all read (bindings skipped: {_1}): those objects aren't bound to their variables	alla filens variabelbindningar lästes inte (överhoppade bindningar: {_1}): de objekten är inte bundna till sina variabler
 @msg	the file's variable library couldn't be read: the Variables panel doesn't list it	filens variabelbibliotek kunde inte läsas: panelen Variabler visar det inte
 @msg	the file's variable library was partly read (entries skipped: {_1}): the Variables panel lists the rest	filens variabelbibliotek lästes bara delvis (överhoppade poster: {_1}): panelen Variabler visar resten
+@msg	the file's variables and data sets weren't read (variables: {variables}, data sets: {data_sets}): the Variables panel doesn't list them	filens variabler och datauppsättningar lästes inte (variabler: {variables}, datauppsättningar: {data_sets}): panelen Variabler listar dem inte
 @msg	the file's version {v} is newer than this version of VectorCraft reads ({TRACE_PRESET_VERSION})	filens version {v} är nyare än den som den här versionen av VectorCraft läser ({TRACE_PRESET_VERSION})
 @msg	the file's {added} new presets would make more than {TRACE_PRESET_MAX_COUNT} saved tracing presets: delete some first	filens {added} nya förinställningar skulle ge fler än {TRACE_PRESET_MAX_COUNT} sparade förinställningar för vektorisering: radera några först
 @msg	the files come to more than 1 GB: add fewer at a time	filerna blir större än 1 GB: lägg till färre åt gången
@@ -10414,6 +10469,7 @@ file-filter	Templates	Mallar
 @msg	the grommet inset is too large for the banner	öljetternas avstånd från kanten är för stort för bannern
 @msg	the guide is hidden or locked	stödlinjen är dold eller låst
 @msg	the guide is on a hidden or locked layer	stödlinjen ligger på ett dolt eller låst lager
+@msg	the guide would reach past the edge of the canvas	stödlinjen skulle nå utanför arbetsytans kant
 @msg	the header `{cell}` for `{name}` would read back as the variable `{other}`: rename one of them	rubriken `{cell}` för `{name}` skulle läsas som variabeln `{other}`: byt namn på en av dem
 @msg	the header `{header}` for `{name}` would read back as the variable `{other}`: rename one of them	rubriken `{header}` för `{name}` skulle läsas som variabeln `{other}`: byt namn på en av dem
 @msg	the HEIC or HEIF file can't be read	HEIC- eller HEIF-filen kan inte läsas
@@ -10454,6 +10510,7 @@ file-filter	Templates	Mallar
 @msg	the image's header does not describe its color space	bildens filhuvud beskriver inte dess färgrymd
 @msg	the image's header does not describe its pixels	bildens filhuvud beskriver inte dess pixlar
 @msg	the image's pixels are missing	bildens pixlar saknas
+@msg	the image's pixels are not in the document	bildens pixlar finns inte i dokumentet
 @msg	the image's pixels aren't in the document	bildens pixlar finns inte i dokumentet
 @msg	the image's pixels can't be read	bildens pixlar kan inte läsas
 @msg	the image's pixels can't be read: {e}	bildens pixlar kan inte läsas: {e}
@@ -10898,6 +10955,7 @@ file-filter	Templates	Mallar
 	The swatch could not be kept because another swatch has its name and color.	Färgrutan kunde inte behållas eftersom en annan färgruta har samma namn och färg.
 @msg	the swatch exchange file holds more than {ASE_MAX_ENTRIES} colors and groups	filen för färgruteutbyte innehåller fler än {ASE_MAX_ENTRIES} färger och grupper
 @msg	the swatch exchange file is cut short	filen för färgruteutbyte är avkortad
+	The swatch no longer exists.	Färgrutan finns inte längre.
 @msg	the Swatch Options dialog is gone	dialogrutan Färgrutealternativ finns inte längre
 @msg	the symbols are nested too deeply to expand their instances	symbolerna är kapslade för djupt för att deras instanser ska kunna expanderas
 	The system matches the window to the display's colors.	Systemet anpassar fönstret till skärmens färger.
@@ -10989,6 +11047,7 @@ file-filter	Templates	Mallar
 @msg	the Word document was last saved with fast save, which VectorCraft doesn't read; save it again with fast save turned off	Word-dokumentet sparades senast med snabbsparning, som VectorCraft inte kan läsa. Spara det igen med snabbsparning avstängd
 @msg	the Word document was saved by Word 6.0 or Word 95, which VectorCraft doesn't read; save it as a Word 97-2003 document	Word-dokumentet sparades med Word 6.0 eller Word 95, som VectorCraft inte kan läsa. Spara det som ett Word 97-2003-dokument
 @msg	the Word document's text is made of more than {MAX_PIECES} pieces, too many to place	Word-dokumentets text består av fler än {MAX_PIECES} delar, för många för att placeras
+	The workspace file has no name	Arbetslayoutfilen har inget namn
 @msg	the written PDF has no catalog	den skrivna PDF-filen saknar katalog
 @msg	the written PDF has no cross-reference table	den skrivna PDF-filen saknar korsreferenstabell
 @msg	the written PDF's metadata can't be edited	den skrivna PDF-filens metadata kan inte redigeras
@@ -11141,6 +11200,9 @@ file-filter	Templates	Mallar
 @msg	this system has no screen color sampler	det här systemet saknar färghämtning från skärmen
 @msg	this trace would make more than {max} anchor points, more than the document can show smoothly: raise Noise, lower Paths or Colors, or pick a lower-fidelity preset	spårningen skulle ge fler än {max} ankarpunkter, fler än dokumentet kan visa smidigt: höj Brus, sänk Banor eller Färger, eller välj en förinställning med lägre återgivning
 @msg	this warp's points can't be edited: use Reset with Mesh first	den här förvrängningens punkter kan inte redigeras: använd Återställ med nät först
+	This workspace file is too large	Arbetslayoutfilen är för stor
+	This workspace is too large to export	Arbetslayouten är för stor för att exporteras
+	This workspace name is not available	Namnet på arbetslayouten är inte ledigt
 	Thread Text	Länka text
 	Threaded Text	Länkad text
 @msg	threaded type can't be numbered: its frames share one story	länkad text kan inte numreras: dess ramar delar en artikel
@@ -11317,6 +11379,8 @@ file-filter	Templates	Mallar
 	Touching	Berörda objekt
 	Trace	Vektorisera
 	Trace the image with the Default preset	Vektorisera bilden med förinställningen Standard
+	Tracing images and comparing fonts…	Vektoriserar bilder och jämför typsnitt…
+	Tracing images…	Vektoriserar bilder…
 	Tracing Presets	Förinställningar för vektorisering
 file-filter	Tracing presets	Förinställningar för vektorisering
 	Tracing Presets…	Förinställningar för vektorisering…
@@ -11555,6 +11619,7 @@ variable-kind	Unknown	Okänd
 @msg	unknown colour profile: {0}	okänd färgprofil: {0}
 @msg	unknown command `{0}`	okänt kommando `{0}`
 @msg	unknown command `{0}`; did you mean `{1}`?	okänt kommando `{0}`; menade du `{1}`?
+@msg	unknown command `{cmd}`	okänt kommando `{cmd}`
 @msg	unknown command `{id}`	okänt kommando `{id}`
 @msg	unknown command ui.character.{other}	okänt kommando ui.character.{other}
 @msg	unknown command {FLOOD_FILL}	okänt kommando {FLOOD_FILL}
@@ -11714,6 +11779,7 @@ variable-kind	Unknown	Okänd
 	Unshift All Colors	Ta bort förskjutning av alla färger
 	Unsorted	Osorterade
 @msg	unsupported native docking operation	inbyggd dockningsåtgärd som inte stöds
+	Unsupported VectorCraft workspace file version	Versionen av VectorCraft-arbetslayoutfilen stöds inte
 @msg	unsupported: {0}	stöds inte: {0}
 @msg	unterminated character class	oavslutad teckenklass
 @msg	unterminated group	oavslutad grupp
@@ -11747,6 +11813,7 @@ variable-kind	Unknown	Okänd
 	Use Japanese Crop Marks	Använd japanska beskärningsmärken
 	Use Library Item	Använd biblioteksobjekt
 	Use Low Resolution Proxy for Linked EPS	Använd proxy med låg upplösning för länkad EPS
+	Use Mojikumi Preset Spacing	Använd förinställt mojikumi-avstånd
 	Use Monitor Profile for Canvas	Använd skärmprofil för arbetsytan
 	Use Non-Zero Winding Fill Rule	Använd fyllningsregeln nollskild lindning
 	Use Outside Rectangle As Frame	Använd yttre rektangel som ram
@@ -11888,6 +11955,7 @@ file-filter	VectorCraft Template	VectorCraft-mall
 	VectorCraft Title Bar on Every Desktop	VectorCrafts namnlist på alla skrivbord
 	VectorCraft Uncoated CMYK (FOGRA52)	VectorCraft obestruken CMYK (FOGRA52)
 	VectorCraft Updates	Uppdateringar för VectorCraft
+	VectorCraft Workspace	VectorCraft-arbetslayout
 	VectorCraft {release} and later (version {n})	VectorCraft {release} och senare (version {n})
 @msg	VectorCraft's Fonts folder isn't set here: the desktop app and vectorcraft-cli set it	VectorCrafts mapp Fonts anges inte här: den anges av skrivbordsappen och vectorcraft-cli
 	Vectors	Vektorer
@@ -12079,6 +12147,7 @@ breakText	Words	Ord
 	Working RGB (don't tag)	Arbets-RGB (tagga inte)
 	Working RGB: {name}	Arbets-RGB: {name}
 	Workspace	Arbetslayout
+	Workspace exported	Arbetslayouten har exporterats
 @msg	workspace name can't be empty	arbetslayoutens namn får inte vara tomt
 	Workspace Options	Alternativ för arbetslayout
 	Workspace {i}	Arbetslayout {i}
@@ -12263,6 +12332,8 @@ variable-list-two	{0}, {1}	{0} och {1}
 @msg	{class}.{name} is not available yet	{class}.{name} finns inte än
 @msg	{code}: {0}	{code}: {0}
 @msg	{command} didn't create an object	{command} skapade inget objekt
+	{count} file(s) in {folder} {note}. Show the package folder?	{count} fil(er) i {folder} {note}. Vill du visa paketmappen?
+	{count} file(s) in {folder}. Show the package folder?	{count} fil(er) i {folder}. Vill du visa paketmappen?
 	{count} file(s) in {folder}{note}. Show the package folder?	{count} fil(er) i {folder}{note}. Visa paketmappen?
 	{count} folder(s) or file(s) couldn't be read	{count} mapp(ar) eller fil(er) kunde inte läsas
 	{count} folder(s) skipped, such as other apps' and the system's folders and hidden ones	{count} mapp(ar) överhoppade, t.ex. andra appars och systemets mappar samt dolda mappar
@@ -12363,6 +12434,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 	{kind} Gradient	{kind} gradient
 @msg	{kind} images can't be opened (see document.formats)	{kind}-bilder kan inte öppnas (se document.formats)
 @msg	{kind} options: {e}	Alternativ för {kind}: {e}
+@msg	{kind} scale must be a positive number up to {_1}, not {scale}	skalan för {kind} måste vara ett positivt tal upp till {_1}, inte {scale}
 	{kind} Style Options…	Stilalternativ för {kind}…
 @msg	{kind} {field} `{s}`: {allowed}	{kind} {field} `{s}`: {allowed}
 	{kind}, {instances}	{kind}, {instances}
@@ -12479,6 +12551,7 @@ variable-list-two	{0}, {1}	{0} och {1}
 @msg	{name}: only this Affinity file's embedded preview could be read; use File › Open to see it with its warning, or export SVG or PDF from Affinity before placing	{name}: endast den inbäddade förhandsgranskningen i den här Affinity-filen kunde läsas; använd Fil › Öppna för att se den med dess varning, eller exportera SVG eller PDF från Affinity innan du placerar den
 @msg	{name}: the constructor property is not an object	{name}: egenskapen constructor är inte ett objekt
 @msg	{name}: the message is longer than 16 KiB	{name}: meddelandet är längre än 16 KiB
+@msg	{name}: the next answer in `answers` is for {_1}, not {_2}	{name}: nästa svar i `answers` gäller {_1}, inte {_2}
 @msg	{name}: the next answer in `answers` is for {_1}, not {name}	{name}: nästa svar i `answers` gäller {_1}, inte {name}
 @msg	{name}: the text the field starts with is longer than 16 KiB	{name}: texten som fältet börjar med är längre än 16 KiB
 @msg	{name}: the title is longer than 256 bytes	{name}: rubriken är längre än 256 byte
