@@ -79,7 +79,7 @@
 	A dragged point takes the later ones along	גרירת נקודה מזיזה איתה את הנקודות שאחריה
 	A project of its own, channels and clips added to this one, or notes for the selected channel in the selected pattern	פרויקט נפרד, ערוצים וקליפים שנוספו לפרויקט זה, או תווים עבור הערוץ הנבחר בתבנית הנבחרת
 	A render is still running in the background.	תהליך רינדור עדיין פועל ברקע.
-	A swung lo-fi beat: worn keys, strings and vinyl hiss	מקצב Lo-Fi בסווינג: קלידים חמים, מיתרים ורחש ויניל
+	A swung lo-fi beat: worn keys, strings and vinyl hiss	מקצב Lo-Fi בסווינג: קלידים שחוקים, מיתרים ורחש ויניל
 	A trace of noise that hides the rounding to 16 bits	עקבת רעש קלה שמסתירה את העיגול ל-16 סיביות
 	A velocity curve holds {max} points at most: take one away first	עקומת עוצמה מכילה לכל היותר {max} נקודות: יש להסיר נקודה אחת תחילה
 	About LoopCraft	אודות LoopCraft
@@ -366,7 +366,7 @@
 	Contended blocks	בלוקים מעוכבים
 	Contended blocks: blocks left silent because the engine was held; it stands still on a healthy engine	בלוקים מעוכבים: בלוקים שנותרו שקטים עקב עיכוב במנוע; נשאר יציב במנוע תקין
 	Contributor credits unavailable	נתוני התורמים אינם זמינים
-	Control creator	יוצר בקרים
+	Control creator	יוצר פקדים
 	Controller moved	בקר הוזז
 	Converts the whole sample to the rate chosen	ממיר את כל הדגימה לקצב הדגימה שנבחר
 	Convolution Reverb	הידהוד קונבולוציה
@@ -776,7 +776,7 @@
 	Kit level	עוצמת סט
 	Last key: struck {struck} plays {plays}	קליד אחרון: הקשה {struck} מנגנת {plays}
 	Last tweaked	שינוי אחרון
-	Last tweaked: {label} (right-click a control to automate it or link a controller)	שונה לאחרונה: {label} (לחיצה ימנית על בקר מאפשרת אוטומציה או קישור לבקר)
+	Last tweaked: {label} (right-click a control to automate it or link a controller)	שונה לאחרונה: {label} (לחיצה ימנית על פקד מאפשרת אוטומציה או קישור לבקר)
 	Launch clip	הזנק קליפ
 	Launch quantisation	קוונטיזציית הזנק
 	Launch quantisation: the line a launch, a stop or a scene waits for	קוונטיזציית הזנק: הגבול שאליו ממתינים הזנק, עצירה או סצנה
@@ -1452,7 +1452,7 @@
 	Project title	כותרת הפרויקט
 	Properties and LFO…	מאפיינים ו-LFO…
 	Properties… (Alt+click a note)	מאפיינים… (Alt+לחיצה על תו)
-	Pulse	פעימה
+	Pulse	פולס
 	Pulse width	רוחב פולס
 	Punch in and out	הקלטת Punch
 	Purge unused audio clips	ניקוי קליפי שמע שאינם בשימוש
@@ -1715,7 +1715,7 @@
 	Show this window in front of the others docked with it	הצגת חלון זה בקדמת החלונות המעוגנים איתו
 	Show this window when LoopCraft starts without a project	הצגת חלון זה כאשר LoopCraft נפתח ללא פרויקט
 	Show welcome on start	הצגת חלון פתיחה בהפעלה
-	Show what carries	הצגת אקורדים זמינים
+	Show what carries	הצגת פריטים הנושאים
 	Sidechain	סיידצ'יין
 	Sidechain from {track}: click to connect, drag for the level, down to zero to disconnect, right-click for routing	סיידצ'יין מתוך {track}: לחיצה לחיבור, גרירה לעוצמה, עד לאפס לניתוק, לחיצה ימנית לניתוב
 	Sidechain to mixer track	סיידצ'יין לערוץ מיקסר
@@ -1736,8 +1736,8 @@
 	Slice clip	פריסת קליפ
 	Slice here	פריסה כאן
 	Slice notes	פריסת תווים
-	Slice: click a clip to cut it in two at the grid, or drag up or down across lanes to cut every clip crossed	סכין: לחיצה על קליפ חותכת אותו לשניים ברשת, או גרירה מעלה או מטה על פני רצועות לחיתוך כל קליפ בדרך
-	Slice: click a note to cut it in two	סכין: לחיצה על תו חותכת אותו לשניים
+	Slice: click a clip to cut it in two at the grid, or drag up or down across lanes to cut every clip crossed	פריסה: לחיצה על קליפ חותכת אותו לשניים ברשת, או גרירה מעלה או מטה על פני רצועות לחיתוך כל קליפ בדרך
+	Slice: click a note to cut it in two	פריסה: לחיצה על תו חותכת אותו לשניים
 	Slicer	פורס (Slicer)
 	Slices	פרוסות
 	Slices to pattern	המרת פרוסות לתבנית
@@ -1911,7 +1911,7 @@
 	Tempo of new projects	טמפו לפרויקטים חדשים
 	Tempo of new projects: drag up or down	טמפו לפרויקטים חדשים: גרירה מעלה או מטה
 	Tempo sync	סנכרון טמפו
-	Tempo: drag up or down, right-click to tap it in or automate it	קצב: גרירה מעלה או מטה לשינוי, לחיצה ימנית לקביעה בהקשה או ליצירת אוטומציה
+	Tempo: drag up or down, right-click to tap it in or automate it	טמפו: גרירה מעלה או מטה לשינוי, לחיצה ימנית לקביעה בהקשה או ליצירת אוטומציה
 	Tension	עקמומיות
 	Test tone	צליל בדיקה
 	The audio input did not open: {error}	קלט השמע לא נפתח: {error}
@@ -2027,8 +2027,8 @@
 	Tune (cents)	כוונון (סנט)
 	Tune (semis)	כוונון (חצאי טון)
 	Tuner	מכוון (Tuner)
-	Turns the riff upside down, within the scale	היפוך הריף כלפי מטה בתוך הסולם
-	Turns the selection around	היפוך הבחירה
+	Turns the riff upside down, within the scale	היפוך גובה הצלילים של הריף, בתוך הסולם
+	Turns the selection around	היפוך כיוון הבחירה
 	Tutorials	מדריכים
 	Type a command and its JSON parameters, or a line of a script; Enter runs it	הקלדת פקודה ופרמטרי ה-JSON שלה, או שורת סקריפט; Enter מריץ
 	Type a command, like transport.tempo {"bpm": 128}. Tab completes an id; Up and Down bring back what you typed.	הקלדת פקודה, כגון transport.tempo {"bpm": 128}. Tab להשלמת מזהה; חיצים מעלה ומטה להחזרת פקודות קודמות.
