@@ -985,10 +985,8 @@
 	A gradient around a point on the mesh.	מעבר הדרגתי סביב נקודה ברשת.
 	A gradient between two points on the mesh.	מעבר הדרגתי בין שתי נקודות ברשת.
 	A gradient in from the UV islands' borders.	מעבר הדרגתי מגבולות איי ה־UV פנימה.
-	A procedural pattern mixing two values.	תבנית פרוצדורלית המשלבת שני ערכים.
 	A random value per UV island.	ערך אקראי לכל אי UV.
 	AO Intensity	עוצמת הצללה סביבתית (AO)
-	APPEARANCE	מראה
 	AUTOSAVE	שמירה אוטומטית
 	Add the location	הוספת המיקום
 	Adds fine noise over the view	מוסיף רעש עדין על פני התצוגה
@@ -1005,13 +1003,11 @@
 	Apply {map} Settings to More Texture Sets	החלת הגדרות {map} על ערכות טקסטורות נוספות
 	Attributes	מאפיינים
 	Auto Tonemapping (per UV Tile)	מיפוי גוונים אוטומטי (לכל אריח UV)
-	Auto and UV tile use the UV tile's resolution, Texture set the texture set's, Custom a size of its own.	מצבים אוטומטי ואריח UV משתמשים ברזולוציית אריח ה-UV, מצב ערכת טקסטורות ברזולוציית הערכה, ומצב מותאם אישית בגודל נפרד.
 	Auto-unwrap	פריסת UV אוטומטית
 	Auto-unwrap options	אפשרויות פריסת UV אוטומטית
 	Automatic (Experimental)	אוטומטי (ניסיוני)
 	BAKING OPTIONS	אפשרויות אפייה
 	Background color	צבע רקע
-	Bake mesh maps for curvature, AO and thickness based generators.	אפיית מפות רשת עבור מחוללים המבוססים על עקמומיות, הצללה סביבתית (AO) ועובי.
 	Bake {map} Only	אפיית {map} בלבד
 	Baked {maps} maps in {time}	נאפו {maps} מפות בתוך {time}
 	Baked {maps} maps in {time}, {failed} failed.	נאפו {maps} מפות בתוך {time}; {failed} נכשלו.
@@ -1079,7 +1075,6 @@
 	Display solo view without lighting (unlit)	הצגת התצוגה המבודדת ללא תאורה
 	Document resolution (px)	רזולוציית המסמך (פיקסלים)
 	Drop an input map onto a channel to assign it to that output.	יש לגרור מפת קלט אל ערוץ כדי לשייך אותה לפלט זה.
-	Duplicate this output	שכפול פלט זה
 	Each UV tile becomes a texture set of its own	כל אריח UV הופך לערכת טקסטורות נפרדת
 	Each material keeps its UV tiles in one texture set, and strokes paint across tiles	אריחי ה-UV של כל חומר נשמרים בערכת טקסטורות אחת, ומשיכות המברשת צובעות על פני האריחים
 	Empty (writes black)	ריק (כותב שחור)
@@ -1129,7 +1124,6 @@
 	Horizontal mask	מסכה אופקית
 	How far the warp projection reaches into the mesh, in front of and behind its frame, in lengths of the frame's longer side. It bounds the fill only when cropped to its shape.	עומק החדירה של ההקרנה המעוותת לתוך הרשת, לפני המסגרת ומאחוריה, ביחידות של אורך הצלע הארוכה של המסגרת. העומק מגביל את המילוי רק כאשר הוא חתוך לפי צורתו.
 	INTERFACE OPTIONS	אפשרויות ממשק
-	IRAY HARDWARE	חומרת IRAY
 	Image inputs	תמונות קלט
 	Import cameras	ייבוא מצלמות
 	Import mesh normal maps and baked maps for all materials.	ייבוא מפות נורמלים של הרשת ומפות אפויות עבור כל החומרים.
@@ -1156,7 +1150,6 @@
 	Loading {name}...	מתבצעת טעינה של {name}...
 	Local cache budget (in MB)	מכסת מטמון מקומי (ב־MB)
 	Local cache directory	תיקיית מטמון מקומית
-	Locations:	מיקומים:
 	Low (16 spp)	נמוכה (16 דגימות לפיקסל)
 	Luminance by number	בהיקות לפי מספר
 	Luminance by scale	בהיקות לפי קנה מידה
@@ -1248,7 +1241,6 @@
 	Rotation speed	מהירות סיבוב
 	Rust in occluded areas, running down in drips.	חלודה באזורים חסומים, הזולגת מטה בטיפות.
 	SPARSE VIRTUAL TEXTURE	טקסטורה וירטואלית דלילה
-	Same as context	זהה לרזולוציית ההקשר
 	Save Preset	שמירת הגדרה קבועה מראש
 	Save preprocessed scene files	שמירת קובצי סצנה שעברו עיבוד מקדים
 	Save settings	שמירת הגדרות
@@ -1260,7 +1252,6 @@
 	Scale random	קנה מידה אקראי
 	Scale random seed	ערך אתחול לקנה מידה אקראי
 	Scale unit	יחידת קנה מידה
-	Scales the base resolution: below 1 the pattern is drawn coarser and smoothed back up.	משנה את רזולוציית הבסיס: בערך נמוך מ-1 התבנית מצוירת ברזולוציה נמוכה יותר ומוגדלת בהחלקה.
 	Select a 3D mesh first	יש לבחור תחילה רשת תלת־ממדית
 	Select a preview shader	בחירת מצליל לתצוגה מקדימה
 	Select every texture set, UV tile and output map	בחירת כל ערכות הטקסטורות, אריחי UV ומפות הפלט
@@ -1268,7 +1259,6 @@
 	Set the size of one unit yourself	הגדרה ידנית של גודל יחידה אחת
 	Shadows opacity	אטימות הצללים
 	Shape crop	חיתוך לפי צורה
-	Shapes laid out in a grid of tiles: rows, offsets, random size, rotation and brightness.	צורות המסודרות ברשת אריחים: שורות, היסטים, גודל, סיבוב ובהירות אקראיים.
 	Show Console	הצגת המסוף
 	Show keyboard helper	הצגת עזר מקלדת
 	Show mesh wireframe	הצגת שלד הקווים של הרשת
@@ -1286,7 +1276,6 @@
 	Skew Correction needs Average Normals turned on in the cage settings.	תיקון העיוות דורש הפעלת מיצוע נורמלים בהגדרות הכלוב.
 	Skew Correction needs a distance-based cage: a custom cage file sets the ray directions itself.	תיקון העיוות דורש כלוב המבוסס על מרחק: קובץ כלוב מותאם אישית קובע בעצמו את כיווני הקרניים.
 	Skew Correction needs a distance-based cage: the automatic cage is fitted to the high poly as it is.	תיקון העיוות דורש כלוב המבוסס על מרחק: הכלוב האוטומטי מותאם לרשת עתירת הפוליגונים כפי שהיא.
-	Some templates in this list are unavailable	חלק מהתבניות ברשימה זו אינן זמינות
 	Source Channel	ערוץ מקור
 	Splits every face with more than three corners into triangles; triangles stay as they are.	חלוקת כל פאה בעלת יותר משלושה קודקודים למשולשים; משולשים קיימים נשארים ללא שינוי.
 	Standard sRGB color space	מרחב צבע sRGB תקני
@@ -1305,7 +1294,6 @@
 	Sync Settings...	סנכרון הגדרות...
 	Synchronize Common Settings	סנכרון הגדרות משותפות
 	Synchronize {map} Settings	סנכרון הגדרות {map}
-	TEMPORARY FILES	קבצים זמניים
 	Tags	תגיות
 	Template actions	פעולות בתבנית
 	Templates set the starting channels, resolution, normal map format and shader settings.	תבניות מגדירות את הערוצים ההתחלתיים, הרזולוציה, פורמט מפת הנורמלים והגדרות המצליל.
@@ -1313,8 +1301,6 @@
 	Texture export complete	ייצוא הטקסטורות הושלם
 	Texture set {set}	ערכת טקסטורות {set}
 	Texture sets {first} and {second} both export {file}: add $textureSet to the template's file names or rename a texture set	ערכות הטקסטורות {first} ו-{second} מייצאות שתיהן את {file}: יש להוסיף את $textureSet לשמות הקבצים בתבנית או לשנות שם של אחת הערכות
-	TextureCraft Nightly keeps its autosaves, smart materials, presets, templates and UI layouts in its own profile, beside its settings.	TextureCraft Nightly שומר את קובצי השמירה האוטומטית, החומרים החכמים, ההגדרות המוגדרות מראש, התבניות ופריסות הממשק בפרופיל נפרד, לצד ההגדרות שלו.
-	TextureCraft cannot do this yet: it writes the vertex normals the mesh has in the project.	אפשרות זו עדיין אינה נתמכת ב-TextureCraft: התוכנה מייצאת את נורמלי הקודקודים הקיימים ברשת שבפרויקט.
 	TextureCraft keeps meshes as triangles, so the exported mesh is always triangulated.	TextureCraft שומר רשתות כמשולשים, ולכן הרשת המיוצאת תמיד מחולקת למשולשים.
 	The active texture set’s shader can affect the available map names.	המצליל של ערכת הטקסטורות הפעילה עשוי להשפיע על שמות המפות הזמינים.
 	The cage applies once a high poly mesh is loaded.	הכלוב ייכנס לשימוש לאחר טעינת רשת עתירת פוליגונים.
@@ -1331,10 +1317,8 @@
 	These settings apply once a high poly mesh is loaded.	הגדרות אלה יחולו לאחר טעינת רשת עתירת פוליגונים.
 	Thin parts of the mesh.	אזורים דקים ברשת.
 	This padding mode does not use a dilation width	מצב ריפוד זה אינו משתמש ברוחב הרחבה
-	Threads that paint, bake and export. 0 uses every CPU thread. Applies on restart.	תהליכונים לצביעה, אפייה וייצוא. הערך 0 משתמש בכל תהליכוני המעבד. השינוי יחול לאחר הפעלה מחדש.
 	Tick Use UV Tile workflow first	יש לסמן תחילה את האפשרות לשימוש בתהליך עבודה עם אריחי UV
 	Tiling	חזרה באריחים
-	Type the seed	הקלדת ערך האתחול
 	UV Wrap	גלישת UV
 	Ultra (256 spp)	מרבית (256 דגימות לפיקסל)
 	Uncheck All Mesh Maps	ביטול סימון כל מפות הרשת
@@ -1372,7 +1356,6 @@
 	Zoom speed	מהירות שינוי מרחק התצוגה
 	{count} differing settings	הגדרות שונות: {count}
 	{names} and {count} more	{names} ועוד {count}
-	{n} output maps will be exported.	מספר מפות הפלט לייצוא: {n}.
 	{n} textures selected for export	מספר הטקסטורות שנבחרו לייצוא: {n}
 	{n}x{n} (Texture Set size)	{n}x{n} (גודל ערכת הטקסטורות)
 	{settings} Sync	סנכרון {settings}
