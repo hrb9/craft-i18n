@@ -400,7 +400,7 @@
 	Deselected {name}	בוטלה בחירת {name}
 	Desktop app (source)	יישום שולחן עבודה (מקור)
 	Disable All	השבתת הכול
-	Discard	ביטול
+	Discard	מחיקה
 	Discard Autosaved Document	השלכת מסמך שנשמר אוטומטית
 	Discard {name}…	מחיקת עותק השחזור של {name}…
 	Discarded the autosaved copy	העותק שנשמר אוטומטית הושלך
@@ -1205,8 +1205,8 @@
 	Points of the motion path pinned to frames: the object passes each one exactly then, and the X and Y keyframes there are its place. The ends are always pinned. Moving the object on the stage at a frame pins a point there; with the Subselection tool (A), right-click a point to pin or unpin it.	נקודות נתיב תנועה מוצמדות לפריימים: העצם עובר בכל אחת בדיוק אז, ומפתחות ה-X וה-Y שם הם מיקומו. הקצוות מוצמדים תמיד. הזזת העצם על הבמה בפריים מצמידה שם נקודה; עם כלי בחירת-משנה (A), לחיצה ימנית על נקודה מצמידה או משחררת אותה.
 	Polygon	מצולע
 	PolyStar	PolyStar
-	Pose Armature	הנחת שלד
-	Pose Bone	הנחת עצם
+	Pose Armature	קביעת תנוחת שלד
+	Pose Bone	קביעת תנוחת עצם
 	Position X	מיקום X
 	Position Y	מיקום Y
 	Preferences	העדפות
@@ -1615,9 +1615,9 @@
 	The Library folder the new symbol goes into (the next conversion offers it again)	תיקיית הספרייה שבה יישמר הסמל החדש (ההמרה הבאה תציע אותה שוב)
 	The Library has none	אין כזה בספרייה
 	The camera layer is hidden: the movie shows the stage as it is.	שכבת המצלמה מוסתרת: הסרט מציג את הבמה כפי שהיא.
-	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	תסריטי המחלקה יוצרים סמל זה לפי (הקישור שלו), בירושה מ-{base}. נשמר עם המסמך; תסריטים עדיין אינם רצים
-	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	תסריטי המחלקה יוצרים סמל זה לפי (הקישור שלו). נשמר עם המסמך; תסריטים עדיין אינם רצים
-	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	תסריטי המחלקה מריצים את ציר הזמן הראשי כ-(מחלקת המסמך). נשמר עם המסמך; תסריטים עדיין אינם רצים
+	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet	המחלקה שבאמצעותה תסריטים יוצרים את הסמל הזה (הקישור שלו), היורשת מ-{base}. נשמרת עם המסמך; התסריטים עדיין אינם פועלים
+	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet	המחלקה שבאמצעותה תסריטים יוצרים את הסמל הזה (הקישור שלו). נשמרת עם המסמך; התסריטים עדיין אינם פועלים
+	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet	המחלקה שבאמצעותה תסריטים מפעילים את ציר הזמן הראשי (מחלקת המסמך). נשמרת עם המסמך; התסריטים עדיין אינם פועלים
 	The colour of the layer's outlines and of its bar on the timeline	צבע קווי המתאר של השכבה והפס שלה בציר הזמן
 	The current scene and every symbol in it	הסצנה הנוכחית וכל סמל שבה
 	The data font shows numbers, timecode, rulers and shortcuts; only monospaced families are listed so digits stay aligned.	גופן הנתונים מציג מספרים, קודי זמן, סרגלים וקיצורים; רק משפחות ברוחב קבוע מופיעות כדי שהספרות יישארו מיושרות.
@@ -2058,7 +2058,7 @@
 @plural	{n} frame · {secs} s|{n} frames · {secs} s	{n} פריים · {secs} שנ'|{n} פריימים · {secs} שנ'|{n} פריימים · {secs} שנ'
 @plural	{n} frame|{n} frames	{n} פריים|{n} פריימים|{n} פריימים
 @plural	{n} h ago|{n} h ago	לפני {n} ש'|לפני {n} ש'|לפני {n} ש'
-@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	מקטע של {n} פריים-מפתח ב-{name}|מקטע של {n} פריימים-מפתח ב-{name}|מקטע של {n} פריימים-מפתח ב-{name}
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}	מקטע פריים-מפתח אחד ({n}) ב-{name}|{n} מקטעי פריימים-מפתח ב-{name}|{n} מקטעי פריימים-מפתח ב-{name}
 @plural	{n} line|{n} lines	{n} שורה|{n} שורות|{n} שורות
 @plural	{n} min ago|{n} min ago	לפני {n} דק'|לפני {n} דק'|לפני {n} דק'
 @plural	{n} more element is not listed: pick it on the stage, or use Select All or Find|{n} more elements are not listed: pick them on the stage, or use Select All or Find	עוד {n} רכיב לא ברשימה: יש לבחור אותו על הבמה, או להשתמש בבחירת הכול או בחיפוש|עוד {n} רכיבים לא ברשימה: יש לבחור אותם על הבמה, או להשתמש בבחירת הכול או בחיפוש|עוד {n} רכיבים לא ברשימה: יש לבחור אותם על הבמה, או להשתמש בבחירת הכול או בחיפוש
