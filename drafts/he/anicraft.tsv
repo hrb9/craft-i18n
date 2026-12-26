@@ -1,0 +1,8 @@
+# AI-assisted semantic review corrections pending independent language review.
+# Discard: app override of a shared key; pending manual review in the PR, not Weblate.
+	Pose Armature
+	Pose Bone
+	The class scripts create this symbol by (its linkage), extending {base}. Kept with the document; scripts don't run yet
+	The class scripts create this symbol by (its linkage). Kept with the document; scripts don't run yet
+	The class scripts run the main timeline as (the document class). Kept with the document; scripts don't run yet
+@plural	{n} keyframe span on {name}|{n} keyframe spans on {name}
